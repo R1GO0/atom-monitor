@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T07:46:15Z",
+  "generated_at": "2026-11-28T20:00:11Z",
   "sources": [
     {
-      "status": "updated",
-      "error": "",
+      "status": "cached",
+      "error": "Remote end closed connection without response",
       "id": "atomic-energy",
       "name": "Атомная энергия 2.0",
       "site": "https://www.atomic-energy.ru",
