@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:29:55Z",
+  "generated_at": "2026-11-30T08:19:10Z",
   "sources": [
     {
       "status": "cached",
@@ -59,6 +59,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "dc0cbd5d0512686d",
+      "title": "Жители Тайваня проголосовали за возвращение атомной энергетики",
+      "summary": "Избиратели Тайваня проголосовали на референдуме 28 ноября 2026 года за отказ от антиядерной политики и за возобновление использования мирного атома.",
+      "url": "http://atominfo.ru/newsz10/a0238.htm",
+      "published_at": "2026-11-30T06:49:30Z",
+      "source_id": "atominfo",
+      "source": "AtomInfo.Ru",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "34b8393ddf7b3a8f",
+      "title": "На первом блоке Бушерской АЭС завершился ППР",
+      "summary": "Планово-предупредительный ремонт завершился на первом блоке АЭС \"Бушер\" (Иран).",
+      "url": "http://atominfo.ru/newsz10/a0237.htm",
+      "published_at": "2026-11-30T04:48:38Z",
+      "source_id": "atominfo",
+      "source": "AtomInfo.Ru",
+      "topic": "international",
+      "language": "ru"
+    },
     {
       "id": "4e0d359032a6bb04",
       "title": "Nucleoelectrica и Candu Energy подписали рамочное соглашение о предоставлении услуг",
@@ -3676,28 +3698,6 @@
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
       "topic": "construction",
-      "language": "ru"
-    },
-    {
-      "id": "1fe7cda3df91bc09",
-      "title": "В мире статус действующего имеют 418 блоков, статус строящегося 77 блоков - PRIS",
-      "summary": "В мире статус действующего имеют 418 блоков, а статус строящегося - 77 блоков. Такие данные приводятся в базе PRIS, поддерживаемой МАГАТЭ.",
-      "url": "http://atominfo.ru/newsz10/a0142.htm",
-      "published_at": "2026-11-10T17:23:03Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "6aac85c0a8040ab5",
-      "title": "Первый энергоблок Кольской АЭС включён в сеть",
-      "summary": "Турбогенератор №2 энергоблока №1 Кольской АЭС, который со 2 октября находился в резерве в соответствии с диспетчерским графиком нагрузки, включён в сеть 10 ноября 2026 года.",
-      "url": "http://atominfo.ru/newsz10/a0141.htm",
-      "published_at": "2026-11-10T17:18:25Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "reactors",
       "language": "ru"
     },
     {
