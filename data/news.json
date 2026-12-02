@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:00:15Z",
+  "generated_at": "2026-12-02T02:24:57Z",
   "sources": [
     {
       "status": "updated",
@@ -23,7 +23,7 @@
       "id": "rosatom",
       "name": "Росатом",
       "site": "https://rosatom.ru",
-      "article_count": 79
+      "article_count": 80
     },
     {
       "status": "updated",
@@ -31,7 +31,7 @@
       "id": "rosenergoatom",
       "name": "Росэнергоатом",
       "site": "https://rosenergoatom.ru",
-      "article_count": 39
+      "article_count": 40
     },
     {
       "status": "updated",
@@ -47,7 +47,7 @@
       "id": "iaea",
       "name": "IAEA",
       "site": "https://www.iaea.org",
-      "article_count": 46
+      "article_count": 49
     },
     {
       "status": "updated",
@@ -55,10 +55,329 @@
       "id": "nucnet",
       "name": "NucNet",
       "site": "https://www.nucnet.org",
-      "article_count": 42
+      "article_count": 45
     }
   ],
   "articles": [
+    {
+      "id": "0caa77e20f32ee41",
+      "title": "Энергоблок №4 Ростовской АЭС включён в сеть после ППР",
+      "summary": "Энергоблок №4 Ростовской АЭС был включён в сеть 28 ноября 2026 года после завершения ППР и на следующий день был выведен на номинал, сообщается на сайте \"Росэнергоатома\".",
+      "url": "http://atominfo.ru/newsz10/a0242.htm",
+      "published_at": "2026-12-01T16:42:33Z",
+      "source_id": "atominfo",
+      "source": "AtomInfo.Ru",
+      "topic": "reactors",
+      "language": "ru"
+    },
+    {
+      "id": "a2b79e97001523bc",
+      "title": "Ростовская АЭС завершила планово-предупредительный ремонт четвертого энергоблока ВВЭР-1000",
+      "summary": "28 ноября 2026 г. энергоблок № 4 Ростовской АЭС (Электроэнергетический дивизион госкорпорации «Росатом») после завершения планово-предупредительного ремонта (ППР) был включен в сеть, а 29 ноября –…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/01/170385",
+      "published_at": "2026-12-01T16:20:06Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "reactors",
+      "language": "ru"
+    },
+    {
+      "id": "60674ff85aff97a0",
+      "title": "«Росатом МеталлТех» развивает систему современного профессионального обучения травматологов-ортопедов",
+      "summary": "В Санкт-Петербурге прошел двухдневный научно-образовательный практикум для травматологов-ортопедов «Остеосинтез: от теории к практике», организованный ООО «Росатом МеталлТех» (предприятие Топливного…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/01/170384",
+      "published_at": "2026-12-01T16:16:19Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "fuel",
+      "language": "ru"
+    },
+    {
+      "id": "499f93d98c8f81ec",
+      "title": "НИЯУ МИФИ вручил значок из чистого золота трехкратному победителю Олимпиады учителей физики «Лига лучших» Анне Шишкиной",
+      "summary": "Учителю физики из Уфы Анна Шишкина получила почетный золотой значок из рук ректора университета Владимира Шевченко. Награда удостоверяет трехкратную победу Анны Шишкиной в организованной НИЯУ МИФИ…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/01/170383",
+      "published_at": "2026-12-01T16:09:58Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "c8413ec7c69d8928",
+      "title": "На VI Конгрессе молодых учёных состоится панельная сессия «Россия в поиске авторов технологического будущего»",
+      "summary": "Возможности участия молодых учёных в создании новых высокотехнологичных отраслей российской промышленности, перспективы развития научно-промышленной кооперации и механизмы реализации инициативных…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/01/170382",
+      "published_at": "2026-12-01T16:03:11Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "500b6a0ebf39335c",
+      "title": "Молодые ученые «ЦНИИТМАШ» Росатома разработали технологию сложнопрофильной 3D-печати из карбида кремния",
+      "summary": "Молодые ученые Государственного научного центра Российской Федерации – Научно-производственного объединения «Центральный научно-исследовательский институт технологии машиностроения» (ГНЦ РФ НПО…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/01/170381",
+      "published_at": "2026-12-01T15:56:58Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "543308e53cc9c5c0",
+      "title": "First criticality for Indian plant",
+      "summary": "Rajasthan Atomic Power Project unit 8 has achieved first criticality and is expected to be in commercial operation within the next few months.",
+      "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-indian-plant",
+      "published_at": "2026-12-01T15:35:29Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "topic": "reactors",
+      "language": "en"
+    },
+    {
+      "id": "c35b59b155a89711",
+      "title": "Арктический караван в Восточно-Сибирском море. Универсальный атомный ледокол «Сибирь» обеспечивает проводку двух судов в западном направлении. Замыкает караван атомный ледокол «Ямал» со своим теплоходом.",
+      "summary": "👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #фото #Атомфлот",
+      "url": "https://t.me/rosatomru/7587",
+      "published_at": "2026-12-01T15:19:12Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "4c4d5746b658f6bf",
+      "title": "Сеченовский Университет создаст систему «Ядро знаний» для обучения специалистов в области ядерных технологий в медицине",
+      "summary": "На проходящем Московском междисциплинарном международном конгрессе по ядерным технологиям в медицине и онкологии «Университетские клиники» директор Института кластерной онкологии им. профессора Л.Л.…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/01/170379",
+      "published_at": "2026-12-01T15:11:15Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "8a828f78509d7958",
+      "title": "Сотрудник «Прорыва» Росатома принял участие в разработке методологии МАГАТЭ по вероятностному анализу безопасности ядерных установок",
+      "summary": "С 23 по 26 ноября 2026 года руководитель направления обоснования безопасности объектов ЯТЦ и разработки технологий РАО АО «Прорыв» (входит в Госкорпорацию «Росатом») Андрей Никулин принял участие в…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/01/170378",
+      "published_at": "2026-12-01T15:06:39Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "safety",
+      "language": "ru"
+    },
+    {
+      "id": "ddca72eaa009d720",
+      "title": "Seventh unit at Tianwan site commissioned",
+      "summary": "Unit 7 at the Tianwan nuclear power plant in China's Jiangsu province has entered commercial operation, having successfully completed a 100-hour test run at full power, China National Nuclear Corporation announced.",
+      "url": "https://www.world-nuclear-news.org/articles/seventh-unit-at-tianwan-site-commissioned",
+      "published_at": "2026-12-01T14:46:52Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "topic": "reactors",
+      "language": "en"
+    },
+    {
+      "id": "6084273a0d786e2e",
+      "title": "Holtec Completes Fuel Loading As Work Gathers Pace On Palisades Restart",
+      "summary": "Holtec International has completed nuclear fuel loading and reassembled the reactor head at the Palisades nuclear plant in Michigan, achievements the company said are a significant advancement towards restoring the facility to operation. Upon its return to service, Palisades will become the US’s 95th operating commercial nuclear reactor and the first to be revived and refurbished, reversing its May 2022 shutdown and subsequent limited decommissioning. Once it returns to operation the plant will have a minimum additional service life of 30 years",
+      "url": "https://www.nucnet.org/news/holtec-completes-fuel-loading-as-work-gathers-pace-on-palisades-restart-12-2-2026",
+      "published_at": "2026-12-01T14:30:41Z",
+      "source_id": "nucnet",
+      "source": "NucNet",
+      "topic": "reactors",
+      "language": "en"
+    },
+    {
+      "id": "270a2a36e21f77cf",
+      "title": "INL to support Bluecore reactor testing and development",
+      "summary": "California-based maritime nuclear energy system developer Bluecore Energy has announced a partnership with the US Department of Energy's Idaho National Laboratory to test its reactor and work toward a criticality demonstration.",
+      "url": "https://www.world-nuclear-news.org/articles/inl-to-support-bluecore-reactor-testing-development",
+      "published_at": "2026-12-01T14:16:14Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "topic": "reactors",
+      "language": "en"
+    },
+    {
+      "id": "b55030970625690e",
+      "title": "МАГАТЭ провело первый курс повышения квалификации по ядерному праву на русском языке",
+      "summary": "МАГАТЭ провело свой первый курс повышения квалификации по ядерному праву на русском языке, расширив тем самым возможности для юристов и государственных служащих углубить свои знания о международных и…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/01/170376",
+      "published_at": "2026-12-01T14:15:57Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "609ca5b1327024a1",
+      "title": "India’s Rajasthan-8 Achieves First Criticality With Commercial Operation In Coming Months",
+      "summary": "The Rajasthan-8 pressurised heavy water reactor (PHWR) in the northern Indian state of Rajasthan has reached first criticality, state company Nuclear Power Company of India Ltd (NPCIL) announced. NPCIL said the 700-MW plant successfully achieved first criticality on at 03:35 local time on 30 November, following clearance from the Atomic Energy Regulatory Board . NPCIL said Rajasthan-8 is expected to begin commercial operation in this financial year, which ends on 31 March 2027.",
+      "url": "https://www.nucnet.org/news/india-s-rajasthan-8-achieves-first-criticality-with-commercial-operation-in-coming-months-12-2-2026",
+      "published_at": "2026-12-01T13:59:29Z",
+      "source_id": "nucnet",
+      "source": "NucNet",
+      "topic": "reactors",
+      "language": "en"
+    },
+    {
+      "id": "332c8d4bc3f9bc94",
+      "title": "«АЛРОСА» и САФУ разработали технологию производства удобрений и строительных материалов из отходов алмазного месторождения",
+      "summary": "Специалисты «Севералмаза» (входит в АЛРОСА) совместно с учёными САФУ разработали инновационную технологию, которая позволяет создавать из отработанной породы алмазодобывающего производства удобрения…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/01/170374",
+      "published_at": "2026-12-01T13:20:15Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "686a255107b157d8",
+      "title": "«Росатом» представил результаты летне-осенней навигации на Северном морском пути",
+      "summary": "В период летне-осенней навигации общий грузопоток впервые в истории перевозок по Северному морскому пути (СМП) превысил 40 млн тонн – против 37 млн тонн по итогам всего прошлого года. В финале сезона…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/01/170372",
+      "published_at": "2026-12-01T13:07:42Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "fefde1299344c9eb",
+      "title": "За 19 лет можно прожить несколько жизней 👌",
+      "summary": "А «Росатом» за это время будто прожил больше 120: столько направлений бизнеса объединяют его семь букв. В Москве прошел «Атомный медиадень», приуроченный к 19-й годовщине подписания Президентом России в 2007 году федерального закона об учреждении Госкорпорации. Это открытый разговор с журналистами о главном — из первых уст. 🗣 Генеральный директор «Росатома» Алексей Лихачев рассказал о развитии атомной энергетики в России и мире, ключевых проектах и укреплении технологического суверенитета.",
+      "url": "https://t.me/rosenergoatom/3912",
+      "published_at": "2026-12-01T12:30:37Z",
+      "source_id": "rosenergoatom",
+      "source": "Росэнергоатом",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "cb6915947348e347",
+      "title": "«Росатом» назвал лауреатов премии для молодых ученых",
+      "summary": "В этом году награды в области науки и инноваций присуждены за: 🏆 Разработки в области 3D-печати деталей из карбида кремния для энергетики и авиации. 🏆 Создание приборов для синхротрона «СКИФ». 🏆 Организацию первого в России полного цикла производства радиоизотопа тербий-161 для терапии рака. О своих работах лауреаты расскажут на стенде «Росатом» на VI Конгрессе молодых ученых 3 декабря.",
+      "url": "https://t.me/rosatomru/7584",
+      "published_at": "2026-12-01T12:28:40Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "topic": "fuel",
+      "language": "ru"
+    },
+    {
+      "id": "47875b1c7921f9a7",
+      "title": "Росатом pinned a photo",
+      "summary": "",
+      "url": "https://t.me/rosatomru/7583",
+      "published_at": "2026-12-01T12:03:11Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "topic": "international",
+      "language": "en"
+    },
+    {
+      "id": "ba7b1b66de1dd4f2",
+      "title": "«Хиагда» начала строительство добычного полигона Намаруского месторождения урана",
+      "summary": "В начале года специалисты горнорудного дивизиона «Росатома» создали подводящую инфраструктуру: автомобильные дороги, линии электропередачи и магистральный трубопровод от месторождения до технологического узла закисления центральной производственной площадки. Монтаж оборудования добычного полигона теперь ведут непосредственно «с колёс», что обеспечивает высокий темп строительно-монтажных работ.",
+      "url": "https://t.me/rosatomru/7582",
+      "published_at": "2026-12-01T11:57:43Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "topic": "construction",
+      "language": "ru"
+    },
+    {
+      "id": "d07bc59fc1d8fa28",
+      "title": "IAEA ATLAS Initiative Holds First Steering Committee Meeting amid Strong International Participation",
+      "summary": "",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-atlas-initiative-holds-first-steering-committee-meeting-amid-strong-international-participation",
+      "published_at": "2026-12-01T10:39:00Z",
+      "source_id": "iaea",
+      "source": "IAEA",
+      "topic": "international",
+      "language": "en"
+    },
+    {
+      "id": "827286da10b61e0f",
+      "title": "India’s Kaiga-1 Nuclear Plant Returns To Grid After Major Refurbishment",
+      "summary": "Nuclear Power Corporation of India (NPCIL) announced that it has reconnected Unit 1 of the Kaiga nuclear power station to the electricity grid following a major refurbishment that lasted 607 days. NPCIL said the 220-MW pressurised heavy water reactor (PHWR), in the southwestern state of Karnataka, was synchronised with the grid at 13:58 local time on 29 November.",
+      "url": "https://www.nucnet.org/news/india-s-kaiga-1-nuclear-plant-returns-to-grid-after-major-refurbishment-12-2-2026",
+      "published_at": "2026-12-01T10:21:33Z",
+      "source_id": "nucnet",
+      "source": "NucNet",
+      "topic": "reactors",
+      "language": "en"
+    },
+    {
+      "id": "a87057f3e817c8cf",
+      "title": "Korea to supply more nuclear fuel for Barakah",
+      "summary": "South Korea's KEPCO Nuclear Fuel has confirmed the supply of an additional six cycles of nuclear fuel to the Barakah nuclear power plant in the UAE.",
+      "url": "https://www.world-nuclear-news.org/articles/korea-to-supply-more-nuclear-fuel-for-barakah",
+      "published_at": "2026-12-01T09:45:19Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "topic": "fuel",
+      "language": "en"
+    },
+    {
+      "id": "3b7a25fbe40a1e95",
+      "title": "IAEA and International Laboratories Confirm Marine Monitoring Data Reported by Japan under Additional Measures",
+      "summary": "",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-and-international-laboratories-confirm-marine-monitoring-data-reported-by-japan-under-additional-measures",
+      "published_at": "2026-12-01T08:39:00Z",
+      "source_id": "iaea",
+      "source": "IAEA",
+      "topic": "international",
+      "language": "en"
+    },
+    {
+      "id": "e903d7c09ad83999",
+      "title": "NRC issues licence for world's first commercial laser enrichment plant",
+      "summary": "The US regulator has issued a special nuclear material licence authorising the construction and operation of Global Laser Enrichment's planned Paducah Laser Enrichment Facility in Paducah, Kentucky.",
+      "url": "https://www.world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant",
+      "published_at": "2026-12-01T08:33:55Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "topic": "construction",
+      "language": "en"
+    },
+    {
+      "id": "56a282cc38c74e18",
+      "title": "Алексей Лихачев открыл «Атомный медиадень» в Москве",
+      "summary": "Событие приурочили к 19-й годовщине подписания Президентом федерального закона об учреждении госкорпорации. Генеральный директор «Росатома» Алексей Лихачёв представил обзор текущего положения дел в атомной промышленности. Особое внимание уделил сооружению энергоблоков в стране и мире, укреплению технологического суверенитета и планам развития на ближайшие годы. Встреча продолжилась открытой сессией вопросов и ответов.",
+      "url": "https://t.me/rosatomru/7581",
+      "published_at": "2026-12-01T08:21:24Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "topic": "reactors",
+      "language": "ru"
+    },
+    {
+      "id": "4e75f1e10102240f",
+      "title": "Сегодня у госкорпорации «Росатом» день рождения!",
+      "summary": "👌 Подписывайтесь на «Росатом» | Оставляйте «бусты»",
+      "url": "https://t.me/rosatomru/7572",
+      "published_at": "2026-12-01T06:00:41Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "fe2b230597fa21ff",
+      "title": "IAEA and Urenco Renew Partnership on Workforce Development, with Total Contributions Exceeding €1 Million",
+      "summary": "",
+      "url": "http://www.iaea.org/newscenter/news/iaea-and-urenco-renew-partnership-on-workforce-development-with-total-contributions-exceeding-eur1-million",
+      "published_at": "2026-12-01T06:00:00Z",
+      "source_id": "iaea",
+      "source": "IAEA",
+      "topic": "international",
+      "language": "en"
+    },
     {
       "id": "048fc7431e62115b",
       "title": "IAEA Follow-up Mission Reviews Finland’s Nuclear and Radiation Safety Framework and Radioactive Waste Management",
@@ -2161,17 +2480,6 @@
       "language": "ru"
     },
     {
-      "id": "72262f7c157375e9",
-      "title": "Профорганизация ППГХО подвела итоги осеннего турнира «Что? Где? Когда?»",
-      "summary": "В Краснокаменске состоялся седьмой осенний турнир «Что? Где? Когда?». Организаторами интеллектуального состязания выступили первичная профсоюзная организация ПАО «ППГХО» и молодежный актив…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/20/170077",
-      "published_at": "2026-11-20T06:29:25Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
       "id": "853a76a51db7a6f4",
       "title": "Update 376 – IAEA Director General Statement on Situation in Ukraine",
       "summary": "",
@@ -2183,28 +2491,6 @@
       "language": "en"
     },
     {
-      "id": "bb2506162f1db490",
-      "title": "Третий и четвертый энергоблоки АЭС «Кори» в Южной Корее возобновят работу в 2027 году",
-      "summary": "Компания Korea Hydro & Nuclear Power (KHNP) получила разрешение от Комиссии по ядерной безопасности Южной Кореи на продление срока эксплуатации энергоблоков № 3 и № 4 АЭС «Кори» еще на 10 лет…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/19/170076",
-      "published_at": "2026-11-19T18:40:29Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "reactors",
-      "language": "ru"
-    },
-    {
-      "id": "6eaae41263ada283",
-      "title": "ВМС США выбрали микрореактор компании Radiant для размещения на военно-морской базе Крейн",
-      "summary": "Военно-морские силы США выбрали микрореактор Kaleidos компании Radiant для размещения на военно-морской базе Крейн в штате Индиана. Ранее компания Radiant уже была выбрана в качестве партнера Армии…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/19/170075",
-      "published_at": "2026-11-19T18:31:24Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "reactors",
-      "language": "ru"
-    },
-    {
       "id": "d8066dd27915f69a",
       "title": "Президент Намибии призвала к развитию атомной энергетики",
       "summary": "Президент Намибии д-р Нетумбо Нанди-Ндайтва призвала к решительному переходу на атомную энергетику.",
@@ -2213,28 +2499,6 @@
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
       "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "eefbc643f2bfbd5d",
-      "title": "Исследование: портам следует начинать подготовку к внедрению передовых ядерных технологий",
-      "summary": "Согласно совместному докладу Британской ассоциации портов (British Ports Association) и общества Lloyd's Register, портам необходимо приступить к системному планированию использования передовых…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/19/170074",
-      "published_at": "2026-11-19T18:17:01Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "048ac61df9b60884",
-      "title": "Турецкая нефтеперерабатывающая компания рассмотрит возможность внедрения малых модульных реакторов",
-      "summary": "Крупнейшая в Турции нефтеперерабатывающая компания TÜPRAŞ подписала соглашение с Агентством США по торговле и развитию (USTDA) о финансировании технической помощи. Цель — оценить потенциал…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/19/170073",
-      "published_at": "2026-11-19T18:08:55Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "reactors",
       "language": "ru"
     },
     {
@@ -2282,17 +2546,6 @@
       "language": "en"
     },
     {
-      "id": "d68733300511c042",
-      "title": "«Парус электро» Росатома создал быструю зарядную станцию «Революция» для автомагистралей",
-      "summary": "На выставке «Транспорт России – 2026» в Гостином дворе «Росатом» презентовал новую быструю зарядную станцию «Революция». Ее разработала компания «Парус электро» (входит в дивизион «АСУ ТП и…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/19/170071",
-      "published_at": "2026-11-19T15:00:58Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
       "id": "c273776ae893a590",
       "title": "Zeno Power испытала электрический прототип подводной ядерной батареи на морском дне",
       "summary": "Компания Zeno Power провела двухнедельные испытания прототипа подводной энергетической установки в контролируемых морских условиях у побережья штата Вашингтон (США).",
@@ -2334,28 +2587,6 @@
       "source_id": "rosenergoatom",
       "source": "Росэнергоатом",
       "topic": "construction",
-      "language": "ru"
-    },
-    {
-      "id": "68e75e821621d4d8",
-      "title": "Институт органического синтеза УрО РАН получил экономичные органические красители для полупрозрачных солнечных панелей",
-      "summary": "Химики Института органического синтеза имени И. Я. Постовского УрО РАН с помощью недорогой и экологичной технологии получили два новых органических красителя, которые могут лечь в основу материалов…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/19/170070",
-      "published_at": "2026-11-19T13:49:01Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "f8edf95327c34cf6",
-      "title": "«Росатом» удостоен премии «Investment Leaders Award 2026» за фестиваль русской культуры «Марьинская балалайка» в Удомле",
-      "summary": "В Москве, в Центре международной торговли состоялась церемония вручения премии Investment Leaders Award 2026, объединившая представителей инвестиционного сообщества России. Победителей определил…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/19/170068",
-      "published_at": "2026-11-19T13:19:41Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "economy",
       "language": "ru"
     },
     {
@@ -2432,28 +2663,6 @@
       "published_at": "2026-11-19T08:05:33Z",
       "source_id": "rosatom",
       "source": "Росатом",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "37807b20d68ef9c8",
-      "title": "ИЯФ СО РАН и РУДН математически смоделировали проникновение водорода в вольфрам в термоядерных реакторах",
-      "summary": "Специалисты Института ядерной физики им. Г.И. Будкера СО РАН (ИЯФ СО РАН) и Математического института им. С.М. Никольского Российского университета дружбы народов им. Патриса Лумумбы (РУДН) провели…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/19/170041",
-      "published_at": "2026-11-19T07:02:56Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "reactors",
-      "language": "ru"
-    },
-    {
-      "id": "8d042ad4fd42134f",
-      "title": "Миссия МАГАТЭ оценила применимость Конвенции о дополнительной компенсации за ядерный ущерб в Сальвадоре",
-      "summary": "Сальвадор планирует предпринять шаги по присоединению к ключевой международной конвенции о гражданской ответственности за ядерный ущерб, поскольку страна продвигается в реализации планов по внедрению…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/19/170040",
-      "published_at": "2026-11-19T06:49:47Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
       "topic": "international",
       "language": "ru"
     },
@@ -3723,17 +3932,6 @@
       "language": "en"
     },
     {
-      "id": "45b984e16107c5e6",
-      "title": "МАГАТЭ выпустило документ о новых подходах в деле привлечения средств для атомной энергетики",
-      "summary": "МАГАТЭ выпустило документ о новых подходах в деле привлечения средств для атомной энергетики.",
-      "url": "http://atominfo.ru/newsz10/a0145.htm",
-      "published_at": "2026-11-11T16:34:27Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
       "id": "47465351d7d60ade",
       "title": "OPG set to revise timeline and cost of first SMR unit",
       "summary": "The first of four BWRX-300 small modular reactors under construction at the Darlington New Nuclear Project will not be completed within the previously planned timeline or cost, Ontario Power Generation has said.",
@@ -4042,17 +4240,6 @@
       "language": "en"
     },
     {
-      "id": "db75c17f2136aae5",
-      "title": "Estonia narrows search for nuclear power plant location",
-      "summary": "The search for a site for Estonia's first nuclear power plant will now focus on three locations, all in the municipality of Viru-Nigula, about 120 kilometres east of Tallin, after three locations in Lüganuse municipality were ruled out for security reasons.",
-      "url": "https://www.world-nuclear-news.org/articles/estonia-narrows-search-for-nuclear-power-plant-location",
-      "published_at": "2026-11-09T15:27:23Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "international",
-      "language": "en"
-    },
-    {
       "id": "4a7c6b812baace0b",
       "title": "Глава «Росатома» Алексей Лихачёв обратился к участникам и гостям чемпионата.",
       "summary": "👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #цитата #АлексейЛихачев #хайтек2026",
@@ -4073,17 +4260,6 @@
       "source": "Росатом",
       "topic": "construction",
       "language": "ru"
-    },
-    {
-      "id": "7d61ec2f8abf5269",
-      "title": "Cernavodă units returning to operation after three months",
-      "summary": "Nuclearelectrica and the Romanian government are working on long-term solutions to avoid a repeat of the Cernavodă units being shut down because of drought causing abnormally low water levels in the Danube.",
-      "url": "https://www.world-nuclear-news.org/articles/cernavoda-units-return-to-operation-after-three-months",
-      "published_at": "2026-11-09T14:13:35Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "international",
-      "language": "en"
     },
     {
       "id": "923c32d883b528d2",
@@ -4127,39 +4303,6 @@
       "source_id": "iaea",
       "source": "IAEA",
       "topic": "safety",
-      "language": "en"
-    },
-    {
-      "id": "10a798577bcb7351",
-      "title": "Canadian budget sets out nuclear investments",
-      "summary": "The budget released by the Canadian government provides funding for a strategy to double grid capacity by 2050, as well as investments in nuclear energy and critical minerals.",
-      "url": "https://www.world-nuclear-news.org/articles/canadian-budget-sets-out-nuclear-investments",
-      "published_at": "2026-11-09T12:34:13Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "economy",
-      "language": "en"
-    },
-    {
-      "id": "d141453c9601ea8f",
-      "title": "ASNR opens passive safety system testing facility",
-      "summary": "France's nuclear safety regulator has inaugurated new research infrastructure and facilities at its Cadarache site for studying the reliability of passive safety systems. It aims to generate the scientific knowledge necessary for the independent safety assessment of innovative reactors and small modular reactors.",
-      "url": "https://www.world-nuclear-news.org/articles/asnr-opens-passive-safety-system-testing-facility",
-      "published_at": "2026-11-09T11:54:36Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
-    },
-    {
-      "id": "433fa185ed5aaeed",
-      "title": "Concrete work completed for Akkuyu 4's turbine unit",
-      "summary": "More than 2,240 cubic metres of concrete was used to complete the turbine building foundation for Turkey's Akkuyu Nuclear Power Plant's fourth unit.",
-      "url": "https://www.world-nuclear-news.org/articles/concrete-work-completed-for-akkuyu-4s-turbine-unit",
-      "published_at": "2026-11-09T10:32:29Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "construction",
       "language": "en"
     },
     {
@@ -4207,28 +4350,6 @@
       "language": "en"
     },
     {
-      "id": "929099823eccc6de",
-      "title": "Бетонирование фундамента турбоагрегата на четвертом энергоблоке АЭС «Аккую» (Турция)",
-      "summary": "👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #фото #АЭСАккую",
-      "url": "https://t.me/rosatomru/7478",
-      "published_at": "2026-11-06T12:38:09Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "construction",
-      "language": "ru"
-    },
-    {
-      "id": "f99f9095b7befc9c",
-      "title": "Машиностроители «Росатома» изготовили ключевое оборудование для первого блока АЭС «Эль-Дабаа» (Египет)",
-      "summary": "На производственном комплексе «Ижора» в Санкт-Петербурге завершили изготовление внутрикорпусных устройств и крышки реактора ВВЭР-1200 для первого блока первой египетской АЭС. Эти изделия формируют основу активной зоны реактора, обеспечивая ее герметичность и безопасность. 👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #новость #АЭСЭльДабаа #РосатомМашиностроение",
-      "url": "https://t.me/rosatomru/7477",
-      "published_at": "2026-11-06T11:01:20Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "reactors",
-      "language": "ru"
-    },
-    {
       "id": "1a80ae611d7c6767",
       "title": "IAEA Mission Reviews the Russian Federation’s Regulatory Framework for Nuclear and Radiation Safety",
       "summary": "",
@@ -4238,28 +4359,6 @@
       "source": "IAEA",
       "topic": "safety",
       "language": "en"
-    },
-    {
-      "id": "2204adc40fe89740",
-      "title": "Эффект каракури: нововоронежские атомщики в 4 раза ускорили ремонтную операцию благодаря рационализаторскому решению",
-      "summary": "В цехе централизованного ремонта Нововоронежской АЭС внедрили винтовые распорные приспособления типа каракури, позволяющие полностью исключить ручной труд и существенно сократить время обработки так называемых шовных труб (их используют для технологических трубопроводов, где давление и температура не экстремальные). Ранее из-за неровностей проката при обработке на станке возникали провалы по окружности, и изделие приходилось дорабатывать вручную. Над одной трубой трудились не менее трех слесарей.",
-      "url": "https://t.me/rosatomru/7475",
-      "published_at": "2026-11-06T07:07:12Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "82d0fcc6644eaab5",
-      "title": "Сооружение второго энергоблока Курской АЭС-2. Строители возводят здание турбины и башенную испарительную градирню.",
-      "summary": "👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #фото #КурскаяАЭС",
-      "url": "https://t.me/rosatomru/7474",
-      "published_at": "2026-11-05T14:37:22Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "reactors",
-      "language": "ru"
     },
     {
       "id": "3c98727c05c1d28b",
@@ -4282,17 +4381,6 @@
       "source": "IAEA",
       "topic": "international",
       "language": "en"
-    },
-    {
-      "id": "df61175b317d0c1c",
-      "title": "Ростехнадзор подтвердил готовность «Росатома» к сооружению Смоленской АЭС-2",
-      "summary": "Комиссия Федеральной службы по экологическому, технологическому и атомному надзору провела в Десногорске целевую выездную инспекцию. Эксперты проанализировали документацию по обоснованию безопасности, программы обеспечения качества, результаты инженерных изысканий, вопросы кадрового обеспечения, организации строительного контроля и взаимодействия с подрядными организациями. Также комиссия посетила строительную площадку Смоленской АЭС-2. По результатам выдан акт о готовности к сооружению новых энергоблоков.",
-      "url": "https://t.me/rosatomru/7473",
-      "published_at": "2026-11-05T12:42:16Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "construction",
-      "language": "ru"
     },
     {
       "id": "820349bbe520c6a6",
