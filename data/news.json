@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:49:50Z",
+  "generated_at": "2026-12-05T07:43:40Z",
   "sources": [
     {
       "status": "updated",
@@ -10,8 +10,8 @@
       "article_count": 80
     },
     {
-      "status": "cached",
-      "error": "timed out",
+      "status": "updated",
+      "error": "",
       "id": "atominfo",
       "name": "AtomInfo.Ru",
       "site": "http://atominfo.ru",
@@ -59,6 +59,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "74e611a29281a8d4",
+      "title": "На Конгрессе молодых ученых обсудили вызовы, которые ставит перед научным сообществом эра искусственного интеллекта.",
+      "summary": "👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #цитата #РосатомНаука #УченыеРосатома #НЦФМ #КМУ2026",
+      "url": "https://t.me/rosatomru/7615",
+      "published_at": "2026-12-05T07:33:09Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "a6f6a3e085513ba6",
+      "title": "РФЯЦ-ВНИИЭФ о нештатной ситуации, повлёкшей гибель сотрудников",
+      "summary": "РФЯЦ-ВНИИЭФ на официальной странице во \"Вконтакте\" сообщил следующее .",
+      "url": "http://atominfo.ru/newsz10/a0255.htm",
+      "published_at": "2026-12-04T17:20:33Z",
+      "source_id": "atominfo",
+      "source": "AtomInfo.Ru",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "6c6a486153b760c3",
+      "title": "GLE - выдана лицензия NRC",
+      "summary": "Комиссия по ядерному регулированию (NRC) США выдала компании Global Laser Enrichment лицензию на строительство и эксплуатацию завода по лазерному обогащению в Падьюке (округ Маккракен, штат Кентукки).",
+      "url": "http://atominfo.ru/newsz10/a0254.htm",
+      "published_at": "2026-12-04T17:15:20Z",
+      "source_id": "atominfo",
+      "source": "AtomInfo.Ru",
+      "topic": "construction",
+      "language": "ru"
+    },
     {
       "id": "373a8f106491626a",
       "title": "EU launches fusion energy strategy",
@@ -280,6 +313,17 @@
       "language": "en"
     },
     {
+      "id": "183a67964a1d2aab",
+      "title": "Пусковой блок Sanao-2 выведен на критику",
+      "summary": "Реакторная установка пускового блока Sanao-2 (Саньяо-2, Китай) была впервые выведена на МКУ 1 декабря 2026 года, сообщили в китайской корпорации CGN.",
+      "url": "http://atominfo.ru/newsz10/a0253.htm",
+      "published_at": "2026-12-04T10:45:21Z",
+      "source_id": "atominfo",
+      "source": "AtomInfo.Ru",
+      "topic": "reactors",
+      "language": "ru"
+    },
+    {
       "id": "6210991f3b0d5d35",
       "title": "Doosan Enerbility gets funding for dedicated SMR plant",
       "summary": "The Export-Import Bank of Korea has said it will provide a total of KRW700 billion (USD520 million) in financing to Doosan Enerbility for its planned small modular reactor production plant in Changwon, South Gyeongsang province.",
@@ -289,6 +333,17 @@
       "source": "World Nuclear News",
       "topic": "reactors",
       "language": "en"
+    },
+    {
+      "id": "76dda4c62faf374a",
+      "title": "РФЯЦ-ВНИИЭФ сообщил о нештатной ситуации в ходе проведения плановых работ",
+      "summary": "РФЯЦ-ВНИИЭФ на официальной странице во \"Вконтакте\" сообщил о нештатной ситуации в ходе проведения плановых работ вечером 3 декабря 2026 года.",
+      "url": "http://atominfo.ru/newsz10/a0252.htm",
+      "published_at": "2026-12-04T09:17:25Z",
+      "source_id": "atominfo",
+      "source": "AtomInfo.Ru",
+      "topic": "international",
+      "language": "ru"
     },
     {
       "id": "cd3e09d9e556e117",
@@ -4240,66 +4295,11 @@
       "language": "ru"
     },
     {
-      "id": "6eb39f1ddda48251",
-      "title": "Прошло очередное заседание оперативного штаба на площадке сооружения Смоленской АЭС-2",
-      "summary": "Очередное заседание оперативного штаба состоялось на площадке сооружения Смоленской АЭС-2, сообщается на сайте \"Росэнергоатома\".",
-      "url": "http://atominfo.ru/newsz10/a0159.htm",
-      "published_at": "2026-11-13T07:09:45Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "construction",
-      "language": "ru"
-    },
-    {
-      "id": "a1f2858ef4a67bfe",
-      "title": "Candu Energy подготовит ТЭО для шестиблочной АЭС с реакторами CANDU в Турции",
-      "summary": "Компания Candu Energy Inc, входящая в состав компании AtkinsRealis (Канада), и турецкая государственная компания TUNAS подписали соглашение о переходе к новому этапу проработки проекта строительства АЭС.",
-      "url": "http://atominfo.ru/newsz10/a0158.htm",
-      "published_at": "2026-11-12T18:23:20Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "construction",
-      "language": "ru"
-    },
-    {
-      "id": "9a6b4ac88c48c457",
-      "title": "На энергоблоке №1 АЭС Lufeng установлен первый парогенератор",
-      "summary": "Первый из двух парогенераторов установлен в проектное положение на строящемся блоке №1 АЭС Lufeng (Луфэн, Китай) , сообщила компания China Nuclear Industry 23 Construction Company Limited (CNI23).",
-      "url": "http://atominfo.ru/newsz10/a0157.htm",
-      "published_at": "2026-11-12T18:12:13Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "construction",
-      "language": "ru"
-    },
-    {
-      "id": "32f18194fc3781f8",
-      "title": "Проект Rohil в Раджастхане вышел на стадию землеотвода",
-      "summary": "Подготовка к созданию первого уранового рудника в индийском штате Раджастхан продолжается.",
-      "url": "http://atominfo.ru/newsz10/a0156.htm",
-      "published_at": "2026-11-12T17:48:14Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "fuel",
-      "language": "ru"
-    },
-    {
       "id": "d484c70c513e8da4",
       "title": "Создание глобальной молодёжной атомной платформы обсудили на Мировых атомных днях",
       "summary": "На форуме прошла встреча представителей глобального молодёжного партнёрства «Росатома» - Совета Impact Team 2050 - с руководителями госкорпорации. Impact Team представила результаты национальных молодёжных ядерных диалогов, которые члены совета провели в 15 странах, объединив более 15 тысяч человек. Команда выступила с инициативой сформировать страновые национальные команды Impact Team 2050, а далее создать более крупные объединения – региональные молодёжные атомные платформы.",
       "url": "https://t.me/rosatomru/7510",
       "published_at": "2026-11-12T16:15:50Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "bce7323c8b4217d9",
-      "title": "Старший помощник капитана атомного ледокола «Вайгач» Владимир Егоров выступил спикером в просветительском проекте Российского общества «Знание» «Грани смыслов».",
-      "summary": "👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #видео #Атомфлот",
-      "url": "https://t.me/rosatomru/7509",
-      "published_at": "2026-11-12T15:02:20Z",
       "source_id": "rosatom",
       "source": "Росатом",
       "topic": "international",
