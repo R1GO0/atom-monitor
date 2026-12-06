@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T07:29:39Z",
+  "generated_at": "2026-12-06T20:29:32Z",
   "sources": [
     {
-      "status": "cached",
-      "error": "Remote end closed connection without response",
+      "status": "updated",
+      "error": "",
       "id": "atomic-energy",
       "name": "Атомная энергия 2.0",
       "site": "https://www.atomic-energy.ru",
@@ -55,10 +55,87 @@
       "id": "nucnet",
       "name": "NucNet",
       "site": "https://www.nucnet.org",
-      "article_count": 48
+      "article_count": 46
     }
   ],
   "articles": [
+    {
+      "id": "e6bad80035cbfd3d",
+      "title": "Академик РАН Александр Сергеев: хотим найти новые источники энергии в микромире",
+      "summary": "В 2026 году Национальный центр физики и математики (НЦФМ) в Сарове отметил пятилетие. В числе его приоритетов — создание источника комптоновского излучения, суперкомпьютера с фотонным ускорителем и лазерного комплекса экзаваттного класса. Научный руководитель НЦФМ, академик РАН Александр Сергеев на полях Конгресса молодых ученых рассказал о перспективах этих проектов и возможности рождения частиц из физического вакуума. 👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #Лонгрид #РосатомНаука #УченыеРосатома",
+      "url": "https://t.me/rosatomru/7624",
+      "published_at": "2026-12-06T13:59:58Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "84a555c0ac7dd2c6",
+      "title": "Комиссия по атомной энергии Ирака объявила о планах по развитию ядерной медицины",
+      "summary": "Комиссия по атомной энергии Ирака объявила 6 декабря 2026 года о планах по развитию услуг ядерной медицины в стране.",
+      "url": "http://atominfo.ru/newsz10/a0262.htm",
+      "published_at": "2026-12-06T10:48:19Z",
+      "source_id": "atominfo",
+      "source": "AtomInfo.Ru",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "ac1a3e890f5a9db4",
+      "title": "Три новых проекта малых реакторов прошли на второй этап программы France 2030",
+      "summary": "Три новых проекта малых реакторов были переведены на второй этап программы France 2030. Решение об этом подписал президент Франции Эмманюэль Макрон.",
+      "url": "http://atominfo.ru/newsz10/a0261.htm",
+      "published_at": "2026-12-06T10:42:43Z",
+      "source_id": "atominfo",
+      "source": "AtomInfo.Ru",
+      "topic": "reactors",
+      "language": "ru"
+    },
+    {
+      "id": "f998b319625d765f",
+      "title": "МАГАТЭ выпустило технический документ по экономической оценке малых реакторов",
+      "summary": "МАГАТЭ выпустило технический документ по экономической оценке малых реакторов. В нём подводятся итоги реализованного под эгидой агентства соответствующего проекта координированных исследований (CRP).",
+      "url": "http://atominfo.ru/newsz10/a0260.htm",
+      "published_at": "2026-12-06T09:59:29Z",
+      "source_id": "atominfo",
+      "source": "AtomInfo.Ru",
+      "topic": "reactors",
+      "language": "ru"
+    },
+    {
+      "id": "70905f5ff2f133db",
+      "title": "Канада - тройное удвоение",
+      "summary": "Канада не достигнет своих целевых показателей по выбросам к 2030 году, заявил премьер-министр Марк Карни, которого цитирует World Nuclear News .",
+      "url": "http://atominfo.ru/newsz10/a0259.htm",
+      "published_at": "2026-12-06T09:48:55Z",
+      "source_id": "atominfo",
+      "source": "AtomInfo.Ru",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "16f457ead7ab13ca",
+      "title": "DoE дало старт следующему этапу отбора мест размещения кампусов NLIC",
+      "summary": "Министерство энергетики США (DoE) дало старт следующему этапу процедуры отбора мест размещения кампусов NLIC.",
+      "url": "http://atominfo.ru/newsz10/a0258.htm",
+      "published_at": "2026-12-06T09:18:55Z",
+      "source_id": "atominfo",
+      "source": "AtomInfo.Ru",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "1dbbacab932fafc8",
+      "title": "Демография против рынка труда: где взять нужных специалистов",
+      "summary": "О дисбалансах на российском рынке труда и о том, как госкорпорация выращивает инженеров со школы и что предлагает молодым ученым, рассказала заместитель генерального директора по персоналу «Росатома» Татьяна Терентьева. 👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #Лонгрид",
+      "url": "https://t.me/rosatomru/7623",
+      "published_at": "2026-12-06T08:59:58Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "topic": "international",
+      "language": "ru"
+    },
     {
       "id": "8bf886a9e8186604",
       "title": "«Женщины могут всё»",
@@ -4075,17 +4152,6 @@
       "language": "ru"
     },
     {
-      "id": "5a7a2914e64b6e42",
-      "title": "38 медалей - «Росатом» подтвердил свое национальное лидерство на чемпионате «Хайтек: навыки будущего»",
-      "summary": "На международном чемпионате высокотехнологичных профессий атомщики взяли 22 золотые, 11 серебряных и 5 бронзовых наград. Специальный приз - сертификаты Фонда развития промышленности на 2 млн. рублей - получили инженер цеха тепловой автоматики и измерений Балаковской АЭС Максим Яворницкий и его наставник – инженер Уральского электрохимического комбината Сергей Шишкин. «Росатом» соревновался в 36 компетенциях и выступил организатором 12. Три из них впервые вошли в программу «Хайтека».",
-      "url": "https://t.me/rosatomru/7516",
-      "published_at": "2026-11-13T17:49:45Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
       "id": "abeefba07959250c",
       "title": "Южная Корея и Турция - о сотрудничестве",
       "summary": "Предлагаем вниманию читателей краткий перевод статьи, опубликованной в издании Korea Times.",
@@ -4094,50 +4160,6 @@
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
       "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "6e8958837944f191",
-      "title": "В Сеуле прошло совещание по дукованскому проекту",
-      "summary": "Министр промышленности Южной Кореи Ким Джон Гван заявил, что правительство будет жёстко реагировать на любые действия, подрывающие доверие и сотрудничество внутри Team Korea, после срыва переговоров по строительному контракту для АЭС Dukovany (Дукованы) в Чехии.",
-      "url": "http://atominfo.ru/newsz10/a0167.htm",
-      "published_at": "2026-11-13T17:28:54Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "economy",
-      "language": "ru"
-    },
-    {
-      "id": "ae4b7fab0284ad36",
-      "title": "МАГАТЭ завершило миссию OSART на Shin-Kori-2",
-      "summary": "МАГАТЭ завершило миссию OSART на энергоблоке Shin-Kori-2 (Шин-Кори-2) в Южной Корее.",
-      "url": "http://atominfo.ru/newsz10/a0166.htm",
-      "published_at": "2026-11-13T17:17:24Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "reactors",
-      "language": "ru"
-    },
-    {
-      "id": "ad9e4d99d838c0c7",
-      "title": "Huaneng Power направит 315 млн юаней на увеличение капитала Shidaowan Nuclear",
-      "summary": "Компания Huaneng Power International, Inc. (Китай) подписала 27 октября 2026 года соглашение об увеличении уставного капитала компании Huaneng Shidaowan Nuclear Power Development Co., Ltd. (Shidaowan Nuclear).",
-      "url": "http://atominfo.ru/newsz10/a0165.htm",
-      "published_at": "2026-11-13T16:34:36Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "a93c3bd052f46eb8",
-      "title": "✅ «Росатом» провел Мировые атомные дни в Турции",
-      "summary": "✅ На АЭС «Аккую» протестировали главный защитный барьер первого энергоблока ✅ Лучшие рабочие и инженеры «Росатома» приняли участие в чемпионате «Хайтек: навыки будущего» ✅ Ученый «Росатома» Алексей Дуб получил международную премию ✅ «Росатом» подтвердил статус одного из ведущих работодателей России 👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #дайджест #АтомнаяНеделя",
-      "url": "https://t.me/rosatomru/7515",
-      "published_at": "2026-11-13T15:36:42Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "reactors",
       "language": "ru"
     },
     {
@@ -4174,17 +4196,6 @@
       "language": "ru"
     },
     {
-      "id": "ab543f688f9f6f2e",
-      "title": "Первый ММР в Канаде не уложится в сроки и бюджет",
-      "summary": "Компания Ontario Power Generation (OPG, Канада) объявила, что строящийся блок Darlington SMR1 (Дарлингтон ММР-1) с малым модульным реактором BWRX-300 не будет введён в коммерческую эксплуатацию к ранее заявленному сроку (октябрь 2030 года) и не уложится в ранее раскрытую смету (5,4-5,5 миллиарда долларов США).",
-      "url": "http://atominfo.ru/newsz10/a0164.htm",
-      "published_at": "2026-11-13T14:40:59Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "reactors",
-      "language": "ru"
-    },
-    {
       "id": "21cbe34f459373be",
       "title": "Минута живых эмоций с компетенции Управление коммуникациями",
       "summary": "Екатерина Соловьева (Росэнергоатом) и ее эксперт Валентина Поварова (Нв АЭС) стали золотыми чемпионами Хайтек! Вдвойне радуемся, что бронза у нашей выпускницы школы атомных коммуникаций Mediaskills, студентки ДВФУ Валерии Большаковой, которая скоро пополнит ряды коммуникаторов атомной отрасли. Вот тебе и pr-лифт",
@@ -4215,17 +4226,6 @@
       "source_id": "rosenergoatom",
       "source": "Росэнергоатом",
       "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "a048cbab644382d5",
-      "title": "Турция рассчитывает определить партнёров по строительству АЭС Синоп в ближайшие месяцы",
-      "summary": "Турция рассчитывает определить партнёров по строительству АЭС \"Синоп\" в ближайшие месяцы.",
-      "url": "http://atominfo.ru/newsz10/a0163.htm",
-      "published_at": "2026-11-13T14:04:55Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "construction",
       "language": "ru"
     },
     {
@@ -5172,28 +5172,6 @@
       "source_id": "iaea",
       "source": "IAEA",
       "topic": "safety",
-      "language": "en"
-    },
-    {
-      "id": "e3ee5d0b0d33fc25",
-      "title": "Hot Testing Begins At China’s Linglong-1 Small Modular Reactor",
-      "summary": "China’s Linglong-1 small modular reactor (SMR) demonstration plant is undergoing hot functional testing, according to unconfirmed reports in local media. The local China News Service reported that the workers at the plant, under construction at the Changjiang nuclear power site in Hainan province in south China, were aiming to meet targets for fuel loading and grid connection before the end of 2026.",
-      "url": "https://www.nucnet.org/news/hot-testing-begins-at-china-s-linglong-1-small-modular-reactor-10-3-2026",
-      "published_at": "2026-10-07T12:40:53Z",
-      "source_id": "nucnet",
-      "source": "NucNet",
-      "topic": "construction",
-      "language": "en"
-    },
-    {
-      "id": "a3f9a7a5e552d896",
-      "title": "Constellation To Invest $4.3 Billion In New Nuclear Capacity After Deal With Google",
-      "summary": "Google and Constellation Energy have announced a long-term collaboration to bring 890 MW of new nuclear capacity onto the grid to meet growing demand and increase grid reliability. The 20-year power purchase agreement will enable investments in new equipment and technology at 11 Constellation-owned nuclear units in Illinois, Pennsylvania, and New Jersey, increasing thermal and electrical efficiency to unlock additional reliable, firm power to serve the grid.",
-      "url": "https://www.nucnet.org/news/constellation-to-invest-usd4-3-billion-in-new-nuclear-capacity-after-deal-with-google-10-3-2026",
-      "published_at": "2026-10-07T10:04:48Z",
-      "source_id": "nucnet",
-      "source": "NucNet",
-      "topic": "economy",
       "language": "en"
     }
   ]
