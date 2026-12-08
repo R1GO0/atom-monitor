@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-07T08:06:26Z",
+  "generated_at": "2026-12-08T01:58:27Z",
   "sources": [
     {
-      "status": "updated",
-      "error": "",
+      "status": "cached",
+      "error": "Remote end closed connection without response",
       "id": "atomic-energy",
       "name": "Атомная энергия 2.0",
       "site": "https://www.atomic-energy.ru",
       "article_count": 80
     },
     {
-      "status": "cached",
-      "error": "[Errno 104] Connection reset by peer",
+      "status": "updated",
+      "error": "",
       "id": "atominfo",
       "name": "AtomInfo.Ru",
       "site": "http://atominfo.ru",
@@ -31,7 +31,7 @@
       "id": "rosenergoatom",
       "name": "Росэнергоатом",
       "site": "https://rosenergoatom.ru",
-      "article_count": 45
+      "article_count": 46
     },
     {
       "status": "updated",
@@ -59,6 +59,138 @@
     }
   ],
   "articles": [
+    {
+      "id": "11a8cc53af25f70b",
+      "title": "Fuel and materials for US SMR designs to be tested in Dutch reactor",
+      "summary": "Dutch nuclear service provider NRG-Pallas is to conduct irradiation testing of graphite and reactor pressure vessel steel for use in Kairos Power's KP-FHR reactor. It will also test nuclear fuel for NANO Nuclear Energy's KRONOS MMR microreactor.",
+      "url": "https://www.world-nuclear-news.org/articles/fuel-and-materials-for-us-smr-designs-to-be-tested-in-dutch-reactor",
+      "published_at": "2026-12-07T16:18:20Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "topic": "reactors",
+      "language": "en"
+    },
+    {
+      "id": "12b7362f71d54a23",
+      "title": "Евгений Абакумов: наши разработки есть даже в космосе",
+      "summary": "В каких отраслях находят применение результаты исследований атомщиков, как искусственный интеллект становится соавтором новых открытий, какие иностранные компоненты уже удалось заместить отечественными разработками, и почему талантливого ученого нельзя нанять, а нужно вырастить, рассказал заместитель генерального директора госкорпорации \"Росатом\" по науке и стратегии Евгений Абакумов. 👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #Лонгрид #РосатомНаука #УченыеРосатома",
+      "url": "https://t.me/rosatomru/7632",
+      "published_at": "2026-12-07T15:46:20Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "6af665b19e871940",
+      "title": "Kaleidos microreactor to start up at test bed 'in days'",
+      "summary": "Radiant says it is set to become the first microreactor company to test a fully fuelled, commercial-scale microreactor at Idaho National Laboratory's DOME facility after receiving start-up authorisation from the US Department of Energy - and criticality is expected soon.",
+      "url": "https://www.world-nuclear-news.org/articles/kaleidos-microreactor-to-start-up-at-test-bed-in-days",
+      "published_at": "2026-12-07T15:36:33Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "topic": "reactors",
+      "language": "en"
+    },
+    {
+      "id": "d05de4d0068d2455",
+      "title": "Атомоход в деталях. «Росатом» выпустил конструктор ледокола «Ямал»",
+      "summary": "Российский бренд конструкторов «Рубрик» совместно с госкорпорацией и новостной платформой «Дзен» представил коллекционную модель атомного ледокола из 1323 деталей. Дизайнеры воссоздали узнаваемый облик «Ямала»: черный корпус, красную жилую надстройку, две мачты, палубное оборудование. В комплект входят тематическая подставка в виде арктических льдов и стикерпак с забавными цитатами. «Мой любимый атомный ледокол получился очень красивым, – поделилась капитан атомного ледокола «Ямал» Марина Старовойтова.",
+      "url": "https://t.me/rosatomru/7630",
+      "published_at": "2026-12-07T15:00:13Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "topic": "construction",
+      "language": "ru"
+    },
+    {
+      "id": "b4266b2c80df8c7d",
+      "title": "В «Росатоме» изготовили двухтысячную топливную сборку для энергетики будущего",
+      "summary": "Топливо, содержащее отработавшие в АЭС ядерные материалы, производит Центр компетенций госкорпорации по созданию технологий для замыкания ядерного топливного цикла в Железногорске . На этом виде топлива работает энергоблок с реактором на быстрых нейтронах БН-800 Белоярской АЭС, куда «юбилейная» сборка будет загружена в 2027 году. Двух тысяч таких топливных сборок при текущем темпе замен хватает на пять с половиной лет эксплуатации БН-800.",
+      "url": "https://t.me/rosatomru/7628",
+      "published_at": "2026-12-07T14:29:30Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "topic": "reactors",
+      "language": "ru"
+    },
+    {
+      "id": "aa7dd4df74707272",
+      "title": "First delivery for industrial use of Korean robot",
+      "summary": "Hyundai Motor and Kia's Robotics LAB have delivered the first mass-produced MobED next-generation mobile robot platform to the Korea Radioactive Waste Agency to demonstrate its use in the inspection and monitoring of a radioactive waste disposal facility.",
+      "url": "https://www.world-nuclear-news.org/articles/first-delivery-for-industrial-use-of-korean-robot",
+      "published_at": "2026-12-07T14:29:09Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "topic": "international",
+      "language": "en"
+    },
+    {
+      "id": "8e2df06c34e3ff6d",
+      "title": "— А чем будем заправлять реактор будущего?",
+      "summary": "— Уже решили! 🔥 Росатом выбрал топливо для будущего энергоблока № 5 Белоярской АЭС с реактором БН-1200М. Это будет МОКС-топливо — смесь оксидов плутония и обедненного урана. На выбор было два перспективных варианта — МОКС и СНУП. Почему именно МОКС? ✅ Надежность МОКС-топлива подтверждена опытом эксплуатации на энергоблоке № 4 Белоярской АЭС, который полностью перешел на него в 2023 году. ✅ Серийное производство тепловыделяющих сборок с МОКС-топливом уже освоено на Горно-химическом комбинате.",
+      "url": "https://t.me/rosenergoatom/3946",
+      "published_at": "2026-12-07T13:58:19Z",
+      "source_id": "rosenergoatom",
+      "source": "Росэнергоатом",
+      "topic": "reactors",
+      "language": "ru"
+    },
+    {
+      "id": "56a2e999e919d409",
+      "title": "История будущего: лучших фантастов назвали в музее «Атом»",
+      "summary": "В музее наградили победителей II Международной литературной премии в области научной фантастики «История будущего». Она учреждена Фондом содействия развитию научных, просветительских и коммуникационных инициатив «АТОМ» под эгидой «Росатома». 📖 Лучший рассказ - Иван Шадрин, «Петля обратной связи» 📖 Лучший рассказ для детей и подростков - Татьяна Бильская, «Генеративный двор». 📖 Лучшая сценарная заявка - Антон Абрамов, «Вне класса».",
+      "url": "https://t.me/rosatomru/7627",
+      "published_at": "2026-12-07T12:54:09Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "576e3b800faa1c25",
+      "title": "Nuclear-powered icebreaker Leningrad launched",
+      "summary": "The sixth of Russia's nuclear-powered Project 22220 icebreakers, the Leningrad , has been officially launched.",
+      "url": "https://www.world-nuclear-news.org/articles/nuclear-powered-icebreaker-leningrad-launched",
+      "published_at": "2026-12-07T12:28:57Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "topic": "international",
+      "language": "en"
+    },
+    {
+      "id": "642971b9f62fd701",
+      "title": "Атомщиков наградили за волонтерство на международном форуме #МЫВМЕСТЕ",
+      "summary": "В Национальном центре «Россия» прошел международный форум гражданского участия #МЫВМЕСТЕ, объединивший более 10 тыс. участников из 89 регионов России и около 200 иностранных гостей из 39 стран. На форуме наградили лауреатов Международной премии #МЫВМЕСТЕ. В этом году на нее подали 60 633 заявки из 155 стран, в финал вышли 99 участников. 🏆 Снежинск (Челябинская область) с комплексной программой развития гражданской активности и добровольчества «Люди и города» занял 1 место в категории «Территория» в номинации «Муниципальное образование».",
+      "url": "https://t.me/rosatomru/7626",
+      "published_at": "2026-12-07T11:14:09Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "32dd7d76fa19a602",
+      "title": "Zaporizhzhia's external power supply restored",
+      "summary": "External power has been restored to Zaporizhzhia Nuclear Power Plant, ending eleven days of relying on backup diesel generators. A localised ceasefire allowed the repair work to take place.",
+      "url": "https://www.world-nuclear-news.org/articles/zaporizhzhias-external-power-supply-restored",
+      "published_at": "2026-12-07T09:35:01Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "topic": "international",
+      "language": "en"
+    },
+    {
+      "id": "41b3dddba2bd53a5",
+      "title": "«Росатом» возглавил рейтинг работодателей России среди студентов и молодых выпускников",
+      "summary": "Госкорпорация заняла первое место в направлении «инженерно-промышленный комплекс». Исследование провел Центр развития гуманитарных технологий «НОВАЯ ЭРА». В нем приняли участие 1200 респондентов — студентов и выпускников вузов в возрасте до 25 лет из восьми федеральных округов России. Ежегодно в «Росатом» приходят 5500 студентов и выпускников, треть из них – краснодипломники. В атомной отрасли около 30% сотрудников – молодые люди до 35 лет. 👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #новость",
+      "url": "https://t.me/rosatomru/7625",
+      "published_at": "2026-12-07T08:21:12Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "topic": "international",
+      "language": "ru"
+    },
     {
       "id": "8b0724a411aa374e",
       "title": "МАГАТЭ выпустило технический документ по экономической оценке малых модульных реакторов",
@@ -3932,17 +4064,6 @@
       "language": "en"
     },
     {
-      "id": "cb473b6455d4f2dd",
-      "title": "Первая в Турции АЭС «Аккую» с высоты птичьего полета.",
-      "summary": "👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #видео #АЭСАккую",
-      "url": "https://t.me/rosatomru/7522",
-      "published_at": "2026-11-16T14:59:58Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
       "id": "ee2b81331c0f752c",
       "title": "Newcleo, Curio team up for recycled nuclear fuel supply",
       "summary": "France-headquartered innovative nuclear energy company Newcleo is to collaborate with US advanced nuclear recycling technologies firm Curio on the supply of recycled used nuclear fuel and transuranic materials for the production of mixed-oxide fuel at Newcleo's planned US fuel manufacturing facility.",
@@ -3951,17 +4072,6 @@
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
       "topic": "fuel",
-      "language": "en"
-    },
-    {
-      "id": "138f72688033d584",
-      "title": "NRC extends Project Ike review timetable",
-      "summary": "The US regulator has pushed the expected completion date for its review of Orano's application for a licence for its proposed centrifuge enrichment facility back to June 2027 after the company asked for more time to respond to the regulator's questions.",
-      "url": "https://www.world-nuclear-news.org/articles/nrc-extends-project-ike-review-timetable",
-      "published_at": "2026-11-16T14:08:05Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "safety",
       "language": "en"
     },
     {
@@ -3974,61 +4084,6 @@
       "source": "NucNet",
       "topic": "reactors",
       "language": "en"
-    },
-    {
-      "id": "75d79f5c27300037",
-      "title": "Work programme being planned for next year, as Paks II audit continues",
-      "summary": "Construction is continuing and a programme for next year is being prepared, Rosatom said, as Hungary's government continues its review of the Paks II nuclear power project.",
-      "url": "https://www.world-nuclear-news.org/articles/work-programme-being-planned-for-next-year-as-paks-ii-audit-continues",
-      "published_at": "2026-11-16T13:48:42Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "construction",
-      "language": "en"
-    },
-    {
-      "id": "c31926f647dbafcd",
-      "title": "Akkuyu 1 fuel loading 'could start next month'",
-      "summary": "Turkey's first nuclear power unit is preparing for hot tests - with Rosatom hoping that successful completion will allow the start of nuclear fuel loading in December.",
-      "url": "https://www.world-nuclear-news.org/articles/akkuyu-1-fuel-loading-could-start-next-month",
-      "published_at": "2026-11-16T13:18:42Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
-    },
-    {
-      "id": "1a56bf6cf490f60c",
-      "title": "На Мировых атомных днях представители России, Турции, Монголии, МАГАТЭ и Организации бухгалтерского учёта и аудита исламских финансовых учреждений обсудили преимущества “зелёной” трансформации и роль атомной энергетики…",
-      "summary": "👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #цитата #WAD",
-      "url": "https://t.me/rosatomru/7521",
-      "published_at": "2026-11-16T11:28:34Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "economy",
-      "language": "ru"
-    },
-    {
-      "id": "b78ef566b074949a",
-      "title": "На всех парах: на стройку инновационного исследовательского реактора МБИР доставили турбину",
-      "summary": "Паровую турбину для самого мощного в мире быстрого исследовательского реактора сконструировали с применением технологии 3D-моделирования и изготовили на Калужском турбинном заводе. «В основе конструкции — современная турбина серии ПТ-40. При этом была изменена геометрия лопаточного аппарата первой ступени турбины, что обеспечило достижение ее оптимальных технических характеристик с учетом параметров пара исследовательской ядерной установки.",
-      "url": "https://t.me/rosatomru/7520",
-      "published_at": "2026-11-16T09:45:33Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "construction",
-      "language": "ru"
-    },
-    {
-      "id": "4d951ef0ae8e4858",
-      "title": "В Турции прошла ежегодная конференция Платформы по атомной энергетике стран БРИКС",
-      "summary": "Конференция прошла на форуме «Мировые атомные дни» и объединила партнеров Платформы из Бразилии, Египта, Индонезии, Казахстана, Китая, России, Турции, Узбекистана, Эфиопии, ЮАР. Также участвовали президент Нового банка развития Дилма Роуссефф и генеральный директор Всемирной ядерной ассоциации Сама Бильбао-и-Леон. Главный координатор Платформы Элзи Пуле подвела итоги работы Платформы за 2026 год и обозначила планы на 2027 год. Подробности на сайте. 👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #новость #WAD",
-      "url": "https://t.me/rosatomru/7519",
-      "published_at": "2026-11-16T08:40:50Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "international",
-      "language": "ru"
     },
     {
       "id": "dbc71d9fa06e0638",
@@ -4050,17 +4105,6 @@
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
       "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "8223f465fa64b498",
-      "title": "От ядерного топлива до макулатуры: как «Росатом» развивает технологии глубокой переработки",
-      "summary": "«Росатом» развивает технологии в логике экономики замкнутого цикла, которые позволяют полнее использовать ресурсы и сокращать количество отходов. Основой этой работы стали особенности атомной отрасли: сложные технологические процессы, дистанционное управление оборудованием, жесткий контроль за жизненным циклом опасных материалов. Сегодня этот опыт востребован не только в ядерной энергетике, восстановлении загрязненных территорий, но и при переработке промышленных отходов и обращении с бытовыми. Подробнее на сайте.",
-      "url": "https://t.me/rosatomru/7518",
-      "published_at": "2026-11-15T11:04:17Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "fuel",
       "language": "ru"
     },
     {
@@ -4130,17 +4174,6 @@
       "language": "ru"
     },
     {
-      "id": "259eca98f1a00bb4",
-      "title": "Мировые атомные дни стартовали в Турции с молодежной повестки. Программа объединила 250 молодых людей из 35 стран. Смотрите, как это было.",
-      "summary": "👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #видео #WAD",
-      "url": "https://t.me/rosatomru/7517",
-      "published_at": "2026-11-14T07:59:33Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
       "id": "689a287fab3d02e5",
       "title": "ASNR ввела в эксплуатацию исследовательские установки для изучения пассивных систем охлаждения на площадке Кадараш",
       "summary": "Регулятор Франции в области ядерной безопасности и радиационной защиты (ASNR) ввёл в эксплуатацию новые исследовательские объекты на площадке Cadarache (Кадараш) в рамках проекта PASTIS (Passive Systems Thermalhydraulic Investigations for Safety) .",
@@ -4161,17 +4194,6 @@
       "source": "AtomInfo.Ru",
       "topic": "international",
       "language": "ru"
-    },
-    {
-      "id": "1f1dd382a70a5331",
-      "title": "BWXT manufacturing facility expansion complete",
-      "summary": "The CAD80 million (USD56 million) investment in the Cambridge, Ontario facility significantly expands BWX Technologies' capacity to manufacture large-scale nuclear components for both conventional and advanced reactors of all sizes.",
-      "url": "https://www.world-nuclear-news.org/articles/bwxt-manufacturing-facility-expansion-complete",
-      "published_at": "2026-11-13T15:23:46Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
     },
     {
       "id": "e9b8c5446a82c5ae",
@@ -4293,17 +4315,6 @@
       "source": "Росэнергоатом",
       "topic": "safety",
       "language": "ru"
-    },
-    {
-      "id": "6811d83d732e2c52",
-      "title": "Industry urges nuclear recognition in COP31's 35-by-35 pledge",
-      "summary": "The role that nuclear can play in achieving the COP31 summit's pledge to increase electricity to 35% of energy demand by 2035 should be acknowledged, industry leaders have said, with nuclear construction at a 40-year high.",
-      "url": "https://www.world-nuclear-news.org/articles/industry-urges-nuclear-recognition-in-cop31s-35-by-35-pledge",
-      "published_at": "2026-11-13T12:51:20Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "construction",
-      "language": "en"
     },
     {
       "id": "c190d7d92ec2e530",
