@@ -1,4 +1,4 @@
-import { csvWorkbook, excelWorkbook } from "./export.js?v=industry-1";
+import { csvWithImages, csvWorkbook, excelWorkbook, fetchExportImages } from "./export.js?v=export-images-1";
 
 const SOURCE_GROUPS = {
   builders: "Строительство и монтаж",
@@ -42,7 +42,9 @@ const elements = {
   sources: document.querySelector("#source-list"),
   export: document.querySelector("#export-button"),
   exportCsv: document.querySelector("#export-csv"),
+  exportZip: document.querySelector("#export-zip"),
   exportCount: document.querySelector("#export-count"),
+  exportStatus: document.querySelector("#export-status"),
   regionTabs: document.querySelector("#region-tabs"),
   trackerCountry: document.querySelector("#tracker-country"),
   trackerReactor: document.querySelector("#tracker-reactor"),
@@ -51,6 +53,7 @@ const elements = {
   trackerScroll: document.querySelector(".tracker-scroll"),
   trackerStatus: document.querySelector("#tracker-status"),
 };
+let exporting = false;
 
 function safeUrl(value) {
   try {
@@ -261,13 +264,19 @@ function topicLabel(topic) {
   return state.topics[topic] || "Другие новости отрасли";
 }
 
+function newsImagePath(article) {
+  const path = article.image_path || "";
+  return /^data\/images\/[a-f0-9]{24}\.webp$/.test(path) ? path : "";
+}
+
 function renderArticle(article, index) {
   const card = makeNode("article", "news-card");
   card.style.animationDelay = `${Math.min(index, 7) * 35}ms`;
   const body = makeNode("div", "card-body");
-  if (/^data\/images\/[a-f0-9]{24}\.webp$/.test(article.image_path || "")) {
+  const imagePath = newsImagePath(article);
+  if (imagePath) {
     const preview = makeNode("a", "news-image");
-    preview.href = article.image_path;
+    preview.href = imagePath;
     preview.target = "_blank";
     preview.rel = "noopener";
     preview.setAttribute("aria-label", `Открыть изображение к новости «${article.title || "Без заголовка"}»`);
@@ -276,7 +285,7 @@ function renderArticle(article, index) {
     image.loading = "lazy";
     image.decoding = "async";
     image.addEventListener("error", () => preview.remove(), { once: true });
-    image.src = article.image_path;
+    image.src = imagePath;
     preview.append(image);
     body.append(preview);
   }
@@ -345,8 +354,7 @@ function render() {
   elements.feed.setAttribute("aria-busy", "false");
   elements.results.textContent = `${articles.length} ${pluralize(articles.length, "материал", "материала", "материалов")}`;
   elements.exportCount.textContent = String(articles.length);
-  elements.export.disabled = articles.length === 0;
-  elements.exportCsv.disabled = articles.length === 0;
+  updateExportControls(articles);
   elements.empty.hidden = articles.length > 0;
   elements.feed.hidden = articles.length === 0;
 
@@ -426,9 +434,18 @@ function resetFilters() {
   render();
 }
 
-function downloadExport(format) {
+function updateExportControls(articles) {
+  elements.export.disabled = exporting || articles.length === 0;
+  elements.exportCsv.disabled = elements.export.disabled;
+  elements.exportZip.disabled = exporting || !articles.some(newsImagePath);
+}
+
+async function downloadExport(format) {
   const articles = filteredArticles();
-  if (!articles.length) return;
+  if (!articles.length || exporting) return;
+  exporting = true;
+  updateExportControls(articles);
+  elements.exportStatus.textContent = "";
   const rows = [["Заголовок", "Дата публикации (UTC)", "Источник", "Тема", "Язык", "Регион", "Страна",
     "Проект", "Блок", "Тип реактора", "Веха в новости", "Технические параметры",
     "Стоимость", "Упомянутые сроки", "Описание", "Ссылка", "Компании", "Первоисточник", "Автор"]];
@@ -453,12 +470,47 @@ function downloadExport(format) {
     article.primary ? "Да" : "",
     article.author || "",
   ]));
-  const url = URL.createObjectURL(format === "xlsx" ? excelWorkbook(rows) : csvWorkbook(rows));
-  const link = document.createElement("a");
-  link.href = url;
-  link.download = `atom-monitor-${new Date().toISOString().slice(0, 10)}.${format}`;
-  link.click();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  const paths = articles.map(newsImagePath);
+  const excel = format === "xlsx";
+  const archive = format === "zip";
+  if (excel) rows[0].push("Изображение");
+  rows[0].push("Ссылка на изображение");
+  if (archive) rows[0].push("Файл изображения");
+
+  try {
+    if ((excel || archive) && paths.some(Boolean)) elements.exportStatus.textContent = "Загружаем картинки для выгрузки…";
+    const images = excel || archive ? await fetchExportImages(paths, excel) : new Map();
+    const pictures = new Map();
+    const links = new Map();
+    let missing = 0;
+    paths.forEach((path, index) => {
+      const row = index + 1;
+      const image = images.get(path);
+      const link = path ? new URL(path, location.href).href : "";
+      if (excel) rows[row].push("");
+      rows[row].push(link);
+      if (archive) rows[row].push(image ? path.slice("data/".length) : "");
+      if (excel && link) links.set(row, link);
+      if (excel && image) pictures.set(row, image);
+      if ((excel || archive) && path && !image) missing += 1;
+    });
+
+    const files = archive ? new Map([...images].map(([path, bytes]) => [path.slice("data/".length), bytes])) : null;
+    const blob = excel ? excelWorkbook(rows, pictures, links) : archive ? csvWithImages(rows, files) : csvWorkbook(rows);
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `atom-monitor-${new Date().toISOString().slice(0, 10)}.${format}`;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    elements.exportStatus.textContent = missing ? `Часть картинок не загрузилась (${missing}). Ссылки есть в таблице.` : "";
+  } catch (error) {
+    elements.exportStatus.textContent = "Не удалось подготовить файл. Попробуйте ещё раз.";
+    console.error("Ошибка выгрузки:", error);
+  } finally {
+    exporting = false;
+    updateExportControls(filteredArticles());
+  }
 }
 
 async function loadFeed() {
@@ -521,6 +573,7 @@ document.querySelector("#reset-filters").addEventListener("click", resetFilters)
 document.querySelector("#empty-reset").addEventListener("click", resetFilters);
 elements.export.addEventListener("click", () => downloadExport("xlsx"));
 elements.exportCsv.addEventListener("click", () => downloadExport("csv"));
+elements.exportZip.addEventListener("click", () => downloadExport("zip"));
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && document.activeElement === elements.search) {
     elements.search.value = "";
