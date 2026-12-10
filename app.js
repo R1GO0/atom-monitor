@@ -264,7 +264,24 @@ function topicLabel(topic) {
 function renderArticle(article, index) {
   const card = makeNode("article", "news-card");
   card.style.animationDelay = `${Math.min(index, 7) * 35}ms`;
+  const body = makeNode("div", "card-body");
+  if (/^data\/images\/[a-f0-9]{24}\.webp$/.test(article.image_path || "")) {
+    const preview = makeNode("a", "news-image");
+    preview.href = article.image_path;
+    preview.target = "_blank";
+    preview.rel = "noopener";
+    preview.setAttribute("aria-label", `Открыть изображение к новости «${article.title || "Без заголовка"}»`);
+    const image = makeNode("img");
+    image.alt = "";
+    image.loading = "lazy";
+    image.decoding = "async";
+    image.addEventListener("error", () => preview.remove(), { once: true });
+    image.src = article.image_path;
+    preview.append(image);
+    body.append(preview);
+  }
   const content = makeNode("div", "card-content");
+  body.append(content);
   const topline = makeNode("div", "card-topline");
   topline.append(makeNode("span", "topic-chip", topicLabel(article.topic)));
   topline.append(makeNode("span", "language-chip", (article.language || "ru").toUpperCase()));
@@ -317,7 +334,7 @@ function renderArticle(article, index) {
   const time = makeNode("time", "", formatDate(article.published_at));
   time.dateTime = article.published_at || "";
   source.append(time);
-  card.append(content, source);
+  card.append(body, source);
   return card;
 }
 

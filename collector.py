@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import hashlib
 import html
+import itertools
 import json
 import re
 import time
@@ -21,6 +22,10 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 
 from news_analysis import COMPANY_PATTERNS, REGIONS, STAGES, TOPICS, analyze, build_tracker, deduplicate
+from news_images import (
+    MEDIA_RSS, CheckedRedirect, feed_image_candidates, html_image_candidates, image_candidates,
+    prune_news_images, public_image_url, save_news_images, save_thumbnail,
+)
 from sources import SOURCES
 
 ROOT = Path(__file__).resolve().parent
@@ -37,14 +42,18 @@ class TextExtractor(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.parts: list[str] = []
         self.links: list[str] = []
+        self.images: list[str] = []
 
     def handle_data(self, data: str) -> None:
         self.parts.append(data)
 
     def handle_starttag(self, tag, attributes):
-        href = dict(attributes).get("href") or ""
+        attributes = dict(attributes)
+        href = attributes.get("href") or ""
         if tag == "a" and href.startswith(("http://", "https://")):
             self.links.append(href)
+        elif tag == "img":
+            self.images.extend(html_image_candidates(attributes))
 
 
 class FeedLinkExtractor(HTMLParser):
@@ -80,7 +89,7 @@ class TelegramListingExtractor(HTMLParser):
         if self.current is None:
             post_id = attributes.get("data-post", "")
             if tag.lower() == "div" and "tgme_widget_message" in classes and post_id:
-                self.current = {"url": f"https://t.me/{post_id}", "date": "", "parts": []}
+                self.current = {"url": f"https://t.me/{post_id}", "date": "", "parts": [], "images": []}
                 self.container_depth = 1
             return
 
@@ -94,6 +103,10 @@ class TelegramListingExtractor(HTMLParser):
             self.current["parts"].append("\n")
         if tag.lower() == "time" and attributes.get("datetime"):
             self.current["date"] = attributes["datetime"]
+        if "tgme_widget_message_photo_wrap" in classes:
+            photo = re.search(r"""background-image:\s*url\(['"]?([^'")]+)""", attributes.get("style", ""))
+            if photo:
+                self.current["images"].append(photo[1])
 
     def handle_data(self, data: str) -> None:
         if self.current is not None and self.content_depth:
@@ -119,6 +132,7 @@ class TelegramListingExtractor(HTMLParser):
             "summary": summary,
             "url": self.current["url"],
             "date": self.current["date"],
+            "images": self.current["images"],
         })
         self.current = None
         self.container_depth = 0
@@ -141,7 +155,7 @@ class ListingExtractor(HTMLParser):
         attributes = {key.lower(): value or "" for key, value in attrs}
         if tag == "article":
             if self.current is None:
-                self.current = {"title": "", "summary": "", "url": "", "date": ""}
+                self.current = {"title": "", "summary": "", "url": "", "date": "", "images": []}
             self.article_depth += 1
         if self.current is None:
             return
@@ -155,6 +169,8 @@ class ListingExtractor(HTMLParser):
             date_value = attributes.get("datetime", "")
             if date_value:
                 self.current["date"] = date_value
+        elif tag == "img":
+            self.current["images"].extend(html_image_candidates(attributes))
 
     def handle_data(self, data: str) -> None:
         if self.current is None:
@@ -238,10 +254,12 @@ class LinkedListingExtractor(HTMLParser):
     def handle_starttag(self, tag, raw_attributes):
         attributes = dict(raw_attributes)
         if tag in self.VOID:
+            if tag == "img" and self.stack:
+                self.stack[-1]["images"].extend(html_image_candidates(attributes))
             return
         if tag == "li" and self.stack and self.stack[-1]["tag"] == "li":
             self.handle_endtag("li")
-        node = {"tag": tag, "text": [], "links": {}, "paragraphs": [], "date": ""}
+        node = {"tag": tag, "text": [], "links": {}, "paragraphs": [], "date": "", "images": []}
         if tag == "time":
             node["date"] = attributes.get("datetime") or ""
         if tag == "a" and attributes.get("href"):
@@ -254,8 +272,8 @@ class LinkedListingExtractor(HTMLParser):
         self.stack.append(node)
 
     def handle_startendtag(self, tag, attributes):
+        self.handle_starttag(tag, attributes)
         if tag not in self.VOID:
-            self.handle_starttag(tag, attributes)
             self.handle_endtag(tag)
 
     def handle_data(self, data):
@@ -288,25 +306,28 @@ class LinkedListingExtractor(HTMLParser):
             published = parse_date(node["date"]) or listing_date(text) or listing_date(path.replace("_", "/"))
             if published:
                 summary = next((p for p in node["paragraphs"] if p != title), "")
-                self.articles.append({"url": url, "title": title, "summary": summary, "date": published})
+                self.articles.append({"url": url, "title": title, "summary": summary, "date": published,
+                                      "images": node["images"]})
         if self.stack:
             parent = self.stack[-1]
             parent["text"].append(text)
             parent["paragraphs"].extend(node["paragraphs"])
+            parent["images"].extend(node["images"])
             for url, card in node["links"].items():
                 if url not in parent["links"] or len(card[0]) > len(parent["links"][url][0]):
                     parent["links"][url] = card
             parent["date"] = parent["date"] or node["date"]
 
 
-def robots_can_fetch(url: str, cache: dict[str, urllib.robotparser.RobotFileParser | None]) -> bool | None:
+def robots_can_fetch(url: str, cache: dict[str, urllib.robotparser.RobotFileParser | None],
+                     opener=urllib.request.urlopen) -> bool | None:
     parsed = urllib.parse.urlsplit(url)
     origin = f"{parsed.scheme}://{parsed.netloc}"
     if origin not in cache:
         robots_url = urllib.parse.urljoin(origin, "/robots.txt")
         parser = urllib.robotparser.RobotFileParser(robots_url)
         try:
-            with urllib.request.urlopen(urllib.request.Request(robots_url, headers={"User-Agent": USER_AGENT}), timeout=TIMEOUT_SECONDS) as response:
+            with opener(urllib.request.Request(robots_url, headers={"User-Agent": USER_AGENT}), timeout=TIMEOUT_SECONDS) as response:
                 content = response.read(256_000).decode("utf-8", "replace")
             parser.parse(content.splitlines())
             cache[origin] = parser
@@ -456,9 +477,14 @@ def get_feed_entries(payload: bytes, feed_url: str, source: dict) -> list[dict]:
         category = " ".join(node.text or node.get("term", "") for node in entry if local_name(node.tag) == "category")
         author = child_text(entry, ("author", "creator"))
         article = article_record(source, title, summary, link, published, category, author)
+        excerpt = TextExtractor()
+        for node in entry:
+            if local_name(node.tag) in {"summary", "description", "encoded", "content", "subtitle"} and node.text:
+                excerpt.feed(node.text)
+        images = image_candidates(link, itertools.chain(feed_image_candidates(entry), excerpt.images))
+        if images:
+            article["image_urls"] = images
         if not source.get("primary"):
-            excerpt = TextExtractor()
-            excerpt.feed(raw_summary)
             primary_hosts = {
                 (urllib.parse.urlsplit(publisher["site"]).hostname or "").removeprefix("www.")
                 for publisher in SOURCES if publisher.get("primary")
@@ -487,7 +513,11 @@ def collect_telegram_listing(source: dict, robots_cache: dict) -> list[dict]:
             continue
         if not is_recent(published, now):
             continue
-        results.append(article_record(source, title, post["summary"], post["url"], published))
+        article = article_record(source, title, post["summary"], post["url"], published)
+        images = image_candidates(page_url, post["images"])
+        if images:
+            article["image_urls"] = images
+        results.append(article)
     if results:
         print(f"  использована публичная лента Telegram, новостей: {len(results)}")
     return results
@@ -561,6 +591,17 @@ def collect_source(source: dict, robots_cache: dict) -> tuple[list[dict], dict]:
     if not articles and not feed_succeeded:
         articles, listing_succeeded = collect_html_listing(source, robots_cache)
         feed_succeeded = feed_succeeded or listing_succeeded
+    elif source.get("image_listing") and any(not item.get("image_urls") for item in articles):
+        cards, _ = collect_html_listing({**source, "listing": source["image_listing"]}, robots_cache)
+
+        def image_lookup_key(url):
+            parsed = urllib.parse.urlsplit(canonical_url(url))
+            return (parsed.hostname or "").removeprefix("www."), parsed.path.casefold()
+
+        images = {image_lookup_key(card["url"]): card["image_urls"] for card in cards if card.get("image_urls")}
+        for article in articles:
+            if not article.get("image_urls") and (candidates := images.get(image_lookup_key(article["url"]))):
+                article["image_urls"] = candidates
     status = "updated" if articles else "empty" if feed_succeeded else "unavailable"
     return articles, {"status": status, "error": "; ".join(errors)[:240]}
 
@@ -605,7 +646,13 @@ def collect_html_listing(source: dict, robots_cache: dict) -> tuple[list[dict], 
             continue
         key = canonical_url(link)
         if key not in results or (not results[key]["summary"] and summary):
-            results[key] = article_record(source, title, summary, link, published)
+            article = article_record(source, title, summary, link, published)
+            if key in results and results[key].get("image_urls"):
+                article["image_urls"] = results[key]["image_urls"]
+            results[key] = article
+        images = image_candidates(page_url, itertools.chain(results[key].get("image_urls", []), card["images"]))
+        if images:
+            results[key]["image_urls"] = images
     if results:
         print(f"  использована HTML-лента, карточек: {len(results)}")
     return list(results.values())[:MAX_ITEMS_PER_SOURCE], seen_dated_card
@@ -633,7 +680,7 @@ def build_payload(previous, collected, now, prune=True):
                 # Re-enrich the cache too, so older JSON uses the same rules as new items.
                 normalized = {**article, "published_at": published, "source": source["name"]}
                 previous_article = cached_by_url.get(key, {})
-                for field in ("summary", "author", "source_category", "publisher_links"):
+                for field in ("summary", "author", "source_category", "publisher_links", "image_path", "image_urls"):
                     if not normalized.get(field) and previous_article.get(field):
                         normalized[field] = previous_article[field]
                 analyzed = analyze(normalized, source)
@@ -670,10 +717,12 @@ def build_payload(previous, collected, now, prune=True):
 
 
 def build_monitor_feed(articles):
+    ET.register_namespace("media", MEDIA_RSS)
     root = ET.Element("rss", version="2.0")
     channel = ET.SubElement(root, "channel")
     ET.SubElement(channel, "title").text = "Атом-Монитор · компании и проекты"
-    ET.SubElement(channel, "link").text = "https://r1go0.github.io/atom-monitor/"
+    site = "https://r1go0.github.io/atom-monitor/"
+    ET.SubElement(channel, "link").text = site
     ET.SubElement(channel, "description").text = "Технические новости об отслеживаемых подрядчиках и операторах АЭС."
     for article in sorted(articles, key=lambda a: a["published_at"], reverse=True):
         watched = set(article["companies"])
@@ -688,6 +737,8 @@ def build_monitor_feed(articles):
             ET.SubElement(item, key).text = value
         for id_ in sorted(watched):
             ET.SubElement(item, "category").text = COMPANY_PATTERNS[id_][0]
+        if article.get("image_path"):
+            ET.SubElement(item, f"{{{MEDIA_RSS}}}thumbnail", url=urllib.parse.urljoin(site, article["image_path"]))
     return b'<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(root, encoding="utf-8") + b"\n"
 
 
@@ -719,6 +770,18 @@ def main() -> None:
         raise SystemExit("Все источники недоступны. Предыдущий снимок ленты сохранён.")
 
     payload = build_payload(previous, collected, datetime.now(timezone.utc))
+    images_folder = OUTPUT.parent / "images"
+    image_robots_cache = {}
+    image_robots_opener = urllib.request.build_opener(CheckedRedirect(public_image_url))
+
+    def download_preview(url):
+        return save_thumbnail(
+            url, images_folder, lambda target: robots_can_fetch(target, image_robots_cache, image_robots_opener.open),
+            USER_AGENT, write_atomic,
+        )
+
+    save_news_images(payload["articles"], images_folder, download_preview)
+    print(f"Новостей с сохранёнными изображениями: {sum(bool(article.get('image_path')) for article in payload['articles'])}")
     published_urls = {
         (article["source_id"], canonical_url(article["url"])) for article in payload["articles"]
     }
@@ -729,6 +792,7 @@ def main() -> None:
         print(f"{id_}: {source['status']}; получено {len(items)}, из них в ленте {accepted}; всего в ленте {source['article_count']}")
     write_atomic(OUTPUT, (json.dumps(payload, ensure_ascii=False, indent=2) + "\n").encode())
     write_atomic(MONITOR_OUTPUT, build_monitor_feed(payload["articles"]))
+    prune_news_images(payload["articles"], images_folder)
     print(f"Записано новостей: {len(payload['articles'])} → {OUTPUT.relative_to(ROOT)}")
 
 

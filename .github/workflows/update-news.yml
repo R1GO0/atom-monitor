@@ -9,6 +9,8 @@ on:
       - .github/workflows/update-news.yml
       - collector.py
       - news_analysis.py
+      - news_images.py
+      - requirements.txt
       - sources.py
   workflow_dispatch:
 
@@ -29,13 +31,15 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Установить зависимости сборщика
+        run: python -m pip install -r requirements.txt
       - name: Собрать отраслевые новости и обновить трекер
         run: python collector.py
       - name: Сохранить обновлённую ленту
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/news.json data/monitor.xml
+          git add -A -- data/
           if git diff --cached --quiet; then
             echo "Изменений в ленте нет"
           else

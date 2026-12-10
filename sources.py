@@ -63,7 +63,8 @@ source("metalinfo", "MetalInfo", "https://www.metalinfo.ru", "industry", "ru",
 source("armtorg", "Armtorg", "https://armtorg.ru", "industry", "ru",
        listing="/news/", article_path=r"^/news/\d+/?$")
 source("world-nuclear-news", "World Nuclear News", "https://world-nuclear-news.org", "industry",
-       feeds=("https://world-nuclear-news.org/rss", "https://world-nuclear-news.org/?rss=feed", "https://www.world-nuclear-news.org/rss"))
+       feeds=("https://world-nuclear-news.org/rss", "https://world-nuclear-news.org/?rss=feed", "https://www.world-nuclear-news.org/rss"),
+       image_listing="/", article_path=r"^/articles/[^/]+/?$")
 source("nucnet", "NucNet", "https://www.nucnet.org", "industry",
        feeds=("https://www.nucnet.org/feed.rss", "https://www.nucnet.org/feed", "https://www.nucnet.org/rss"),
        article_path=r"^/news/[^/]+$")
