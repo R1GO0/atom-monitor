@@ -1,74 +1,681 @@
 {
-  "generated_at": "2026-10-27T23:09:41Z",
+  "generated_at": "2026-12-10T18:17:41Z",
+  "topics": {
+    "construction": "Строительство",
+    "advanced": "ММР и передовые реакторы",
+    "reactors": "Реакторы и эксплуатация",
+    "fuel": "Топливный цикл",
+    "back_end": "Отходы и вывод из эксплуатации",
+    "safety": "Безопасность и регулирование",
+    "economy": "Рынки и экономика",
+    "digital": "Цифровизация и ИИ",
+    "technology": "Наука и технологии"
+  },
+  "regions": {
+    "russia-cis": "Россия и СНГ",
+    "asia": "Азия",
+    "africa": "Африка",
+    "europe": "Европа",
+    "americas": "Америка",
+    "oceania": "Океания"
+  },
+  "stages": {
+    "first_concrete": "Первый бетон",
+    "commissioning": "Испытания и пусконаладка",
+    "fuel_loading": "Загрузка топлива",
+    "criticality": "Первая критичность",
+    "grid": "Подключение к сети",
+    "operation": "Промышленная эксплуатация",
+    "licensing": "Разрешение на сооружение",
+    "construction": "Строительно-монтажные работы"
+  },
+  "companies": {
+    "titan": "ТИТАН-2",
+    "rossem": "Трест РосСЭМ",
+    "nikimt": "НИКИМТ-Атомстрой",
+    "ase": "Атомстройэкспорт",
+    "aep": "Атомэнергопроект",
+    "esm": "Энергоспецмонтаж",
+    "sus": "СУС",
+    "cnnc": "CNNC",
+    "cgn": "CGN",
+    "spic": "SPIC",
+    "huaneng": "China Huaneng",
+    "cnec": "CNEC",
+    "cni22": "CNI22",
+    "cni23": "CNI23",
+    "cni24": "CNI24",
+    "cni5": "CNI5",
+    "cnhx": "CNHX / Huaxing",
+    "ceec": "Energy China",
+    "powerchina-ne": "POWERCHINA Nuclear",
+    "powerchina": "POWERCHINA"
+  },
   "sources": [
     {
-      "status": "updated",
+      "status": "verified",
       "error": "",
-      "id": "atomic-energy",
-      "name": "Атомная энергия 2.0",
-      "site": "https://www.atomic-energy.ru",
-      "article_count": 10
+      "id": "titan-projects",
+      "name": "ТИТАН-2 · проекты",
+      "site": "https://titan2.ru",
+      "group": "builders",
+      "article_count": 1
     },
     {
-      "status": "updated",
+      "status": "pending",
       "error": "",
-      "id": "atominfo",
-      "name": "AtomInfo.Ru",
-      "site": "http://atominfo.ru",
-      "article_count": 20
+      "id": "titan-news",
+      "name": "ТИТАН-2 · новости",
+      "site": "https://titan2.ru",
+      "group": "builders",
+      "article_count": 0
     },
     {
-      "status": "updated",
+      "status": "pending",
       "error": "",
-      "id": "rosatom",
-      "name": "Росатом",
-      "site": "https://rosatom.ru",
-      "article_count": 15
+      "id": "titan-en",
+      "name": "ТИТАН-2 · English",
+      "site": "https://www.titan2.ru",
+      "group": "builders",
+      "article_count": 0
     },
     {
-      "status": "updated",
+      "status": "pending",
       "error": "",
-      "id": "rosenergoatom",
-      "name": "Росэнергоатом",
-      "site": "https://rosenergoatom.ru",
-      "article_count": 13
+      "id": "ase",
+      "name": "Атомстройэкспорт",
+      "site": "https://www.ase-ec.ru",
+      "group": "builders",
+      "article_count": 0
     },
     {
-      "status": "updated",
+      "status": "verified",
       "error": "",
-      "id": "world-nuclear-news",
-      "name": "World Nuclear News",
-      "site": "https://world-nuclear-news.org",
-      "article_count": 45
+      "id": "cnnc",
+      "name": "CNNC · English",
+      "site": "https://en.cnnc.com.cn",
+      "group": "china",
+      "article_count": 2
     },
     {
-      "status": "updated",
+      "status": "pending",
+      "error": "",
+      "id": "cnnc-zh",
+      "name": "CNNC · 中文",
+      "site": "https://www.cnnc.com.cn",
+      "group": "china",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "cgn",
+      "name": "CGN Power",
+      "site": "https://en.cgnp.com.cn",
+      "group": "china",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "cgn-releases",
+      "name": "CGN · пресс-релизы",
+      "site": "https://en.cgnpc.com.cn",
+      "group": "china",
+      "article_count": 0
+    },
+    {
+      "status": "verified",
+      "error": "",
+      "id": "cgn-zh",
+      "name": "CGN · 中文",
+      "site": "https://www.cgnpc.com.cn",
+      "group": "china",
+      "article_count": 2
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "huaneng",
+      "name": "China Huaneng",
+      "site": "https://www.chng.com.cn",
+      "group": "china",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "cnec",
+      "name": "CNEC",
+      "site": "https://www.cnecc.com",
+      "group": "china",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "cni23",
+      "name": "CNI23",
+      "site": "https://www.cni23.com",
+      "group": "china",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "cnhx",
+      "name": "CNHX / Huaxing",
+      "site": "https://www.cnhxcc.com.cn",
+      "group": "china",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "ceec",
+      "name": "Energy China",
+      "site": "https://en.ceec.net.cn",
+      "group": "china",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "powerchina",
+      "name": "POWERCHINA",
+      "site": "https://en.powerchina.cn",
+      "group": "china",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "powerchina-ne",
+      "name": "POWERCHINA Nuclear",
+      "site": "https://www.powerchina-ne.com",
+      "group": "china",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "nrc",
+      "name": "NRC",
+      "site": "https://www.nrc.gov",
+      "group": "regulators",
+      "article_count": 0
+    },
+    {
+      "status": "cached",
       "error": "",
       "id": "iaea",
       "name": "IAEA",
       "site": "https://www.iaea.org",
+      "group": "regulators",
+      "article_count": 8
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "rostechnadzor",
+      "name": "Ростехнадзор",
+      "site": "https://www.gosnadzor.ru",
+      "group": "regulators",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "belaes",
+      "name": "Белорусская АЭС",
+      "site": "https://belaes.by",
+      "group": "regulators",
+      "article_count": 0
+    },
+    {
+      "status": "verified",
+      "error": "",
+      "id": "atomic-energy",
+      "name": "Атомная энергия 2.0",
+      "site": "https://www.atomic-energy.ru",
+      "group": "industry",
+      "article_count": 4
+    },
+    {
+      "status": "cached",
+      "error": "",
+      "id": "atominfo",
+      "name": "AtomInfo.Ru",
+      "site": "http://atominfo.ru",
+      "group": "industry",
       "article_count": 14
     },
     {
-      "status": "updated",
+      "status": "pending",
+      "error": "",
+      "id": "atom-media",
+      "name": "Атом Медиа",
+      "site": "https://atommedia.online",
+      "group": "industry",
+      "article_count": 0
+    },
+    {
+      "status": "verified",
+      "error": "",
+      "id": "energyland",
+      "name": "Energyland.info",
+      "site": "https://energyland.info",
+      "group": "industry",
+      "article_count": 1
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "metalinfo",
+      "name": "MetalInfo",
+      "site": "https://www.metalinfo.ru",
+      "group": "industry",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "armtorg",
+      "name": "Armtorg",
+      "site": "https://armtorg.ru",
+      "group": "industry",
+      "article_count": 0
+    },
+    {
+      "status": "verified",
+      "error": "",
+      "id": "world-nuclear-news",
+      "name": "World Nuclear News",
+      "site": "https://world-nuclear-news.org",
+      "group": "industry",
+      "article_count": 38
+    },
+    {
+      "status": "cached",
       "error": "",
       "id": "nucnet",
       "name": "NucNet",
       "site": "https://www.nucnet.org",
-      "article_count": 15
+      "group": "industry",
+      "article_count": 12
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "nei",
+      "name": "Nuclear Engineering International",
+      "site": "https://www.neimagazine.com",
+      "group": "industry",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "nnn",
+      "name": "Nuclear News Network",
+      "site": "https://www.nuclearnewsnetwork.com",
+      "group": "industry",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "smrintel",
+      "name": "SMR Intel",
+      "site": "https://smrintel.com",
+      "group": "science",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "world-energy",
+      "name": "World Energy",
+      "site": "https://www.world-energy.org",
+      "group": "industry",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "china-nea",
+      "name": "Китайская ядерная ассоциация",
+      "site": "https://www.china-nea.cn",
+      "group": "industry",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "ans",
+      "name": "ANS Nuclear Newswire",
+      "site": "https://www.ans.org",
+      "group": "science",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "nrs",
+      "name": "Ядерная и радиационная безопасность",
+      "site": "https://www.secnrs.ru",
+      "group": "science",
+      "article_count": 0
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "radioactive-waste",
+      "name": "Радиоактивные отходы",
+      "site": "https://radwaste-journal.ru",
+      "group": "science",
+      "article_count": 0
+    },
+    {
+      "status": "cached",
+      "error": "",
+      "id": "rosatom",
+      "name": "Росатом",
+      "site": "https://rosatom.ru",
+      "group": "companies",
+      "article_count": 10
+    },
+    {
+      "status": "cached",
+      "error": "",
+      "id": "rosenergoatom",
+      "name": "Росэнергоатом",
+      "site": "https://rosenergoatom.ru",
+      "group": "companies",
+      "article_count": 10
+    },
+    {
+      "status": "pending",
+      "error": "",
+      "id": "atomnaya-stroyka",
+      "name": "Атомная стройка",
+      "site": "https://t.me/atomnaya_stroyka",
+      "group": "industry",
+      "article_count": 0
     }
   ],
   "articles": [
     {
-      "id": "ac3299d7985cd6c3",
-      "title": "«Дарья» в порту: «Росатом» подвел итоги работы первого собственного дноуглубительного судна",
-      "summary": "Самоотвозный трюмный земснаряд «Дарья» полностью выполнил производственное задание навигации-2026 в морском порту Сабетта. Это первый в России порт, построенный специально для транспортировки сжиженного природного газа. Интенсивное движение крупнотоннажных судов-газовозов приводит к естественному намыву дна, что требует регулярного дноуглубления. 👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #цифра #РосатомАрктика",
-      "url": "https://t.me/rosatomru/7441",
-      "published_at": "2026-10-27T15:01:03Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "international",
-      "language": "ru"
+      "id": "3e7f3bcc811614f3",
+      "title": "Полевой этап изысканий на месте строительства первой в Казахстане АЭС выполнен на 99%",
+      "summary": "По данным Росатома, техническая документация по изысканиям для АЭС «Балхаш» готова на 80%. Завершение изысканий запланировано на начало 2027 года. Проект предусматривает применение ВВЭР-1200.",
+      "url": "https://open.energyland.info/news-show-tek-atom-290198",
+      "published_at": "2026-12-09T00:00:00Z",
+      "source_id": "energyland",
+      "source": "Energyland.info",
+      "source_category": "",
+      "author": "",
+      "language": "ru",
+      "topic": "technology",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Казахстан"
+      ],
+      "project": "Балхаш",
+      "unit": "",
+      "reactor": "ВВЭР-1200",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 4,
+      "priority": "normal",
+      "technical": [
+        "99%",
+        "80%"
+      ],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
+    },
+    {
+      "id": "1082994b37083195",
+      "title": "中广核三澳核电2号机组首次达到临界状态",
+      "summary": "12月2日13时35分，浙江三澳核电2号机组反应堆首次达到临界，进入带功率运行阶段。",
+      "url": "https://www.cgnpc.com.cn/cgn/c100944/2026-12/03/content_364a0d599aec4641a7349c6007e674d9.shtml",
+      "published_at": "2026-12-02T00:00:00Z",
+      "source_id": "cgn-zh",
+      "source": "CGN · 中文",
+      "source_category": "",
+      "author": "",
+      "language": "zh",
+      "topic": "construction",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Китай"
+      ],
+      "project": "Саньао",
+      "unit": "2",
+      "reactor": "Hualong One",
+      "stage": "criticality",
+      "tracker_stage": "criticality",
+      "companies": [
+        "cgn"
+      ],
+      "score": 5,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": true,
+      "cites_publisher": false
+    },
+    {
+      "id": "c53800e6ee058bb2",
+      "title": "Российский «ТВЭЛ» поставил стартовую загрузку ядерного топлива для восьмого энергоблока ВВЭР-1200 китайской АЭС «Тяньвань»",
+      "summary": "Поставка выполнена по контракту на обеспечение топливом двух блоков ВВЭР-1200. На блоке №8 продолжается пусконаладка.",
+      "url": "https://www.atomic-energy.ru/news/2026/11/26/170250",
+      "published_at": "2026-11-26T00:00:00Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "source_category": "",
+      "author": "",
+      "language": "ru",
+      "topic": "construction",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Китай"
+      ],
+      "project": "Тяньвань",
+      "unit": "8",
+      "reactor": "ВВЭР-1200",
+      "stage": "fuel_loading",
+      "tracker_stage": "fuel_loading",
+      "companies": [],
+      "score": 7,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
+    },
+    {
+      "id": "65d7eca019182630",
+      "title": "Tianwan moves step closer to becoming world's biggest nuclear power plant",
+      "summary": "Hot tests were completed at Tianwan unit 8, a VVER-1200 reactor. Its first fuel load was delivered to the site.",
+      "url": "https://www.world-nuclear-news.org/articles/tianwan-moving-step-closer-becoming-worlds-biggest-nuclear-power-plant",
+      "published_at": "2026-11-26T00:00:00Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "source_category": "",
+      "author": "",
+      "language": "en",
+      "topic": "construction",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Китай"
+      ],
+      "project": "Тяньвань",
+      "unit": "8",
+      "reactor": "ВВЭР-1200",
+      "stage": "commissioning",
+      "tracker_stage": "commissioning",
+      "companies": [],
+      "score": 6,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
+    },
+    {
+      "id": "ea27eb778dc9bd20",
+      "title": "中广核广东台山核电项目3号机组主体工程开工",
+      "summary": "台山核电3号机组采用华龙一号技术。11月25日开始浇筑核岛第一罐混凝土，计划浇筑约8823立方米。",
+      "url": "https://www.cgnpc.com.cn/cgn/c100944/2026-11/26/content_0da2491f03ba4fe6aec5ed436ab0ec2f.shtml",
+      "published_at": "2026-11-25T00:00:00Z",
+      "source_id": "cgn-zh",
+      "source": "CGN · 中文",
+      "source_category": "",
+      "author": "",
+      "language": "zh",
+      "topic": "construction",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Китай"
+      ],
+      "project": "Тайшань",
+      "unit": "3",
+      "reactor": "Hualong One",
+      "stage": "first_concrete",
+      "tracker_stage": "first_concrete",
+      "companies": [
+        "cgn"
+      ],
+      "score": 11,
+      "priority": "normal",
+      "technical": [
+        "8823立方米"
+      ],
+      "costs": [],
+      "deadlines": [],
+      "primary": true,
+      "cites_publisher": false
+    },
+    {
+      "id": "3b50652bd9cd7f48",
+      "title": "National No 1 Uranium: a new milestone in China's uranium production",
+      "summary": "",
+      "url": "https://en.cnnc.com.cn/2026-11/16/c_1228581.htm",
+      "published_at": "2026-11-16T00:00:00Z",
+      "source_id": "cnnc",
+      "source": "CNNC · English",
+      "source_category": "",
+      "author": "",
+      "language": "en",
+      "topic": "fuel",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Китай"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [
+        "cnnc"
+      ],
+      "score": -1,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": true,
+      "cites_publisher": false
+    },
+    {
+      "id": "433fa185ed5aaeed",
+      "title": "Concrete work completed for Akkuyu 4's turbine unit",
+      "summary": "The turbine foundation for Akkuyu unit 4 took over 2,240 cubic metres of concrete, with more than 308 tonnes of reinforcement installed beforehand.",
+      "url": "https://www.world-nuclear-news.org/articles/concrete-work-completed-for-akkuyu-4s-turbine-unit",
+      "published_at": "2026-11-09T00:00:00Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "source_category": "",
+      "author": "",
+      "language": "en",
+      "topic": "construction",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Турция"
+      ],
+      "project": "Аккую",
+      "unit": "4",
+      "reactor": "ВВЭР-1200",
+      "stage": "construction",
+      "tracker_stage": "construction",
+      "companies": [],
+      "score": 8,
+      "priority": "normal",
+      "technical": [
+        "2,240 cubic metres",
+        "308 tonnes"
+      ],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
+    },
+    {
+      "id": "7dde8abf0ebb3ad5",
+      "title": "Reactor components completed for El Dabaa 1",
+      "summary": "Rosatom manufactured the VVER-1200 reactor head and internals for El Dabaa unit 1. The items to be shipped weigh about 340 tonnes in total.",
+      "url": "https://www.world-nuclear-news.org/articles/reactor-components-completed-for-el-dabaa-1",
+      "published_at": "2026-11-06T00:00:00Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "source_category": "",
+      "author": "",
+      "language": "en",
+      "topic": "construction",
+      "regions": [
+        "africa"
+      ],
+      "countries": [
+        "Египет"
+      ],
+      "project": "Эль-Дабаа",
+      "unit": "1",
+      "reactor": "ВВЭР-1200",
+      "stage": "construction",
+      "tracker_stage": "construction",
+      "companies": [],
+      "score": 4,
+      "priority": "normal",
+      "technical": [
+        "340 tonnes"
+      ],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "3f9b9e3ad81756ae",
@@ -78,8 +685,27 @@
       "published_at": "2026-10-27T14:23:22Z",
       "source_id": "atomic-energy",
       "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Беларусь"
+      ],
+      "project": "Белорусская АЭС",
+      "unit": "",
+      "reactor": "ВВЭР-1200",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "b19c87560dee2a28",
@@ -89,19 +715,27 @@
       "published_at": "2026-10-27T14:21:26Z",
       "source_id": "atomic-energy",
       "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "c9bd962530f5ad03",
-      "title": "В пруд-охладитель энергоблока № 5 Нововоронежской АЭС выпущено 6 тонн мальков толстолобика",
-      "summary": "23 октября 2026 года в пруд-охладитель энергоблока №5 Нововоронежской АЭС (Электроэнергетический дивизион госкорпорации «Росатом»), предназначенный для охлаждения конденсаторов турбин и…",
-      "url": "https://www.atomic-energy.ru/news/2026/10/27/169441",
-      "published_at": "2026-10-27T14:19:02Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "reactors",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "project": "Кольская АЭС",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "6fb8e546e1547a85",
@@ -111,8 +745,29 @@
       "published_at": "2026-10-27T14:18:24Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
+      "topic": "safety",
+      "language": "en",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Южная Корея"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [
+        "in 2027"
+      ],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "75f43f63b88c19d6",
@@ -122,19 +777,23 @@
       "published_at": "2026-10-27T14:13:34Z",
       "source_id": "atomic-energy",
       "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "3ec8cca7993dc481",
-      "title": "Минский Центр аддитивных технологий «Росатома» и Белорусская АЭС договорились о сотрудничестве",
-      "summary": "27 октября 2026 года на площадке XXX Белорусского энергетического и экологического форума в Минске ООО «Центр аддитивных технологий РН» и РУП «Белорусская атомная электростанция» подписали соглашение…",
-      "url": "https://www.atomic-energy.ru/news/2026/10/27/169475",
-      "published_at": "2026-10-27T13:47:12Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "construction",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": -2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "9d513eca43b1d71d",
@@ -144,41 +803,29 @@
       "published_at": "2026-10-27T13:44:34Z",
       "source_id": "nucnet",
       "source": "NucNet",
-      "topic": "international",
-      "language": "en"
-    },
-    {
-      "id": "0dafaeb98b23fd6c",
-      "title": "В Новоуральске прошла вторая межгородская стажировка Клуба экопартнёров «Росатома»",
-      "summary": "В Новоуральске прошла вторая межгородская стажировка «Экопрактики в движении», объединившая экологических лидеров из 14 городов России: Озёрска, Северска, Сарова, Железногорска, Нововоронежа и других…",
-      "url": "https://www.atomic-energy.ru/news/2026/10/27/169470",
-      "published_at": "2026-10-27T12:31:55Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "63f5222b0c1e9eb7",
-      "title": "«Росатом» провел в Нижнем Новгороде форум «Добрые города» по устойчивому развитию территорий и укреплению городских сообществ",
-      "summary": "С 23 по 25 октября 2026 года в Нижнем Новгороде, на площадке Академии «Маяк» имени А. Д. Сахарова прошёл форум «Добрые города – доброму Нижнему». Организаторами форума выступили госкорпорация…",
-      "url": "https://www.atomic-energy.ru/news/2026/10/27/169471",
-      "published_at": "2026-10-27T12:31:36Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "construction",
-      "language": "ru"
-    },
-    {
-      "id": "b6b0346a913c26d6",
-      "title": "Стартовала конференция НИЯУ МИФИ ICPPA-2026",
-      "summary": "27 октября в Москве, в гостинице «Севастополь» стартовала организованная НИЯУ МИФИ четырехдневная 8-я международная конференция по физике элементарных частиц и астрофизике (ICPPA-2026). Открывая…",
-      "url": "https://www.atomic-energy.ru/news/2026/10/27/169472",
-      "published_at": "2026-10-27T12:30:51Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
+      "topic": "digital",
+      "language": "en",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Швейцария"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [
+        "80%"
+      ],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "9d6228f3d16b6b8c",
@@ -188,30 +835,27 @@
       "published_at": "2026-10-27T12:14:46Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "construction",
-      "language": "en"
-    },
-    {
-      "id": "e9de700732e7d9b3",
-      "title": "«ЦКБМ» Росатома представило детскую профориентационную книгу «Капибара и Волшебная Шестеренка»",
-      "summary": "Центральное конструкторское бюро машиностроения (ЦКБМ, Машиностроительный дивизион «Росатома») выпустило свою первую детскую профориентационную книгу «Капибара и Волшебная Шестеренка». Книга…",
-      "url": "https://www.atomic-energy.ru/news/2026/10/27/169469",
-      "published_at": "2026-10-27T12:03:20Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "fdf0287d9cad8713",
-      "title": "Первое дноуглубительное судно Росатома «Дарья» завершило работы в порту Сабетта",
-      "summary": "Госкорпорация «Росатом» подвела итоги работы первого собственного дноуглубительного судна – самоотвозного трюмного земснаряда (СТЗ) «Дарья» – в морском порту Сабетта. По итогам работ на подходном…",
-      "url": "https://www.atomic-energy.ru/news/2026/10/27/169468",
-      "published_at": "2026-10-27T11:57:17Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
+      "topic": "technology",
+      "language": "en",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Германия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 1,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "b8dc644197c889ba",
@@ -222,7 +866,22 @@
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
       "topic": "economy",
-      "language": "en"
+      "language": "en",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "ace7c08ab1f151f0",
@@ -232,8 +891,29 @@
       "published_at": "2026-10-27T10:41:12Z",
       "source_id": "rosenergoatom",
       "source": "Росэнергоатом",
-      "topic": "international",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "project": "Ленинградская АЭС-2",
+      "unit": "",
+      "reactor": "ВВЭР-1200",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [
+        "titan"
+      ],
+      "score": 4,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "460e290dbb8f1d01",
@@ -243,8 +923,32 @@
       "published_at": "2026-10-27T09:30:30Z",
       "source_id": "rosatom",
       "source": "Росатом",
-      "topic": "international",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Турция"
+      ],
+      "project": "Аккую",
+      "unit": "1",
+      "reactor": "ВВЭР-1200",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 6,
+      "priority": "normal",
+      "technical": [
+        "12,6 МПа",
+        "15 %",
+        "126 °C",
+        "135 °C"
+      ],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "5aef93383589927d",
@@ -254,8 +958,27 @@
       "published_at": "2026-10-27T09:18:06Z",
       "source_id": "rosenergoatom",
       "source": "Росэнергоатом",
-      "topic": "fuel",
-      "language": "ru"
+      "topic": "back_end",
+      "language": "ru",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "35d711410dceea75",
@@ -265,8 +988,27 @@
       "published_at": "2026-10-27T09:00:00Z",
       "source_id": "iaea",
       "source": "IAEA",
-      "topic": "construction",
-      "language": "en"
+      "topic": "technology",
+      "language": "en",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Южная Корея"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": true,
+      "cites_publisher": false
     },
     {
       "id": "1799845ffd369614",
@@ -276,63 +1018,27 @@
       "published_at": "2026-10-27T08:59:46Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "international",
-      "language": "en"
-    },
-    {
-      "id": "aafa2126d178f87e",
-      "title": "Робот «Росатом Интелмаша» раздавал шоколад на IV Международном форуме особых экономических зон",
-      "summary": "Компания представила робототехническое решение на стенде особой экономической зоны «Дубна»: «Росатом Интелмаш» развивает там собственную производственную и испытательную инфраструктуру. Комплекс для автоматизированной выдачи шоколада на базе промышленного робота АИМ М7-Д759 продемонстрировал универсальность современных промышленных роботов, которые могут применяться для выполнения широкого спектра производственных задач: от обслуживания технологического оборудования до автоматизации сборочных, сварочных и логистических операций.",
-      "url": "https://t.me/rosatomru/7437",
-      "published_at": "2026-10-27T08:12:47Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "4ab2d2cbcbeead19",
-      "title": "Tritium Level Far Below Japan’s Operational Limit in 25th Batch of ALPS Treated Water, IAEA Confirms",
-      "summary": "",
-      "url": "http://www.iaea.org/newscenter/pressreleases/tritium-level-far-below-japans-operational-limit-in-25th-batch-of-alps-treated-water-iaea-confirms",
-      "published_at": "2026-10-27T07:29:00Z",
-      "source_id": "iaea",
-      "source": "IAEA",
-      "topic": "international",
-      "language": "en"
-    },
-    {
-      "id": "021132c8439e687b",
-      "title": "Первый Российско-Африканский женский форум прошёл в Танзании при поддержке «Росатома»",
-      "summary": "Организаторами форума «Диалог континентов: атомная энергия для будущего» выступили объединение Woman in Nuclear (WiN) Tanzania и Женское сообщество «Росатома». Форум объединил представителей восьми стран: России, Танзании, Египта, Уганды, Замбии, ЮАР, Эфиопии и Демократической Республики Конго. Эксперты обсудили участие женщин в развитии атомной энергетики, ядерной медицины, добывающей промышленности, а также подготовку кадров и привлечение девушек к обучению по специальностям STEM (естественные науки, технологии, инженерное дело и математика).",
-      "url": "https://t.me/rosatomru/7436",
-      "published_at": "2026-10-27T05:49:05Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "69e70af156f3fdf9",
-      "title": "Tilted fuel assembly retrieved from Palisades plant",
-      "summary": "Holtec International's operation to retrieve the fuel assembly from the plant in Michigan was completed using a purpose-built machine that was conceived, engineered, manufactured and delivered in just two weeks.",
-      "url": "https://www.world-nuclear-news.org/articles/tilted-fuel-assembly-retrieved-from-palisades-plant",
-      "published_at": "2026-10-26T16:24:47Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "fuel",
-      "language": "en"
-    },
-    {
-      "id": "7c9d2cb2eaeef8ef",
-      "title": "Regulatory milestone for US laser enrichment plant",
-      "summary": "The US regulator has issued its Final Environmental Impact Statement for Global Laser Enrichment's Paducah Laser Enrichment Facility, recommending that a construction and operation licence is issued for the proposed plant.",
-      "url": "https://www.world-nuclear-news.org/articles/regulatory-milestone-for-us-laser-enrichment-plant",
-      "published_at": "2026-10-26T15:39:11Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "construction",
-      "language": "en"
+      "topic": "technology",
+      "language": "en",
+      "regions": [
+        "oceania"
+      ],
+      "countries": [
+        "Австралия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "7430367415e6f995",
@@ -342,8 +1048,29 @@
       "published_at": "2026-10-26T15:32:01Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "international",
-      "language": "en"
+      "topic": "back_end",
+      "language": "en",
+      "regions": [
+        "asia",
+        "europe"
+      ],
+      "countries": [
+        "Япония",
+        "Швеция"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "7c6042103ee795bc",
@@ -354,7 +1081,22 @@
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
       "topic": "reactors",
-      "language": "en"
+      "language": "en",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "1",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "2c520fbeff857303",
@@ -364,8 +1106,27 @@
       "published_at": "2026-10-26T15:04:12Z",
       "source_id": "rosatom",
       "source": "Росатом",
-      "topic": "international",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Бангладеш"
+      ],
+      "project": "Руппур",
+      "unit": "",
+      "reactor": "ВВЭР-1200",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "0c2b3c50c0e40acd",
@@ -375,8 +1136,27 @@
       "published_at": "2026-10-26T14:50:59Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "fuel",
-      "language": "en"
+      "topic": "technology",
+      "language": "en",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Великобритания"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "dca459765c8b58ec",
@@ -386,19 +1166,30 @@
       "published_at": "2026-10-26T14:49:55Z",
       "source_id": "nucnet",
       "source": "NucNet",
-      "topic": "international",
-      "language": "en"
-    },
-    {
-      "id": "8a1453eeb35442bf",
-      "title": "Студентам и представителям общественности показали стройку подземной лаборатории «Росатома»",
-      "summary": "Студенты Сибирского государственного университета науки и технологии имени академика Решетнева и представители Общественного совета при Министерстве экологии Красноярского края посетили стройплощадку подземной исследовательской лаборатории, которую госкорпорация строит в Красноярском крае. На глубине более 500 метров, в породах Нижне-Канского массива, ученые будут изучать возможности размещения высоко- и среднеактивных долгоживущих радиоактивных отходов в геологической среде.",
-      "url": "https://t.me/rosatomru/7434",
-      "published_at": "2026-10-26T13:38:57Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "construction",
-      "language": "ru"
+      "topic": "technology",
+      "language": "en",
+      "regions": [
+        "oceania"
+      ],
+      "countries": [
+        "Австралия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [
+        "63%",
+        "60%"
+      ],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "6facf703ed34ee38",
@@ -409,7 +1200,26 @@
       "source_id": "nucnet",
       "source": "NucNet",
       "topic": "reactors",
-      "language": "en"
+      "language": "en",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "США"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "165925fce9226112",
@@ -419,19 +1229,25 @@
       "published_at": "2026-10-26T09:38:02Z",
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "839e9cb2f4420be9",
-      "title": "Lotus Resources получила окончательное разрешение на экспорт первой партии урана с рудника Kayelekera",
-      "summary": "Компания Lotus Resources (Австралия) объявила 26 октября 2026 года о получении окончательного разрешения на транспортировку и экспорт первой партии уранового концентрата с рудника Kayelekera (Кайелекера) в Малави.",
-      "url": "http://atominfo.ru/newsz10/a0100.htm",
-      "published_at": "2026-10-26T09:31:53Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "fuel",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 3,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [
+        "октября 2026"
+      ],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "c7586629c7904582",
@@ -441,8 +1257,29 @@
       "published_at": "2026-10-26T09:24:56Z",
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
-      "topic": "construction",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Япония"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 3,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [
+        "октября 2026"
+      ],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "70bfe14803b77719",
@@ -453,18 +1290,26 @@
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
       "topic": "reactors",
-      "language": "ru"
-    },
-    {
-      "id": "b834286790d2de18",
-      "title": "Посетили предприятия машиностроительного дивизиона «Росатома» в рамках всероссийской акции «Неделя без турникетов».",
-      "summary": "👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #цифра #РосатомМашиностроение",
-      "url": "https://t.me/rosatomru/7433",
-      "published_at": "2026-10-26T09:00:41Z",
-      "source_id": "rosatom",
-      "source": "Росатом",
-      "topic": "international",
-      "language": "ru"
+      "language": "ru",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "США"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "0211e7e234fbadda",
@@ -475,7 +1320,26 @@
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
       "topic": "reactors",
-      "language": "ru"
+      "language": "ru",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "США"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "171922f382c70cfc",
@@ -485,8 +1349,57 @@
       "published_at": "2026-10-26T06:43:57Z",
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
-      "topic": "international",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
+    },
+    {
+      "id": "33a0d02479d3bc18",
+      "title": "Seventh Tianwan unit connected to grid",
+      "summary": "CNNC reported that Tianwan unit 7 was connected to the electricity grid on October 8.",
+      "url": "https://en.cnnc.com.cn/2026-10/26/c_1222385.htm",
+      "published_at": "2026-10-26T00:00:00Z",
+      "source_id": "cnnc",
+      "source": "CNNC · English",
+      "source_category": "",
+      "author": "",
+      "language": "en",
+      "topic": "construction",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Китай"
+      ],
+      "project": "Тяньвань",
+      "unit": "7",
+      "reactor": "",
+      "stage": "grid",
+      "tracker_stage": "grid",
+      "companies": [
+        "cnnc"
+      ],
+      "score": 4,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": true,
+      "cites_publisher": false
     },
     {
       "id": "de71ff57763fe4c2",
@@ -496,19 +1409,29 @@
       "published_at": "2026-10-25T15:58:06Z",
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "77a3acfb77408b7b",
-      "title": "Правительство Финляндии выдало лицензию на геологическое хранилище ОЯТ",
-      "summary": "Правительство Финляндии выдало лицензию компании Posiva на эксплуатацию комплекса Onkalo по кондиционированию и окончательному захоронению ОЯТ.",
-      "url": "http://atominfo.ru/newsz10/a0094.htm",
-      "published_at": "2026-10-25T15:50:33Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "international",
-      "language": "ru"
+      "topic": "safety",
+      "language": "ru",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "США"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 3,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [
+        "октября 2026"
+      ],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "a3b39dd0183a64c7",
@@ -518,8 +1441,27 @@
       "published_at": "2026-10-25T15:43:15Z",
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
-      "topic": "construction",
-      "language": "ru"
+      "topic": "reactors",
+      "language": "ru",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "США"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "945f258d679d67d5",
@@ -529,8 +1471,27 @@
       "published_at": "2026-10-25T14:39:25Z",
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
-      "topic": "international",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "84bf4eb3a6fe58e6",
@@ -540,8 +1501,27 @@
       "published_at": "2026-10-25T11:13:33Z",
       "source_id": "rosatom",
       "source": "Росатом",
-      "topic": "construction",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Турция"
+      ],
+      "project": "Аккую",
+      "unit": "",
+      "reactor": "ВВЭР-1200",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 3,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "40926bd6f554e8a6",
@@ -551,8 +1531,25 @@
       "published_at": "2026-10-24T07:57:20Z",
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
-      "topic": "international",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [
+        "октября 2026"
+      ],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "3986768b5cb07e4b",
@@ -562,8 +1559,23 @@
       "published_at": "2026-10-24T06:48:03Z",
       "source_id": "rosatom",
       "source": "Росатом",
-      "topic": "international",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 1,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "33437e34743c0133",
@@ -573,8 +1585,27 @@
       "published_at": "2026-10-23T17:38:57Z",
       "source_id": "rosatom",
       "source": "Росатом",
-      "topic": "construction",
-      "language": "ru"
+      "topic": "safety",
+      "language": "ru",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Украина"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 1,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "212bc2d50267da59",
@@ -585,7 +1616,26 @@
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
       "topic": "fuel",
-      "language": "en"
+      "language": "en",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Финляндия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "028072ca2cc02332",
@@ -595,19 +1645,27 @@
       "published_at": "2026-10-23T16:00:02Z",
       "source_id": "rosatom",
       "source": "Росатом",
-      "topic": "construction",
-      "language": "ru"
-    },
-    {
-      "id": "1a336d227d9ba644",
-      "title": "Update 372 – IAEA Director General Statement on Situation in Ukraine",
-      "summary": "",
-      "url": "http://www.iaea.org/newscenter/pressreleases/update-372-iaea-director-general-statement-on-situation-in-ukraine",
-      "published_at": "2026-10-23T15:55:00Z",
-      "source_id": "iaea",
-      "source": "IAEA",
-      "topic": "international",
-      "language": "en"
+      "topic": "reactors",
+      "language": "ru",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Индия"
+      ],
+      "project": "Куданкулам",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 6,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "29023b4bb0fc5a91",
@@ -617,19 +1675,23 @@
       "published_at": "2026-10-23T14:27:31Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "international",
-      "language": "en"
-    },
-    {
-      "id": "e231be09005f8073",
-      "title": "FID sees Etango enter full-scale construction",
-      "summary": "A positive final investment decision from the Bannerman Energy-CNNC Overseas joint venture means the Etango uranium project in Namibia can transition into full-scale construction activities, with commissioning and production targeted for 2028.",
-      "url": "https://www.world-nuclear-news.org/articles/fid-sees-etango-enter-full-scale-construction",
-      "published_at": "2026-10-23T14:13:54Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "construction",
-      "language": "en"
+      "topic": "technology",
+      "language": "en",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "5f65cf513bdfb013",
@@ -640,7 +1702,26 @@
       "source_id": "nucnet",
       "source": "NucNet",
       "topic": "reactors",
-      "language": "en"
+      "language": "en",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "Аргентина"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "84055afdeb109302",
@@ -650,8 +1731,25 @@
       "published_at": "2026-10-23T13:38:01Z",
       "source_id": "rosenergoatom",
       "source": "Росэнергоатом",
-      "topic": "international",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [
+        "6 тонн"
+      ],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "8a7f161b2ce231ed",
@@ -661,8 +1759,27 @@
       "published_at": "2026-10-23T13:31:30Z",
       "source_id": "rosatom",
       "source": "Росатом",
-      "topic": "international",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Узбекистан"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": -2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "513f0de740a1f661",
@@ -673,7 +1790,26 @@
       "source_id": "rosatom",
       "source": "Росатом",
       "topic": "reactors",
-      "language": "ru"
+      "language": "ru",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 1,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "f365a8bb0dbd1567",
@@ -683,8 +1819,29 @@
       "published_at": "2026-10-23T11:59:44Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "construction",
-      "language": "en"
+      "topic": "reactors",
+      "language": "en",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Узбекистан"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 3,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [
+        "in 2027"
+      ],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "37285b48386510d1",
@@ -694,8 +1851,27 @@
       "published_at": "2026-10-23T11:06:07Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
+      "topic": "back_end",
+      "language": "en",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "США"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "648726f508bedc08",
@@ -706,7 +1882,26 @@
       "source_id": "rosatom",
       "source": "Росатом",
       "topic": "fuel",
-      "language": "ru"
+      "language": "ru",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "project": "Ленинградская АЭС-2",
+      "unit": "",
+      "reactor": "ВВЭР-1200",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 4,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "321ab01bb9347aeb",
@@ -716,19 +1911,27 @@
       "published_at": "2026-10-23T08:36:34Z",
       "source_id": "rosenergoatom",
       "source": "Росэнергоатом",
-      "topic": "reactors",
-      "language": "ru"
-    },
-    {
-      "id": "97e14154be7b130a",
-      "title": "Акционеры Казатомпрома вновь рассмотрят сделку с Ураниум Уан",
-      "summary": "\"Казатомпром\" уведомил на своём сайте о проведении внеочередного общего собрания акционеров.",
-      "url": "http://atominfo.ru/newsz10/a0089.htm",
-      "published_at": "2026-10-23T08:22:56Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "fuel",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "project": "Ленинградская АЭС-2",
+      "unit": "",
+      "reactor": "ВВЭР-1200",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 4,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "efb4cfb400114ad8",
@@ -739,7 +1942,26 @@
       "source_id": "rosatom",
       "source": "Росатом",
       "topic": "construction",
-      "language": "ru"
+      "language": "ru",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Узбекистан"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "construction",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 7,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "6e0db4156ff85186",
@@ -749,19 +1971,23 @@
       "published_at": "2026-10-23T08:00:00Z",
       "source_id": "iaea",
       "source": "IAEA",
-      "topic": "fuel",
-      "language": "en"
-    },
-    {
-      "id": "6b7dd8e51ac3d8c2",
-      "title": "Глава Росатома встретился с президентом Узбекистана",
-      "summary": "Встреча президента Республики Узбекистан Шавката Мирзиёева с генеральным директором госкорпорации \"Росатом\" Алексеем Лихачёвым состоялась 23 октября 2026 года в Ташкенте.",
-      "url": "http://atominfo.ru/newsz10/a0087.htm",
-      "published_at": "2026-10-23T07:39:17Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "international",
-      "language": "ru"
+      "topic": "technology",
+      "language": "en",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": true,
+      "cites_publisher": false
     },
     {
       "id": "43ae9cac4d2c1a93",
@@ -771,19 +1997,27 @@
       "published_at": "2026-10-22T16:02:47Z",
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
-      "topic": "construction",
-      "language": "ru"
-    },
-    {
-      "id": "c5c3d9711c5a07a8",
-      "title": "Монтаж двух элементов ловушки расплава выполнен на строящемся блоке №4 ЛАЭС-2",
-      "summary": "Монтаж двух элементов ловушки расплава выполнен на строящемся энергоблоке №4 ВВЭР-1200 Ленинградской АЭС-2, сообщается на сайте \"Росэнергоатома\".",
-      "url": "http://atominfo.ru/newsz10/a0085.htm",
-      "published_at": "2026-10-22T15:58:01Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "construction",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "project": "Смоленская АЭС-2",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 3,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "60dc401d94a3b6de",
@@ -793,8 +2027,27 @@
       "published_at": "2026-10-22T15:53:19Z",
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
-      "topic": "reactors",
-      "language": "ru"
+      "topic": "safety",
+      "language": "ru",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Франция"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 1,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "ce8d93b37afe0534",
@@ -805,7 +2058,26 @@
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
       "topic": "reactors",
-      "language": "ru"
+      "language": "ru",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "США"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "098c7c9102c3af8c",
@@ -815,8 +2087,25 @@
       "published_at": "2026-10-22T15:12:43Z",
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
-      "topic": "reactors",
-      "language": "ru"
+      "topic": "fuel",
+      "language": "ru",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [
+        "октября 2026"
+      ],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "db7805af3c23aed8",
@@ -826,8 +2115,29 @@
       "published_at": "2026-10-22T15:08:57Z",
       "source_id": "rosenergoatom",
       "source": "Росэнергоатом",
-      "topic": "construction",
-      "language": "ru"
+      "topic": "economy",
+      "language": "ru",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "project": "Смоленская АЭС-2",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 4,
+      "priority": "normal",
+      "technical": [
+        "2 400 МВт"
+      ],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "024d68aa23b14e8d",
@@ -837,19 +2147,27 @@
       "published_at": "2026-10-22T14:18:00Z",
       "source_id": "iaea",
       "source": "IAEA",
-      "topic": "international",
-      "language": "en"
-    },
-    {
-      "id": "75a2f35cfd813f97",
-      "title": "Westinghouse вложит 1 млрд долларов в производство топлива из НОУ-плюс",
-      "summary": "Компания Westinghouse Electric Company объявила об инвестициях в размере около 1 миллиарда долларов на развитие своего топливного предприятия в Колумбии (штат Южная Каролина, США).",
-      "url": "http://atominfo.ru/newsz10/a0081.htm",
-      "published_at": "2026-10-22T13:25:27Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "fuel",
-      "language": "ru"
+      "topic": "back_end",
+      "language": "en",
+      "regions": [
+        "africa"
+      ],
+      "countries": [
+        "Кения"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": true,
+      "cites_publisher": false
     },
     {
       "id": "9f12435102fe7987",
@@ -859,8 +2177,27 @@
       "published_at": "2026-10-22T12:11:35Z",
       "source_id": "nucnet",
       "source": "NucNet",
-      "topic": "fuel",
-      "language": "en"
+      "topic": "safety",
+      "language": "en",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Финляндия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "a47143b08c6de343",
@@ -870,8 +2207,27 @@
       "published_at": "2026-10-22T12:02:58Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
+      "topic": "advanced",
+      "language": "en",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Великобритания"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "BWRX-300",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 3,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "732b37d3b4722d90",
@@ -882,18 +2238,26 @@
       "source_id": "rosenergoatom",
       "source": "Росэнергоатом",
       "topic": "safety",
-      "language": "ru"
-    },
-    {
-      "id": "18039adcb7737dd3",
-      "title": "Radiant microreactor selected for deployment by US Navy",
-      "summary": "The US Navy has selected Radiant's Kaleidos microreactor for deployment at Naval Weapons Station Crane, Indiana.",
-      "url": "https://www.world-nuclear-news.org/articles/radiant-microreactor-selected-for-deployment-by-us-navy",
-      "published_at": "2026-10-22T11:00:53Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
+      "language": "ru",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "project": "Кольская АЭС",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 3,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "9839f4a29c25f9d1",
@@ -904,7 +2268,26 @@
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
       "topic": "fuel",
-      "language": "en"
+      "language": "en",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "США"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "9a8e95feee9eddfe",
@@ -914,8 +2297,23 @@
       "published_at": "2026-10-22T09:30:35Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
+      "topic": "advanced",
+      "language": "en",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "67803efc6d32650b",
@@ -926,7 +2324,60 @@
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
       "topic": "economy",
-      "language": "ru"
+      "language": "ru",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Венгрия"
+      ],
+      "project": "Пакш-2",
+      "unit": "",
+      "reactor": "ВВЭР-1200",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
+    },
+    {
+      "id": "04c5b8938fb6e2db",
+      "title": "На четвертом энергоблоке Ленинградской АЭС-2 завершен монтаж двух элементов устройства локализации расплава",
+      "summary": "ТИТАН-2 закрепил в шахте реактора площадку обслуживания и ферму-консоль.",
+      "url": "https://titan2.ru/news/novosti-proektov/14-proekt-laes-2/2957-na-chetvertom-energobloke-leningradskoj-aes-2-zavershen-montazh-dvukh-elementov-ustrojstva-lokalizatsii-rasplava",
+      "published_at": "2026-10-22T00:00:00Z",
+      "source_id": "titan-projects",
+      "source": "ТИТАН-2 · проекты",
+      "source_category": "",
+      "author": "",
+      "language": "ru",
+      "topic": "construction",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "project": "Ленинградская АЭС-2",
+      "unit": "4",
+      "reactor": "ВВЭР-1200",
+      "stage": "construction",
+      "tracker_stage": "construction",
+      "companies": [
+        "titan"
+      ],
+      "score": 13,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": true,
+      "cites_publisher": false
     },
     {
       "id": "e0e601170a628b75",
@@ -936,8 +2387,23 @@
       "published_at": "2026-10-21T15:26:18Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "international",
-      "language": "en"
+      "topic": "reactors",
+      "language": "en",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "9938ecbb683c1109",
@@ -948,18 +2414,26 @@
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
       "topic": "fuel",
-      "language": "en"
-    },
-    {
-      "id": "d23a76893eb4d49c",
-      "title": "Завершилась «Вахта Памяти-2026» 🕊",
-      "summary": "Более 50 поисковиков Росэнергоатома приняли участие в XIX Межрегиональной «Вахте Памяти». В неё вошли отряды Балаковской, Калининской, Ленинградской, Нововоронежской, Ростовской и Смоленской АЭС, а также «Атомэнергоремонта». Главные итоги: ❣️5 регионов поиска — Ленинградская, Смоленская, Тверская, Ростовская и Волгоградская области; ❣️9 бойцов Красной Армии — их останки удалось поднять; ❣️1 бомбардировщик ДБ-3Ф — место его падения обследовали на Еланском плацдарме в Ростовской области.",
-      "url": "https://t.me/rosenergoatom/3812",
-      "published_at": "2026-10-21T14:29:14Z",
-      "source_id": "rosenergoatom",
-      "source": "Росэнергоатом",
-      "topic": "international",
-      "language": "ru"
+      "language": "en",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "США"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "9864f787cd2983a5",
@@ -970,7 +2444,28 @@
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
       "topic": "reactors",
-      "language": "en"
+      "language": "en",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "США"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "AP1000",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 3,
+      "priority": "normal",
+      "technical": [
+        "6.6 GW"
+      ],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "e27714a8254702c7",
@@ -981,7 +2476,26 @@
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
       "topic": "reactors",
-      "language": "en"
+      "language": "en",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "ОАЭ"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "865e38eb3831fb47",
@@ -991,8 +2505,33 @@
       "published_at": "2026-10-21T11:09:43Z",
       "source_id": "nucnet",
       "source": "NucNet",
-      "topic": "construction",
-      "language": "en"
+      "topic": "fuel",
+      "language": "en",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "США"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 3,
+      "priority": "normal",
+      "technical": [],
+      "costs": [
+        "$1 Billion",
+        "$1",
+        "€890"
+      ],
+      "deadlines": [
+        "in 2030"
+      ],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "72ec64812ad85298",
@@ -1002,8 +2541,23 @@
       "published_at": "2026-10-21T09:03:00Z",
       "source_id": "rosenergoatom",
       "source": "Росэнергоатом",
-      "topic": "international",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": -2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "405bb8f7c7835f21",
@@ -1014,7 +2568,28 @@
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
       "topic": "safety",
-      "language": "en"
+      "language": "en",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 3,
+      "priority": "normal",
+      "technical": [
+        "1.2 GW",
+        "4.8 GW"
+      ],
+      "costs": [],
+      "deadlines": [
+        "by 2032",
+        "by 2050"
+      ],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "44a436ecc776fdc1",
@@ -1024,8 +2599,23 @@
       "published_at": "2026-10-20T14:24:16Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "fuel",
-      "language": "en"
+      "topic": "economy",
+      "language": "en",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 1,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "b0882c6e95c7f207",
@@ -1035,30 +2625,29 @@
       "published_at": "2026-10-20T13:54:28Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "international",
-      "language": "en"
-    },
-    {
-      "id": "c1864978d73a45eb",
-      "title": "Atoms4Food: Protecting Biodiversity",
-      "summary": "",
-      "url": "http://www.iaea.org/newscenter/multimedia/videos/atoms4food-protecting-biodiversity",
-      "published_at": "2026-10-20T13:00:00Z",
-      "source_id": "iaea",
-      "source": "IAEA",
-      "topic": "international",
-      "language": "en"
-    },
-    {
-      "id": "7ad0c19db2bdd44a",
-      "title": "🔴🔴🔴🔴Детский научно-популярный журнал «ДУМАЙ» — скидка 50% для работников Росатома",
-      "summary": "Хотите, чтобы ребёнок сам открывал мир, задавал вопросы и находил на них ответы? Любознательность и тяга к науке начинаются с правильного чтения. 📌«ДУМАЙ» — научно-популярные журналы для детей и подростков. Наука, технологии и факты, от которых хочется сказать «вау», простым языком и без скучных параграфов. А теперь главное: мы с «ДУМАЙ» стали партнёрами и вместе готовим спецвыпуск. Пока он в работе, держите сюрприз: подписка за полцены.",
-      "url": "https://t.me/rosenergoatom/3810",
-      "published_at": "2026-10-20T12:27:02Z",
-      "source_id": "rosenergoatom",
-      "source": "Росэнергоатом",
-      "topic": "international",
-      "language": "ru"
+      "topic": "reactors",
+      "language": "en",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "США"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "CANDU",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 4,
+      "priority": "normal",
+      "technical": [
+        "6 GW"
+      ],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "fa01ffe5e172d48a",
@@ -1069,7 +2658,26 @@
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
       "topic": "economy",
-      "language": "en"
+      "language": "en",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Южная Корея"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 1,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "9882a7bda8db4871",
@@ -1079,8 +2687,23 @@
       "published_at": "2026-10-20T11:32:56Z",
       "source_id": "nucnet",
       "source": "NucNet",
-      "topic": "construction",
-      "language": "en"
+      "topic": "economy",
+      "language": "en",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "7d8423dab12de42a",
@@ -1090,8 +2713,29 @@
       "published_at": "2026-10-20T10:56:00Z",
       "source_id": "iaea",
       "source": "IAEA",
-      "topic": "international",
-      "language": "en"
+      "topic": "technology",
+      "language": "en",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "ОАЭ"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [
+        "May 2026"
+      ],
+      "primary": true,
+      "cites_publisher": false
     },
     {
       "id": "d6b4c24523c41726",
@@ -1102,18 +2746,26 @@
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
       "topic": "fuel",
-      "language": "en"
-    },
-    {
-      "id": "9353bd91398d6d9c",
-      "title": "AEP, Amazon and X-energy planning 12-SMR plant",
-      "summary": "US utility American Electric Power and X-energy have signed a joint development agreement to evaluate a potential 960 MW project at a former coal plant site in Sullivan County, Indiana.",
-      "url": "https://www.world-nuclear-news.org/articles/aep-amazon-and-x-energy-plan-12-smr-plant",
-      "published_at": "2026-10-19T13:35:54Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
+      "language": "en",
+      "regions": [
+        "africa"
+      ],
+      "countries": [
+        "ЮАР"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "fc03396b78e8a346",
@@ -1124,7 +2776,32 @@
       "source_id": "nucnet",
       "source": "NucNet",
       "topic": "fuel",
-      "language": "en"
+      "language": "en",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "США"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [
+        "$116 Million",
+        "$116",
+        "€103",
+        "$95",
+        "$21"
+      ],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "c7ef40b22e11c37c",
@@ -1134,8 +2811,27 @@
       "published_at": "2026-10-19T12:40:25Z",
       "source_id": "rosenergoatom",
       "source": "Росэнергоатом",
-      "topic": "construction",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 1,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "c5fd5f0d59b9350e",
@@ -1145,19 +2841,27 @@
       "published_at": "2026-10-19T11:40:56Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "international",
-      "language": "en"
-    },
-    {
-      "id": "31af6fe2f3134dc0",
-      "title": "Oklo plans isotope facility under US Launch Pad initiative",
-      "summary": "Oklo says the Groves-2 Forge isotope production and processing pilot facility will build on the deployment of its Groves Isotope Test Reactor, which reached criticality earlier this year.",
-      "url": "https://www.world-nuclear-news.org/articles/oklo-plans-isotope-facility-under-us-launch-pad-initiative",
-      "published_at": "2026-10-19T09:24:42Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
+      "topic": "technology",
+      "language": "en",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Индонезия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "271a7da91c98ca47",
@@ -1167,8 +2871,27 @@
       "published_at": "2026-10-19T09:17:29Z",
       "source_id": "nucnet",
       "source": "NucNet",
-      "topic": "reactors",
-      "language": "en"
+      "topic": "construction",
+      "language": "en",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Словакия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "ВВЭР-440",
+      "stage": "grid",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 6,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "5cd066b078ab9c84",
@@ -1179,7 +2902,25 @@
       "source_id": "rosenergoatom",
       "source": "Росэнергоатом",
       "topic": "reactors",
-      "language": "ru"
+      "language": "ru",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "РБМК-1000",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 4,
+      "priority": "normal",
+      "technical": [
+        "101%",
+        "30%"
+      ],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "4e08e7a20d384c7d",
@@ -1189,8 +2930,23 @@
       "published_at": "2026-10-18T09:03:44Z",
       "source_id": "rosenergoatom",
       "source": "Росэнергоатом",
-      "topic": "international",
-      "language": "ru"
+      "topic": "technology",
+      "language": "ru",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "9ae47780a55498cd",
@@ -1201,7 +2957,28 @@
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
       "topic": "construction",
-      "language": "en"
+      "language": "en",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Индия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 6,
+      "priority": "normal",
+      "technical": [
+        "700 MWe"
+      ],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "2a9d63ed0efdb8f0",
@@ -1211,8 +2988,23 @@
       "published_at": "2026-10-16T14:35:00Z",
       "source_id": "iaea",
       "source": "IAEA",
-      "topic": "international",
-      "language": "en"
+      "topic": "technology",
+      "language": "en",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": true,
+      "cites_publisher": false
     },
     {
       "id": "b983fd5a6c2af5a8",
@@ -1222,19 +3014,27 @@
       "published_at": "2026-10-16T14:30:28Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "international",
-      "language": "en"
-    },
-    {
-      "id": "7e848042946caa71",
-      "title": "Росэнергоатом — на Российской энергетической неделе 👌",
-      "summary": "С 14 по 16 октября в Москве проходит главный энергетический форум страны. Представители концерна выступают на сессиях деловой и молодежной программ. В числе спикеров: 🔵 Александр Шутиков, генеральный директор концерна, 🔵 Александр Хвалько, первый заместитель генерального директора по сбыту, бизнес-развитию и энергетической политике, 🔵 Артем Головатый, директор по информационным технологиям, 🔵 Александр Свешников, лидер Отраслевого совета молодежи Росатома и куратор молодежного движения Электроэнергетического дивизиона.",
-      "url": "https://t.me/rosenergoatom/3800",
-      "published_at": "2026-10-16T13:17:38Z",
-      "source_id": "rosenergoatom",
-      "source": "Росэнергоатом",
-      "topic": "international",
-      "language": "ru"
+      "topic": "construction",
+      "language": "en",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Словакия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "grid",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 5,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "4b0992ebdb16235f",
@@ -1244,8 +3044,23 @@
       "published_at": "2026-10-16T12:49:00Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
+      "topic": "safety",
+      "language": "en",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "6ec1befd6c9ce239",
@@ -1255,8 +3070,32 @@
       "published_at": "2026-10-16T12:40:53Z",
       "source_id": "nucnet",
       "source": "NucNet",
-      "topic": "fuel",
-      "language": "en"
+      "topic": "back_end",
+      "language": "en",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Швеция"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 4,
+      "priority": "normal",
+      "technical": [],
+      "costs": [
+        "€78",
+        "$88"
+      ],
+      "deadlines": [
+        "until 2055"
+      ],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "4b58a7f548b01a70",
@@ -1266,30 +3105,27 @@
       "published_at": "2026-10-16T12:37:56Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
-    },
-    {
-      "id": "8b53095565752733",
-      "title": "Thorizon, TNO launch MSR materials programme",
-      "summary": "Molten salt reactor developer Thorizon and Dutch research and technology organisation TNO have launched a materials and corrosion programme to generate the experimental data and predictive models required to qualify materials for molten salt reactors.",
-      "url": "https://www.world-nuclear-news.org/articles/thorizon-tno-launch-msr-materials-programme",
-      "published_at": "2026-10-16T11:14:32Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
-    },
-    {
-      "id": "b431cffe1390b863",
-      "title": "Update 371 – IAEA Director General Statement on Situation in Ukraine",
-      "summary": "",
-      "url": "http://www.iaea.org/newscenter/pressreleases/update-371-iaea-director-general-statement-on-situation-in-ukraine",
-      "published_at": "2026-10-16T05:01:00Z",
-      "source_id": "iaea",
-      "source": "IAEA",
-      "topic": "international",
-      "language": "en"
+      "topic": "fuel",
+      "language": "en",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Швеция"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "6fca5d14c65d8367",
@@ -1299,8 +3135,23 @@
       "published_at": "2026-10-15T23:00:00Z",
       "source_id": "iaea",
       "source": "IAEA",
-      "topic": "international",
-      "language": "en"
+      "topic": "technology",
+      "language": "en",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": true,
+      "cites_publisher": false
     },
     {
       "id": "15cc4b85dfad4e7c",
@@ -1311,29 +3162,26 @@
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
       "topic": "reactors",
-      "language": "en"
-    },
-    {
-      "id": "05fef2acd1d41941",
-      "title": "Milestone for Bruce 4 refurbishment",
-      "summary": "Installation of the unit's 480 calandria tubes was completed faster than at Bruce 3 as the team carrying out the Major Component Replacement project continues to set new records for CANDU refurbishment.",
-      "url": "https://www.world-nuclear-news.org/articles/milestone-for-bruce-4-refurbishment",
-      "published_at": "2026-10-15T13:52:40Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "international",
-      "language": "en"
-    },
-    {
-      "id": "3f0b253dc9529856",
-      "title": "US DOE funding to accelerate molten salt reactor development",
-      "summary": "The Molten Chloride Reactor Experiment aims to achieve first criticality in 2027, with the US Department of Energy approving cost-shared funding under its Advanced Reactor Demonstration Program.",
-      "url": "https://www.world-nuclear-news.org/articles/us-doe-funding-to-accelerate-molten-chloride-reactor-development",
-      "published_at": "2026-10-15T13:13:36Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
+      "language": "en",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Франция"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 4,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "e56a85bbc5913b4d",
@@ -1343,8 +3191,27 @@
       "published_at": "2026-10-15T12:39:52Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
+      "topic": "advanced",
+      "language": "en",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Польша"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "BWRX-300",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "509eb13956600529",
@@ -1355,7 +3222,26 @@
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
       "topic": "fuel",
-      "language": "en"
+      "language": "en",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Франция"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "407b5ba9dfa67981",
@@ -1366,7 +3252,28 @@
       "source_id": "nucnet",
       "source": "NucNet",
       "topic": "fuel",
-      "language": "en"
+      "language": "en",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "США"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 6,
+      "priority": "normal",
+      "technical": [
+        "4.95%"
+      ],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "f117249f16699114",
@@ -1376,8 +3283,27 @@
       "published_at": "2026-10-14T11:49:10Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
+      "topic": "safety",
+      "language": "en",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Польша"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "592f20009125bcf5",
@@ -1387,19 +3313,23 @@
       "published_at": "2026-10-14T10:00:33Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "international",
-      "language": "en"
-    },
-    {
-      "id": "2fa40a1ca7b638e2",
-      "title": "Kairos Power automates fuel pebble inspections",
-      "summary": "A new facility at Kairos Power's Manufacturing Development Campus in Albuquerque, New Mexico, verifies manufacturing specifications and engraves each fuel pebble with a unique code so it can be traced through testing and operation.",
-      "url": "https://www.world-nuclear-news.org/articles/kairos-power-automates-fuel-pebble-inspections",
-      "published_at": "2026-10-14T09:01:29Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "fuel",
-      "language": "en"
+      "topic": "technology",
+      "language": "en",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "cb825ec1a02d959f",
@@ -1410,7 +3340,26 @@
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
       "topic": "fuel",
-      "language": "en"
+      "language": "en",
+      "regions": [
+        "americas"
+      ],
+      "countries": [
+        "США"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "40189bb73b2b9447",
@@ -1420,8 +3369,27 @@
       "published_at": "2026-10-14T07:26:53Z",
       "source_id": "world-nuclear-news",
       "source": "World Nuclear News",
-      "topic": "construction",
-      "language": "en"
+      "topic": "advanced",
+      "language": "en",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Китай"
+      ],
+      "project": "Чанцзян",
+      "unit": "",
+      "reactor": "ACP100",
+      "stage": "commissioning",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 8,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "4251557f89fe59dd",
@@ -1431,8 +3399,25 @@
       "published_at": "2026-10-13T23:00:00Z",
       "source_id": "iaea",
       "source": "IAEA",
-      "topic": "international",
-      "language": "en"
+      "topic": "technology",
+      "language": "en",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [
+        "October 2023"
+      ],
+      "primary": true,
+      "cites_publisher": false
     },
     {
       "id": "be2306590c5775e8",
@@ -1443,7 +3428,28 @@
       "source_id": "nucnet",
       "source": "NucNet",
       "topic": "construction",
-      "language": "en"
+      "language": "en",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Бангладеш"
+      ],
+      "project": "Руппур",
+      "unit": "1",
+      "reactor": "ВВЭР-1200",
+      "stage": "criticality",
+      "tracker_stage": "criticality",
+      "companies": [],
+      "score": 5,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [
+        "in 2017"
+      ],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "033873b2599cfd76",
@@ -1453,63 +3459,152 @@
       "published_at": "2026-10-12T08:00:00Z",
       "source_id": "iaea",
       "source": "IAEA",
-      "topic": "international",
-      "language": "en"
+      "topic": "technology",
+      "language": "en",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": true,
+      "cites_publisher": false
+    }
+  ],
+  "tracker": [
+    {
+      "project": "Саньао",
+      "unit": "2",
+      "country": "Китай",
+      "reactor": "Hualong One",
+      "events": [
+        {
+          "stage": "criticality",
+          "published_at": "2026-12-02T00:00:00Z",
+          "title": "中广核三澳核电2号机组首次达到临界状态",
+          "url": "https://www.cgnpc.com.cn/cgn/c100944/2026-12/03/content_364a0d599aec4641a7349c6007e674d9.shtml",
+          "source": "CGN · 中文"
+        }
+      ]
     },
     {
-      "id": "0be17274e23179fa",
-      "title": "Update 370 – IAEA Director General Statement on Situation in Ukraine",
-      "summary": "",
-      "url": "http://www.iaea.org/newscenter/pressreleases/update-370-iaea-director-general-statement-on-situation-in-ukraine",
-      "published_at": "2026-10-09T17:15:00Z",
-      "source_id": "iaea",
-      "source": "IAEA",
-      "topic": "international",
-      "language": "en"
+      "project": "Тяньвань",
+      "unit": "8",
+      "country": "Китай",
+      "reactor": "ВВЭР-1200",
+      "events": [
+        {
+          "stage": "commissioning",
+          "published_at": "2026-11-26T00:00:00Z",
+          "title": "Tianwan moves step closer to becoming world's biggest nuclear power plant",
+          "url": "https://www.world-nuclear-news.org/articles/tianwan-moving-step-closer-becoming-worlds-biggest-nuclear-power-plant",
+          "source": "World Nuclear News"
+        },
+        {
+          "stage": "fuel_loading",
+          "published_at": "2026-11-26T00:00:00Z",
+          "title": "Российский «ТВЭЛ» поставил стартовую загрузку ядерного топлива для восьмого энергоблока ВВЭР-1200 китайской АЭС «Тяньвань»",
+          "url": "https://www.atomic-energy.ru/news/2026/11/26/170250",
+          "source": "Атомная энергия 2.0"
+        }
+      ]
     },
     {
-      "id": "52f9e72a1570416a",
-      "title": "IAEA Concludes Long Term Operation Safety Review at Sweden’s Oskarshamn Nuclear Power Plant",
-      "summary": "",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-concludes-long-term-operation-safety-review-at-swedens-oskarshamn-nuclear-power-plant-0",
-      "published_at": "2026-10-09T11:13:00Z",
-      "source_id": "iaea",
-      "source": "IAEA",
-      "topic": "safety",
-      "language": "en"
+      "project": "Тайшань",
+      "unit": "3",
+      "country": "Китай",
+      "reactor": "Hualong One",
+      "events": [
+        {
+          "stage": "first_concrete",
+          "published_at": "2026-11-25T00:00:00Z",
+          "title": "中广核广东台山核电项目3号机组主体工程开工",
+          "url": "https://www.cgnpc.com.cn/cgn/c100944/2026-11/26/content_0da2491f03ba4fe6aec5ed436ab0ec2f.shtml",
+          "source": "CGN · 中文"
+        }
+      ]
     },
     {
-      "id": "e3ee5d0b0d33fc25",
-      "title": "Hot Testing Begins At China’s Linglong-1 Small Modular Reactor",
-      "summary": "China’s Linglong-1 small modular reactor (SMR) demonstration plant is undergoing hot functional testing, according to unconfirmed reports in local media. The local China News Service reported that the workers at the plant, under construction at the Changjiang nuclear power site in Hainan province in south China, were aiming to meet targets for fuel loading and grid connection before the end of 2026.",
-      "url": "https://www.nucnet.org/news/hot-testing-begins-at-china-s-linglong-1-small-modular-reactor-10-3-2026",
-      "published_at": "2026-10-07T12:40:53Z",
-      "source_id": "nucnet",
-      "source": "NucNet",
-      "topic": "construction",
-      "language": "en"
+      "project": "Аккую",
+      "unit": "4",
+      "country": "Турция",
+      "reactor": "ВВЭР-1200",
+      "events": [
+        {
+          "stage": "construction",
+          "published_at": "2026-11-09T00:00:00Z",
+          "title": "Concrete work completed for Akkuyu 4's turbine unit",
+          "url": "https://www.world-nuclear-news.org/articles/concrete-work-completed-for-akkuyu-4s-turbine-unit",
+          "source": "World Nuclear News"
+        }
+      ]
     },
     {
-      "id": "a3f9a7a5e552d896",
-      "title": "Constellation To Invest $4.3 Billion In New Nuclear Capacity After Deal With Google",
-      "summary": "Google and Constellation Energy have announced a long-term collaboration to bring 890 MW of new nuclear capacity onto the grid to meet growing demand and increase grid reliability. The 20-year power purchase agreement will enable investments in new equipment and technology at 11 Constellation-owned nuclear units in Illinois, Pennsylvania, and New Jersey, increasing thermal and electrical efficiency to unlock additional reliable, firm power to serve the grid.",
-      "url": "https://www.nucnet.org/news/constellation-to-invest-usd4-3-billion-in-new-nuclear-capacity-after-deal-with-google-10-3-2026",
-      "published_at": "2026-10-07T10:04:48Z",
-      "source_id": "nucnet",
-      "source": "NucNet",
-      "topic": "economy",
-      "language": "en"
+      "project": "Эль-Дабаа",
+      "unit": "1",
+      "country": "Египет",
+      "reactor": "ВВЭР-1200",
+      "events": [
+        {
+          "stage": "construction",
+          "published_at": "2026-11-06T00:00:00Z",
+          "title": "Reactor components completed for El Dabaa 1",
+          "url": "https://www.world-nuclear-news.org/articles/reactor-components-completed-for-el-dabaa-1",
+          "source": "World Nuclear News"
+        }
+      ]
     },
     {
-      "id": "24ce86b144db4be7",
-      "title": "Europe Delivers Final Vacuum Vessel Section For €22 Billion Iter Fusion Project",
-      "summary": "Europe’s final vacuum vessel section for the International Thermonuclear Experimental Reactor (Iter) nuclear fusion project in France has arrived onsite. Fusion for Energy (F4E), the European Union’s organisation for Europe’s contribution to the €22bn ($24.6bn) Iter project, said the component left Westinghouse’s factory in Monfalcone, Italy, and was transported by French industrial conglomerate Daher to the site in Cadarache.",
-      "url": "https://www.nucnet.org/news/europe-delivers-final-vacuum-vessel-section-for-eur22-billion-iter-fusion-project-10-1-2026",
-      "published_at": "2026-10-05T13:27:14Z",
-      "source_id": "nucnet",
-      "source": "NucNet",
-      "topic": "reactors",
-      "language": "en"
+      "project": "Тяньвань",
+      "unit": "7",
+      "country": "Китай",
+      "reactor": "",
+      "events": [
+        {
+          "stage": "grid",
+          "published_at": "2026-10-26T00:00:00Z",
+          "title": "Seventh Tianwan unit connected to grid",
+          "url": "https://en.cnnc.com.cn/2026-10/26/c_1222385.htm",
+          "source": "CNNC · English"
+        }
+      ]
+    },
+    {
+      "project": "Ленинградская АЭС-2",
+      "unit": "4",
+      "country": "Россия",
+      "reactor": "ВВЭР-1200",
+      "events": [
+        {
+          "stage": "construction",
+          "published_at": "2026-10-22T00:00:00Z",
+          "title": "На четвертом энергоблоке Ленинградской АЭС-2 завершен монтаж двух элементов устройства локализации расплава",
+          "url": "https://titan2.ru/news/novosti-proektov/14-proekt-laes-2/2957-na-chetvertom-energobloke-leningradskoj-aes-2-zavershen-montazh-dvukh-elementov-ustrojstva-lokalizatsii-rasplava",
+          "source": "ТИТАН-2 · проекты"
+        }
+      ]
+    },
+    {
+      "project": "Руппур",
+      "unit": "1",
+      "country": "Бангладеш",
+      "reactor": "ВВЭР-1200",
+      "events": [
+        {
+          "stage": "criticality",
+          "published_at": "2026-10-13T07:32:21Z",
+          "title": "Bangladesh’s Rooppur-1 Nuclear Plant Achieves First Criticality",
+          "url": "https://www.nucnet.org/news/bangladesh-s-rooppur-1-nuclear-plant-achieves-first-criticality-10-1-2026",
+          "source": "NucNet"
+        }
+      ]
     }
   ]
 }

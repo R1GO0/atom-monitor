@@ -10,8 +10,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=hero-follow-1" />
-    <script src="app.js?v=hero-follow-1" defer></script>
+    <link rel="alternate" type="application/rss+xml" href="data/monitor.xml" title="Атом-Монитор · компании и проекты" />
+    <link rel="stylesheet" href="styles.css?v=industry-1" />
+    <script src="app.js?v=industry-1" type="module"></script>
   </head>
   <body>
     <header class="site-header" id="top">
@@ -38,7 +39,10 @@
         <div class="hero-copy">
           <h1 id="hero-title">Всё важное<br /><em>об атоме.</em></h1>
           <p class="hero-description">Новости атомной энергетики, реакторных технологий и строительства АЭС — в одной ленте и всегда со ссылкой на первоисточник.</p>
-          <a class="hero-link" href="#feed">К свежим материалам <span aria-hidden="true">↓</span></a>
+          <div class="hero-actions">
+            <a class="hero-link" href="#feed">К свежим материалам <span aria-hidden="true">↓</span></a>
+            <a class="hero-link" href="#tracker">Трекер энергоблоков <span aria-hidden="true">↓</span></a>
+          </div>
         </div>
         <div class="hero-art" aria-hidden="true">
           <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
@@ -53,10 +57,12 @@
         </div>
       </section>
 
-      <section class="source-strip" aria-label="Подключённые источники">
-        <span class="strip-label">ИСТОЧНИКИ · ЧИСЛО НОВОСТЕЙ</span>
-        <div id="source-list" class="source-list"><span class="source-placeholder">Загрузка источников…</span></div>
-        <span class="strip-arrow" aria-hidden="true">↗</span>
+      <section class="source-strip" aria-label="Источники и подписка">
+        <details class="source-details">
+          <summary class="strip-label">ИСТОЧНИКИ И СТАТУС СБОРА</summary>
+          <div id="source-list" class="source-list"><span class="source-placeholder">Загрузка источников…</span></div>
+        </details>
+        <a class="text-button source-rss" href="data/monitor.xml">RSS по компаниям <span aria-hidden="true">↗</span></a>
       </section>
 
       <div class="content-layout" id="feed">
@@ -79,16 +85,11 @@
             <label class="filter-field filter-source" for="source-filter"><span>Источник</span>
               <select id="source-filter"><option value="all">Все источники</option></select>
             </label>
-            <label class="filter-field filter-topic" for="topic-filter"><span>Тема</span>
-              <select id="topic-filter">
-                <option value="all">Все темы</option>
-                <option value="construction">Строительство</option>
-                <option value="reactors">Реакторы</option>
-                <option value="safety">Безопасность</option>
-                <option value="fuel">Топливо</option>
-                <option value="economy">Экономика</option>
-                <option value="international">Международка</option>
-              </select>
+            <label class="filter-field" for="company-filter"><span>Компания или её проект</span>
+              <select id="company-filter"><option value="all">Все компании</option></select>
+            </label>
+            <label class="filter-field" for="topic-filter"><span>Тема</span>
+              <select id="topic-filter"><option value="all">Все темы</option></select>
             </label>
             <label class="filter-field filter-date" for="date-filter"><span>Период</span>
               <select id="date-filter">
@@ -103,13 +104,15 @@
                 <button type="button" class="segment active" data-language="all" aria-pressed="true">Все</button>
                 <button type="button" class="segment" data-language="ru" aria-pressed="false">RU</button>
                 <button type="button" class="segment" data-language="en" aria-pressed="false">EN</button>
+                <button type="button" class="segment" data-language="zh" aria-pressed="false">中文</button>
               </div>
             </div>
             <button id="export-button" class="export-button" type="button" disabled>
               <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5v9m0 0 3.5-3.5M10 11.5 6.5 8M3 13v3.2c0 .4.3.8.8.8h12.4c.5 0 .8-.4.8-.8V13" /></svg>
-              Скачать список CSV
+              Скачать Excel
               <span id="export-count">0</span>
             </button>
+            <button id="export-csv" class="text-button export-csv" type="button" disabled>Скачать CSV</button>
           </div>
         </aside>
 
@@ -118,6 +121,9 @@
             <div><p class="eyebrow feed-eyebrow">СВЕЖЕЕ ИЗ ОТРАСЛИ</p><h2 id="feed-heading">Последние материалы<span class="title-period">.</span></h2></div>
             <div class="feed-meta"><span id="result-count">0 материалов</span><span class="live-mark"><span class="status-dot"></span> ЛЕНТА</span></div>
           </div>
+          <nav id="region-tabs" class="feed-regions" aria-label="Ленты по регионам" hidden>
+            <button type="button" class="active" data-region="all" aria-pressed="true">Все регионы</button>
+          </nav>
           <div id="feed-list" class="feed-list" aria-live="polite" aria-busy="true">
             <div class="loading-state"><span class="loading-mark"></span><span>Загружаем отраслевую ленту…</span></div>
           </div>
@@ -127,9 +133,33 @@
             <p id="empty-message">Сборщик появится здесь после первого обновления ленты.</p>
             <button id="empty-reset" class="text-button" type="button">Сбросить фильтры</button>
           </div>
-          <div class="feed-footer"><span>АГРЕГАТОР ОТКРЫТЫХ ДАННЫХ</span><span>СВЕЖИЕ СВЕРХУ <i>↗</i></span></div>
+          <div class="feed-footer"><span>АГРЕГАТОР ОТКРЫТЫХ ДАННЫХ</span><span>СНАЧАЛА СОДЕРЖАТЕЛЬНЫЕ <i>↗</i></span></div>
         </section>
       </div>
+      <section id="tracker" class="tracker-panel" aria-labelledby="tracker-heading">
+        <div class="feed-header">
+          <div><h2 id="tracker-heading">Трекер энергоблоков<span class="title-period">.</span></h2>
+            <p class="tracker-description">Вехи, о которых сообщили источники ленты. Даты в таблице относятся к публикациям.</p></div>
+        </div>
+        <div class="tracker-filters">
+          <label class="filter-field" for="tracker-country"><span>Страна</span>
+            <select id="tracker-country"><option value="all">Все страны</option></select>
+          </label>
+          <label class="filter-field" for="tracker-reactor"><span>Тип реактора</span>
+            <select id="tracker-reactor"><option value="all">Все типы</option></select>
+          </label>
+          <label class="filter-field" for="tracker-stage"><span>Веха</span>
+            <select id="tracker-stage"><option value="all">Последняя по блоку</option></select>
+          </label>
+        </div>
+        <p id="tracker-status" class="tracker-description" role="status">Загружаем вехи…</p>
+        <div class="tracker-scroll" tabindex="0" role="region" aria-label="Таблица энергоблоков" hidden>
+          <table class="tracker-table">
+            <thead><tr><th scope="col">Проект</th><th scope="col">Страна</th><th scope="col">Реактор</th><th scope="col">Веха</th><th scope="col">Публикация</th></tr></thead>
+            <tbody id="tracker-list"></tbody>
+          </table>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer"><a class="footer-brand" href="./">АТОМ-МОНИТОР</a><span>Навигатор по открытым публикациям отрасли.</span><a href="#feed">К ленте ↑</a></footer>

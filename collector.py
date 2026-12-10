@@ -13,45 +13,38 @@ import urllib.parse
 import urllib.robotparser
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
-from email.utils import parsedate_to_datetime
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime, parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
+from tempfile import NamedTemporaryFile
+
+from news_analysis import COMPANY_PATTERNS, REGIONS, STAGES, TOPICS, analyze, build_tracker, deduplicate
+from sources import SOURCES
 
 ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT / "data" / "news.json"
+MONITOR_OUTPUT = OUTPUT.with_name("monitor.xml")
 USER_AGENT = "AtomMonitor/1.0 (polite RSS reader; respects robots.txt)"
 MAX_ITEMS_PER_SOURCE = 80
 MAX_AGE_DAYS = 60
-TIMEOUT_SECONDS = 22
-
-SOURCES = [
-    {"id": "atomic-energy", "name": "Атомная энергия 2.0", "site": "https://www.atomic-energy.ru", "language": "ru", "feeds": ["https://www.atomic-energy.ru/news/rss.xml"], "public_rss": True},
-    {"id": "atominfo", "name": "AtomInfo.Ru", "site": "http://atominfo.ru", "language": "ru", "feeds": ["http://atominfo.ru/news50.xml"], "public_rss": True},
-    {"id": "rosatom", "name": "Росатом", "site": "https://rosatom.ru", "language": "ru", "feeds": ["https://rosatom.ru/upload/iblock_rss_38.xml"], "public_rss": True, "telegram": "https://t.me/s/rosatomru"},
-    {"id": "rosenergoatom", "name": "Росэнергоатом", "site": "https://rosenergoatom.ru", "language": "ru", "feeds": ["https://rosenergoatom.ru/zhurnalistam/news/rss/"], "public_rss": True, "telegram": "https://t.me/s/rosenergoatom"},
-    {"id": "world-nuclear-news", "name": "World Nuclear News", "site": "https://world-nuclear-news.org", "language": "en", "feeds": ["https://world-nuclear-news.org/rss", "https://world-nuclear-news.org/?rss=feed", "https://www.world-nuclear-news.org/rss"], "public_rss": True},
-    {"id": "iaea", "name": "IAEA", "site": "https://www.iaea.org", "language": "en", "feeds": ["https://www.iaea.org/feeds/topnews"], "public_rss": True},
-    {"id": "nucnet", "name": "NucNet", "site": "https://www.nucnet.org", "language": "en", "feeds": ["https://www.nucnet.org/feed", "https://www.nucnet.org/rss"], "public_rss": True},
-]
-
-TOPICS = {
-    "construction": ("Строительство", ("строительств", "бетон", "монтаж", "площадк", "стройк", "construction", "concrete", "groundbreaking", "site works")),
-    "reactors": ("Реакторы", ("реактор", "ввэр", "смр", "мсмр", "энергоблок", "reactor", "vver", "smr", "unit ", "criticality")),
-    "safety": ("Безопасность", ("безопасност", "регулятор", "надзор", "авар", "инцидент", "safety", "regulat", "incident", "emergency")),
-    "fuel": ("Топливо", ("топлив", "уран", "обогащ", "изотоп", "ядерный цикл", "fuel", "uranium", "enrichment", "isotope")),
-    "economy": ("Экономика", ("финанс", "инвестиц", "экономик", "рынок", "контракт", "стоимост", "finance", "investment", "market", "contract", "cost")),
-    "international": ("Международка", ("международ", "сотруднич", "страна", "international", "cooperation", "agreement", "country", "countries")),
-}
+TIMEOUT_SECONDS = 12
 
 
 class TextExtractor(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
         self.parts: list[str] = []
+        self.links: list[str] = []
 
     def handle_data(self, data: str) -> None:
         self.parts.append(data)
+
+    def handle_starttag(self, tag, attributes):
+        href = dict(attributes).get("href") or ""
+        if tag == "a" and href.startswith(("http://", "https://")):
+            self.links.append(href)
 
 
 class FeedLinkExtractor(HTMLParser):
@@ -194,6 +187,118 @@ class ListingExtractor(HTMLParser):
                 self.captures.clear()
 
 
+MONTH_NUMBERS = {
+    name: index for index, names in enumerate((
+        "jan январь января янв", "feb февраль февраля фев", "mar март марта мар",
+        "apr апрель апреля апр", "may май мая", "jun июнь июня июн",
+        "jul июль июля июл", "aug август августа авг", "sep sept сентябрь сентября сен сент",
+        "oct октябрь октября окт", "nov ноябрь ноября ноя", "dec декабрь декабря дек",
+    ), 1) for name in names.split()
+}
+DATE_PATTERNS = (
+    re.compile(r"\b(20\d{2})[-/.年](\d{1,2})[-/.月](\d{1,2})(?:日|\b)"),
+    re.compile(r"\b(\d{1,2})[./](\d{1,2})[./](20\d{2}|\d{2})\b"),
+    re.compile(r"\b(\d{1,2})\s+([a-zа-я]{3,9})\.?\s+(20\d{2})\b", re.I),
+    re.compile(r"\b([a-zа-я]{3,9})\.?\s+(\d{1,2}),?\s+(20\d{2})\b", re.I),
+)
+
+
+def listing_date(text):
+    for index, regex in enumerate(DATE_PATTERNS):
+        for match in regex.finditer(text):
+            first, second, third = match.groups()
+            if index == 0:
+                year, month, day = int(first), int(second), int(third)
+            elif index == 1:
+                year, month, day = int(third) + (2000 if len(third) == 2 else 0), int(second), int(first)
+            else:
+                day, month_name = (first, second) if index == 2 else (second, first)
+                name = month_name.casefold()
+                year, month, day = int(third), MONTH_NUMBERS.get(name, MONTH_NUMBERS.get(name[:3], 0)), int(day)
+            try:
+                return datetime(year, month, day, tzinfo=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            except ValueError:
+                continue
+    return ""
+
+
+class LinkedListingExtractor(HTMLParser):
+    """Read dated list items whose article links match this publisher's URL pattern."""
+
+    CONTAINERS = {"li", "article", "div", "section", "tr"}
+    VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+
+    def __init__(self, base_url, article_path):
+        super().__init__(convert_charrefs=True)
+        self.base_url = base_url
+        self.article_path = re.compile(article_path)
+        self.stack = []
+        self.articles = []
+
+    def handle_starttag(self, tag, raw_attributes):
+        attributes = dict(raw_attributes)
+        if tag in self.VOID:
+            return
+        if tag == "li" and self.stack and self.stack[-1]["tag"] == "li":
+            self.handle_endtag("li")
+        node = {"tag": tag, "text": [], "links": {}, "paragraphs": [], "date": ""}
+        if tag == "time":
+            node["date"] = attributes.get("datetime") or ""
+        if tag == "a" and attributes.get("href"):
+            href = urllib.parse.urljoin(self.base_url, attributes["href"])
+            parsed = urllib.parse.urlsplit(href)
+            if parsed.scheme in {"http", "https"} and self.article_path.search(parsed.path):
+                node["href"] = href
+                node["label"] = attributes.get("title") or ""
+                node["path"] = parsed.path
+        self.stack.append(node)
+
+    def handle_startendtag(self, tag, attributes):
+        if tag not in self.VOID:
+            self.handle_starttag(tag, attributes)
+            self.handle_endtag(tag)
+
+    def handle_data(self, data):
+        if self.stack and self.stack[-1]["tag"] not in {"script", "style"}:
+            self.stack[-1]["text"].append(data.strip())
+
+    def handle_endtag(self, tag):
+        for index in range(len(self.stack) - 1, -1, -1):
+            if self.stack[index]["tag"] == tag:
+                while len(self.stack) > index:
+                    self.finish_node()
+                return
+
+    def finish_node(self):
+        node = self.stack.pop()
+        text = " ".join(part for part in node["text"] if part)
+        if node["tag"] == "a" and node.get("href"):
+            title = max((text, node["label"]), key=len)
+            for date_pattern in DATE_PATTERNS:
+                date_match = next((match for match in date_pattern.finditer(title) if match.end() == len(title)), None)
+                if date_match and date_match.start() > 5:
+                    title = title[:date_match.start()].rstrip(" \t[（(·")
+                    break
+            if len(title) >= 5 and not re.fullmatch(r"читать|подробнее|read more[ .…]*|详情", title, re.I):
+                node["links"][node["href"]] = (title, node["path"])
+        if node["tag"] == "p" and len(text) > 24:
+            node["paragraphs"].append(text)
+        if node["tag"] in self.CONTAINERS and len(node["links"]) == 1 and len(text) <= 1400:
+            url, (title, path) = next(iter(node["links"].items()))
+            published = parse_date(node["date"]) or listing_date(text) or listing_date(path.replace("_", "/"))
+            if published:
+                summary = next((p for p in node["paragraphs"] if p != title), "")
+                self.articles.append({"url": url, "title": title, "summary": summary, "date": published})
+        if self.stack:
+            parent = self.stack[-1]
+            parent["text"].append(text)
+            parent["paragraphs"].extend(node["paragraphs"])
+            for url, card in node["links"].items():
+                if url not in parent["links"] or len(card[0]) > len(parent["links"][url][0]):
+                    parent["links"][url] = card
+            parent["date"] = parent["date"] or node["date"]
+
+
 def robots_can_fetch(url: str, cache: dict[str, urllib.robotparser.RobotFileParser | None]) -> bool | None:
     parsed = urllib.parse.urlsplit(url)
     origin = f"{parsed.scheme}://{parsed.netloc}"
@@ -256,8 +361,9 @@ def clean_text(value: str, limit: int = 560) -> str:
     plain = html.unescape(plain)
     plain = re.sub(r"\s+", " ", plain).strip()
     if len(plain) > limit:
-        sentence_end = max(plain.rfind(". ", 0, limit), plain.rfind("! ", 0, limit), plain.rfind("? ", 0, limit))
-        plain = plain[: sentence_end + 1] if sentence_end > limit // 2 else plain[:limit].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
+        sentence_end = max(plain.rfind(mark, 0, limit) for mark in (". ", "! ", "? ", "。", "！", "？"))
+        last_space = plain.rfind(" ", limit * 4 // 5, limit)
+        plain = plain[: sentence_end + 1] if sentence_end > limit // 2 else plain[: last_space if last_space > 0 else limit].rstrip(" ,;:") + "…"
     return plain
 
 
@@ -288,7 +394,7 @@ def parse_date(value: str) -> str | None:
             return parsed.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
         except (TypeError, ValueError, OverflowError):
             pass
-    return None
+    return listing_date(value) or None
 
 
 def canonical_url(value: str) -> str:
@@ -297,32 +403,44 @@ def canonical_url(value: str) -> str:
     return urllib.parse.urlunsplit((parsed.scheme.lower(), parsed.netloc.lower(), parsed.path.rstrip("/"), urllib.parse.urlencode(sorted(query)), ""))
 
 
-def classify(title: str, summary: str, feed_category: str = "") -> str:
-    text = f"{title} {summary} {feed_category}".casefold()
-    for key, (_, keywords) in TOPICS.items():
-        if any(keyword in text for keyword in keywords):
-            return key
-    return "international"
-
-
 def detect_language(text: str, default: str) -> str:
     cyrillic = len(re.findall(r"[а-яё]", text.casefold()))
     latin = len(re.findall(r"[a-z]", text.casefold()))
-    return "ru" if cyrillic >= latin else "en" if latin else default
+    han = len(re.findall(r"[\u3400-\u9fff]", text))
+    if han and (default == "zh" or 2 * han >= max(cyrillic, latin)):
+        return "zh"
+    if cyrillic or latin:
+        return "ru" if cyrillic >= latin else "en"
+    return default
+
+
+def article_record(source, title, summary, url, published, category="", author=""):
+    return {
+        "id": hashlib.sha256(canonical_url(url).encode("utf-8")).hexdigest()[:16],
+        "title": title, "summary": summary, "url": url, "published_at": published,
+        "source_id": source["id"], "source": source["name"], "source_category": category,
+        "author": clean_text(author, 120), "language": detect_language(f"{title} {summary}", source["language"]),
+    }
+
+
+def is_recent(published, now):
+    return now - timedelta(days=MAX_AGE_DAYS) <= datetime.fromisoformat(published.replace("Z", "+00:00")) <= now + timedelta(days=1)
 
 
 def get_feed_entries(payload: bytes, feed_url: str, source: dict) -> list[dict]:
-    try:
-        root = ET.fromstring(payload)
-    except ET.ParseError:
-        return []
+    root = ET.fromstring(payload)
+    if local_name(root.tag) not in {"rss", "feed", "rdf"}:
+        raise ValueError("Сервер не вернул RSS или Atom")
     entries = [element for element in root.iter() if local_name(element.tag) in {"item", "entry"}]
     now = datetime.now(timezone.utc)
-    oldest = now.timestamp() - MAX_AGE_DAYS * 86_400
     result = []
     for entry in entries[:MAX_ITEMS_PER_SOURCE]:
         title = clean_text(child_text(entry, ("title",)), 220)
-        raw_link = child_text(entry, ("link", "guid", "id"))
+        raw_link = next((
+            (node.attrib.get("href") or node.text or "").strip() for node in entry
+            if local_name(node.tag) == "link" and node.get("rel", "alternate") == "alternate"
+            and (node.attrib.get("href") or node.text or "").strip()
+        ), "") or child_text(entry, ("guid", "id"))
         if not raw_link:
             continue
         link = urllib.parse.urljoin(feed_url, html.unescape(raw_link.strip()))
@@ -333,22 +451,23 @@ def get_feed_entries(payload: bytes, feed_url: str, source: dict) -> list[dict]:
         published = parse_date(child_text(entry, ("published", "pubdate", "updated", "date", "issued")))
         if not title or not published:
             continue
-        if datetime.fromisoformat(published.replace("Z", "+00:00")).timestamp() < oldest:
+        if not is_recent(published, now):
             continue
-        category = " ".join((node.text or "") for node in entry.iter() if local_name(node.tag) == "category")
-        language = detect_language(f"{title} {summary}", source["language"])
-        key = hashlib.sha256(canonical_url(link).encode("utf-8")).hexdigest()[:16]
-        result.append({
-            "id": key,
-            "title": title,
-            "summary": summary,
-            "url": link,
-            "published_at": published,
-            "source_id": source["id"],
-            "source": source["name"],
-            "topic": classify(title, summary, category),
-            "language": language,
-        })
+        category = " ".join(node.text or node.get("term", "") for node in entry if local_name(node.tag) == "category")
+        author = child_text(entry, ("author", "creator"))
+        article = article_record(source, title, summary, link, published, category, author)
+        if not source.get("primary"):
+            excerpt = TextExtractor()
+            excerpt.feed(raw_summary)
+            primary_hosts = {
+                (urllib.parse.urlsplit(publisher["site"]).hostname or "").removeprefix("www.")
+                for publisher in SOURCES if publisher.get("primary")
+            }
+            article["publisher_links"] = list(dict.fromkeys(
+                href for href in excerpt.links
+                if (urllib.parse.urlsplit(href).hostname or "").removeprefix("www.") in primary_hosts
+            ))[:3]
+        result.append(article)
     return result
 
 
@@ -359,39 +478,28 @@ def collect_telegram_listing(source: dict, robots_cache: dict) -> list[dict]:
     payload = fetch(page_url, "text/html,application/xhtml+xml;q=0.9")
     parser = TelegramListingExtractor()
     parser.feed(payload.decode("utf-8", "replace"))
-    oldest = datetime.now(timezone.utc).timestamp() - MAX_AGE_DAYS * 86_400
+    now = datetime.now(timezone.utc)
     results = []
     for post in parser.articles[:MAX_ITEMS_PER_SOURCE]:
         title = post["title"]
         published = parse_date(post["date"])
         if not title or not published:
             continue
-        if datetime.fromisoformat(published.replace("Z", "+00:00")).timestamp() < oldest:
+        if not is_recent(published, now):
             continue
-        url = post["url"]
-        key = hashlib.sha256(canonical_url(url).encode("utf-8")).hexdigest()[:16]
-        results.append({
-            "id": key,
-            "title": title,
-            "summary": post["summary"],
-            "url": url,
-            "published_at": published,
-            "source_id": source["id"],
-            "source": source["name"],
-            "topic": classify(title, post["summary"]),
-            "language": detect_language(f"{title} {post['summary']}", source["language"]),
-        })
+        results.append(article_record(source, title, post["summary"], post["url"], published))
     if results:
         print(f"  использована публичная лента Telegram, новостей: {len(results)}")
     return results
 
 
 def discover_feeds(source: dict, robots_cache: dict) -> list[str]:
-    if not robots_can_fetch(source["site"], robots_cache):
+    page_url = urllib.parse.urljoin(source["site"], source.get("listing", ""))
+    if not robots_can_fetch(page_url, robots_cache):
         return []
     try:
-        page = fetch(source["site"], "text/html,application/xhtml+xml;q=0.9")
-        parser = FeedLinkExtractor(source["site"])
+        page = fetch(page_url, "text/html,application/xhtml+xml;q=0.9")
+        parser = FeedLinkExtractor(page_url)
         parser.feed(page.decode("utf-8", "replace"))
         return parser.links
     except Exception as error:
@@ -400,14 +508,6 @@ def discover_feeds(source: dict, robots_cache: dict) -> list[str]:
 
 
 def collect_source(source: dict, robots_cache: dict) -> tuple[list[dict], dict]:
-    if source.get("telegram"):
-        try:
-            articles = collect_telegram_listing(source, robots_cache)
-            if articles:
-                return articles, {"status": "updated", "error": ""}
-        except Exception as error:
-            print(f"  публичный канал Telegram недоступен: {error}")
-
     urls = list(source["feeds"])
     seen_urls = set(urls)
     articles: list[dict] = []
@@ -453,28 +553,42 @@ def collect_source(source: dict, robots_cache: dict) -> tuple[list[dict], dict]:
                 print(f"  обнаруженная RSS-лента недоступна: {error}")
                 errors.append(str(error))
             time.sleep(0.15)
+    if not articles and source.get("telegram"):
+        try:
+            articles = collect_telegram_listing(source, robots_cache)
+        except Exception as error:
+            errors.append(str(error))
     if not articles and not feed_succeeded:
-        articles = collect_html_listing(source, robots_cache)
+        articles, listing_succeeded = collect_html_listing(source, robots_cache)
+        feed_succeeded = feed_succeeded or listing_succeeded
     status = "updated" if articles else "empty" if feed_succeeded else "unavailable"
     return articles, {"status": status, "error": "; ".join(errors)[:240]}
 
 
-def collect_html_listing(source: dict, robots_cache: dict) -> list[dict]:
-    """Fallback for sites without RSS: parse dated article cards, not story pages."""
-    page_url = source.get("listing", source["site"])
+def collect_html_listing(source: dict, robots_cache: dict) -> tuple[list[dict], bool]:
+    """Parse allowed listings without opening individual articles."""
+    page_url = urllib.parse.urljoin(source["site"], source.get("listing", ""))
     if not robots_can_fetch(page_url, robots_cache):
-        return []
+        return [], False
     try:
         payload = fetch(page_url, "text/html,application/xhtml+xml;q=0.9")
+        encoding = re.search(rb"charset\s*=\s*['\"]?([\w-]+)", payload[:4096], re.I)
+        charset = encoding[1].decode("ascii") if encoding else "utf-8"
+        page = payload.decode(charset, "replace")
         parser = ListingExtractor(page_url)
-        parser.feed(payload.decode("utf-8", "replace"))
+        parser.feed(page)
+        if source.get("article_path"):
+            listing = LinkedListingExtractor(page_url, source["article_path"])
+            listing.feed(page)
+            parser.articles.extend(listing.articles)
     except Exception as error:
         print(f"  HTML-лента недоступна: {error}")
-        return []
+        return [], False
 
     source_host = (urllib.parse.urlsplit(source["site"]).hostname or "").removeprefix("www.").lower()
-    results = []
-    oldest = datetime.now(timezone.utc).timestamp() - MAX_AGE_DAYS * 86_400
+    results = {}
+    seen_dated_card = False
+    now = datetime.now(timezone.utc)
     for card in parser.articles:
         title = clean_text(card["title"], 220)
         summary = clean_text(card["summary"])
@@ -484,94 +598,133 @@ def collect_html_listing(source: dict, robots_cache: dict) -> list[dict]:
             continue
         parsed_link = urllib.parse.urlsplit(link)
         link_host = (parsed_link.hostname or "").removeprefix("www.").lower()
-        if parsed_link.scheme not in {"https", "http"} or link_host != source_host:
+        if parsed_link.scheme not in {"https", "http"} or link_host not in {source_host, *source.get("article_hosts", ())}:
             continue
-        if datetime.fromisoformat(published.replace("Z", "+00:00")).timestamp() < oldest:
+        seen_dated_card = True
+        if not is_recent(published, now):
             continue
-        key = hashlib.sha256(canonical_url(link).encode("utf-8")).hexdigest()[:16]
-        results.append({
-            "id": key,
-            "title": title,
-            "summary": summary,
-            "url": link,
-            "published_at": published,
-            "source_id": source["id"],
-            "source": source["name"],
-            "topic": classify(title, summary),
-            "language": detect_language(f"{title} {summary}", source["language"]),
-        })
+        key = canonical_url(link)
+        if key not in results or (not results[key]["summary"] and summary):
+            results[key] = article_record(source, title, summary, link, published)
     if results:
         print(f"  использована HTML-лента, карточек: {len(results)}")
-    return results[:MAX_ITEMS_PER_SOURCE]
+    return list(results.values())[:MAX_ITEMS_PER_SOURCE], seen_dated_card
+
+
+def build_payload(previous, collected, now, prune=True):
+    all_articles: list[dict] = []
+    sources = []
+    reviewed_urls = set()
+    previous_articles = previous.get("articles", [])
+    for source in SOURCES:
+        id_ = source["id"]
+        items, result = collected.get(id_, ([], {"status": "pending", "error": ""}))
+        cached = [article for article in previous_articles if article.get("source_id") == id_]
+        combined: dict[str, dict] = {}
+        for article in items + cached:
+            url = article.get("url", "")
+            published = parse_date(article.get("published_at", ""))
+            if not url or not published or (prune and not is_recent(published, now)):
+                continue
+            reviewed_urls.add(url)
+            key = canonical_url(url)
+            if key not in combined:
+                # Re-enrich the cache too, so older JSON uses the same rules as new items.
+                normalized = {**article, "published_at": published, "source": source["name"]}
+                analyzed = analyze(normalized, source)
+                if analyzed:
+                    combined[key] = analyzed
+        source_items = sorted(combined.values(), key=lambda item: item["published_at"], reverse=True)[:MAX_ITEMS_PER_SOURCE]
+        status = result["status"]
+        if status in {"unavailable", "pending"} and source_items:
+            status = "cached"
+        elif status == "updated" and not source_items:
+            status = "empty"
+        sources.append({**result, "id": id_, "name": source["name"], "site": source["site"],
+                        "group": source["group"], "status": status, "article_count": 0})
+        all_articles.extend(source_items)
+
+    trust_order = {"titan-projects": 0, "nrc": 0, "nucnet": 1, "ans": 1, "atomic-energy": 2, "world-nuclear-news": 2}
+    rank = {source["id"]: trust_order.get(source["id"], 2 if source.get("primary") else 3) for source in SOURCES}
+    articles = deduplicate(all_articles, rank, canonical_url)
+    archived_tracker = [{**row, "events": [event for event in row["events"] if event["url"] not in reviewed_urls]}
+                        for row in previous.get("tracker", [])]
+    sources_by_id = {source["id"]: source for source in sources}
+    for article in articles:
+        sources_by_id[article["source_id"]]["article_count"] += 1
+    return {
+        "generated_at": now.isoformat(timespec="seconds").replace("+00:00", "Z"),
+        "topics": TOPICS,
+        "regions": REGIONS,
+        "stages": {key: name for key, (name, _) in STAGES.items()},
+        "companies": {id_: name for id_, (name, _) in COMPANY_PATTERNS.items()},
+        "sources": sources,
+        "articles": articles,
+        "tracker": build_tracker(articles, archived_tracker),
+    }
+
+
+def build_monitor_feed(articles):
+    root = ET.Element("rss", version="2.0")
+    channel = ET.SubElement(root, "channel")
+    ET.SubElement(channel, "title").text = "Атом-Монитор · компании и проекты"
+    ET.SubElement(channel, "link").text = "https://r1go0.github.io/atom-monitor/"
+    ET.SubElement(channel, "description").text = "Технические новости об отслеживаемых подрядчиках и операторах АЭС."
+    for article in sorted(articles, key=lambda a: a["published_at"], reverse=True):
+        watched = set(article["companies"])
+        if not watched:
+            continue
+        item = ET.SubElement(channel, "item")
+        for key, value in {
+            "title": article["title"], "link": article["url"], "guid": article["url"],
+            "description": article["summary"],
+            "pubDate": format_datetime(datetime.fromisoformat(article["published_at"].replace("Z", "+00:00"))),
+        }.items():
+            ET.SubElement(item, key).text = value
+        for id_ in sorted(watched):
+            ET.SubElement(item, "category").text = COMPANY_PATTERNS[id_][0]
+    return b'<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(root, encoding="utf-8") + b"\n"
+
+
+def write_atomic(path, data):
+    with NamedTemporaryFile(dir=path.parent, delete=False) as handle:
+        temporary = Path(handle.name)
+        handle.write(data)
+    try:
+        temporary.replace(path)
+    finally:
+        temporary.unlink(missing_ok=True)
 
 
 def main() -> None:
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     robots_cache: dict[str, urllib.robotparser.RobotFileParser | None] = {}
-    all_articles: list[dict] = []
-    source_results: dict[str, dict] = {}
-    previous_articles: list[dict] = []
     try:
-        previous_payload = json.loads(OUTPUT.read_text(encoding="utf-8"))
-        previous_articles = previous_payload.get("articles", []) if isinstance(previous_payload, dict) else []
+        previous = json.loads(OUTPUT.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
-        pass
+        previous = {}
 
-    for source in SOURCES:
+    def collect(source):
         print(f"Проверяю {source['name']}…")
-        items, result = collect_source(source, robots_cache)
-        cached = [article for article in previous_articles if article.get("source_id") == source["id"]]
-        combined: dict[str, dict] = {}
-        for article in items + cached:
-            url = article.get("url", "")
-            published = parse_date(article.get("published_at", ""))
-            if not url or not published:
-                continue
-            timestamp = datetime.fromisoformat(published.replace("Z", "+00:00")).timestamp()
-            if timestamp < datetime.now(timezone.utc).timestamp() - MAX_AGE_DAYS * 86_400:
-                continue
-            key = canonical_url(url)
-            combined.setdefault(key, article)
-        source_items = sorted(combined.values(), key=lambda item: item["published_at"], reverse=True)[:MAX_ITEMS_PER_SOURCE]
-        if result["status"] == "unavailable" and source_items:
-            result["status"] = "cached"
-            print(f"  источник временно недоступен; сохранено материалов из предыдущего сбора: {len(source_items)}")
-        elif source_items:
-            print(f"  сохранено материалов: {len(source_items)}")
-        else:
-            print("  свежих материалов нет")
-        result.update({"id": source["id"], "name": source["name"], "site": source["site"], "article_count": len(source_items)})
-        source_results[source["id"]] = result
-        all_articles.extend(source_items)
+        return source["id"], collect_source(source, robots_cache)
 
-    unique: dict[str, dict] = {}
-    seen_titles: set[str] = set()
-    for article in all_articles:
-        # Skip syndicated stories even when publishers use different tracking URLs.
-        key = canonical_url(article["url"])
-        title_key = re.sub(r"[^\w]+", "", article["title"].casefold())
-        if key in unique or (title_key and title_key in seen_titles):
-            continue
-        unique[key] = article
-        if title_key:
-            seen_titles.add(title_key)
-    articles = sorted(unique.values(), key=lambda item: item["published_at"], reverse=True)
-    final_counts: dict[str, int] = {}
-    for article in articles:
-        source_id = article.get("source_id", "")
-        final_counts[source_id] = final_counts.get(source_id, 0) + 1
-    active_sources = []
-    for source in SOURCES:
-        result = source_results[source["id"]]
-        result["article_count"] = final_counts.get(source["id"], 0)
-        active_sources.append(result)
-    payload = {
-        "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
-        "sources": active_sources,
-        "articles": articles,
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        collected = dict(pool.map(collect, SOURCES))
+    if not any(result["status"] != "unavailable" for _, result in collected.values()):
+        raise SystemExit("Все источники недоступны. Предыдущий снимок ленты сохранён.")
+
+    payload = build_payload(previous, collected, datetime.now(timezone.utc))
+    published_urls = {
+        (article["source_id"], canonical_url(article["url"])) for article in payload["articles"]
     }
-    OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Записано новостей: {len(articles)} → {OUTPUT.relative_to(ROOT)}")
+    for source in payload["sources"]:
+        id_ = source["id"]
+        items, _ = collected[id_]
+        accepted = len({canonical_url(item["url"]) for item in items if (id_, canonical_url(item["url"])) in published_urls})
+        print(f"{id_}: {source['status']}; получено {len(items)}, из них в ленте {accepted}; всего в ленте {source['article_count']}")
+    write_atomic(OUTPUT, (json.dumps(payload, ensure_ascii=False, indent=2) + "\n").encode())
+    write_atomic(MONITOR_OUTPUT, build_monitor_feed(payload["articles"]))
+    print(f"Записано новостей: {len(payload['articles'])} → {OUTPUT.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
