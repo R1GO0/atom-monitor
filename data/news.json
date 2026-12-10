@@ -95,7 +95,7 @@
       "name": "CNNC · English",
       "site": "https://en.cnnc.com.cn",
       "group": "china",
-      "article_count": 6
+      "article_count": 5
     },
     {
       "status": "unavailable",
@@ -194,7 +194,7 @@
       "name": "POWERCHINA Nuclear",
       "site": "https://www.powerchina-ne.com",
       "group": "china",
-      "article_count": 3
+      "article_count": 1
     },
     {
       "status": "unavailable",
@@ -5281,7 +5281,7 @@
     {
       "id": "1082994b37083195",
       "title": "中广核三澳核电2号机组首次达到临界状态",
-      "summary": "",
+      "summary": "12月2日13时35分，浙江三澳核电2号机组反应堆首次达到临界，进入带功率运行阶段。",
       "url": "https://www.cgnpc.com.cn/cgn/c100944/2026-12/03/content_364a0d599aec4641a7349c6007e674d9.shtml",
       "published_at": "2026-12-02T00:00:00Z",
       "source_id": "cgn-zh",
@@ -7842,7 +7842,7 @@
     {
       "id": "ea27eb778dc9bd20",
       "title": "中广核广东台山核电项目3号机组主体工程开工",
-      "summary": "",
+      "summary": "台山核电3号机组采用华龙一号技术。11月25日开始浇筑核岛第一罐混凝土，计划浇筑约8823立方米。",
       "url": "https://www.cgnpc.com.cn/cgn/c100944/2026-11/26/content_0da2491f03ba4fe6aec5ed436ab0ec2f.shtml",
       "published_at": "2026-11-25T00:00:00Z",
       "source_id": "cgn-zh",
@@ -7859,45 +7859,17 @@
       ],
       "project": "Тайшань",
       "unit": "3",
-      "reactor": "",
-      "stage": "construction",
-      "tracker_stage": "construction",
+      "reactor": "Hualong One",
+      "stage": "first_concrete",
+      "tracker_stage": "first_concrete",
       "companies": [
         "cgn"
       ],
-      "score": 7,
+      "score": 11,
       "priority": "normal",
-      "technical": [],
-      "costs": [],
-      "deadlines": [],
-      "primary": true,
-      "cites_publisher": false
-    },
-    {
-      "id": "0a742913a73f07c1",
-      "title": "大众网：再出发走好“核电长征路”",
-      "summary": "",
-      "url": "https://www.powerchina-ne.com/xwzx/mtjj/art/2026/art_68678b9719ce4006b66ba1a8b08dbdc2.html",
-      "published_at": "2026-11-25T00:00:00Z",
-      "source_id": "powerchina-ne",
-      "source": "POWERCHINA Nuclear",
-      "source_category": "",
-      "author": "",
-      "language": "zh",
-      "topic": "technology",
-      "regions": [],
-      "countries": [],
-      "project": "",
-      "unit": "",
-      "reactor": "",
-      "stage": "",
-      "tracker_stage": "",
-      "companies": [
-        "powerchina-ne"
+      "technical": [
+        "8823立方米"
       ],
-      "score": -1,
-      "priority": "normal",
-      "technical": [],
       "costs": [],
       "deadlines": [],
       "primary": true,
@@ -11743,42 +11715,6 @@
       "cites_publisher": false
     },
     {
-      "id": "b31ccc60aba7ebed",
-      "title": "CNNC Tianwan tidal flat PV demonstration project surpasses 1 GW in grid-connected capacity",
-      "summary": "",
-      "url": "https://en.cnnc.com.cn/2026-11/06/c_1226581.htm",
-      "published_at": "2026-11-06T00:00:00Z",
-      "source_id": "cnnc",
-      "source": "CNNC · English",
-      "source_category": "",
-      "author": "",
-      "language": "en",
-      "topic": "technology",
-      "regions": [
-        "asia"
-      ],
-      "countries": [
-        "Китай"
-      ],
-      "project": "Тяньвань",
-      "unit": "",
-      "reactor": "",
-      "stage": "",
-      "tracker_stage": "",
-      "companies": [
-        "cnnc"
-      ],
-      "score": 3,
-      "priority": "normal",
-      "technical": [
-        "1 GW"
-      ],
-      "costs": [],
-      "deadlines": [],
-      "primary": true,
-      "cites_publisher": false
-    },
-    {
       "id": "8b8844775d38715f",
       "title": "Joining forces with the IAEA to advance global health through nuclear medicine",
       "summary": "",
@@ -12366,9 +12302,13 @@
       "author": "",
       "language": "zh",
       "topic": "technology",
-      "regions": [],
-      "countries": [],
-      "project": "",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Китай"
+      ],
+      "project": "Чжаоюань",
       "unit": "",
       "reactor": "",
       "stage": "",
@@ -12376,7 +12316,7 @@
       "companies": [
         "powerchina-ne"
       ],
-      "score": 0,
+      "score": 3,
       "priority": "normal",
       "technical": [],
       "costs": [],
@@ -13199,7 +13139,7 @@
     {
       "id": "33a0d02479d3bc18",
       "title": "Seventh Tianwan unit connected to grid",
-      "summary": "",
+      "summary": "CNNC reported that Tianwan unit 7 was connected to the electricity grid on October 8.",
       "url": "https://en.cnnc.com.cn/2026-10/26/c_1222385.htm",
       "published_at": "2026-10-26T00:00:00Z",
       "source_id": "cnnc",
@@ -14673,36 +14613,6 @@
       "cites_publisher": false
     },
     {
-      "id": "fdf918f882f9fcd5",
-      "title": "“质”敬榜样 奋进力量-中电建核电公司一线质量先...",
-      "summary": "",
-      "url": "https://www.powerchina-ne.com/xwzx/gczl/art/2026/art_f44f7912565e464e9c352f08f9973d2c.html",
-      "published_at": "2026-10-14T00:00:00Z",
-      "source_id": "powerchina-ne",
-      "source": "POWERCHINA Nuclear",
-      "source_category": "",
-      "author": "",
-      "language": "zh",
-      "topic": "technology",
-      "regions": [],
-      "countries": [],
-      "project": "",
-      "unit": "",
-      "reactor": "",
-      "stage": "",
-      "tracker_stage": "",
-      "companies": [
-        "powerchina-ne"
-      ],
-      "score": -1,
-      "priority": "normal",
-      "technical": [],
-      "costs": [],
-      "deadlines": [],
-      "primary": true,
-      "cites_publisher": false
-    },
-    {
       "id": "4251557f89fe59dd",
       "title": "IAEA Training Centre Builds Practical Skills for Nuclear Security",
       "summary": "The IAEA’s Nuclear Security Training and Demonstration Centre, the world’s first international training centre dedicated to enhancing nuclear security, opened its doors in Seibersdorf, Austria, in October 2023.",
@@ -14912,10 +14822,10 @@
       "project": "Тайшань",
       "unit": "3",
       "country": "Китай",
-      "reactor": "",
+      "reactor": "Hualong One",
       "events": [
         {
-          "stage": "construction",
+          "stage": "first_concrete",
           "published_at": "2026-11-25T00:00:00Z",
           "title": "中广核广东台山核电项目3号机组主体工程开工",
           "url": "https://www.cgnpc.com.cn/cgn/c100944/2026-11/26/content_0da2491f03ba4fe6aec5ed436ab0ec2f.shtml",

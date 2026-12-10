@@ -104,6 +104,7 @@ PROJECTS = (
     ("Тайпинлин", "Китай", "Hualong One", r"тайпинлин\w*|taipingling|太平岭"),
     ("Сюйдапу", "Китай", "", r"сюйда(?:пу|бао)|xuda(?:pu|bao)|徐大堡"),
     ("Цзиньцимэнь", "Китай", "Hualong One", r"цзиньцимэнь|jinqimen|金七门"),
+    ("Чжаоюань", "Китай", "", r"чжаоюань|zhaoyuan|招远核电"),
     ("Луфэн", "Китай", "", r"луфэн\w*|lufeng|陆丰"),
     ("Карачи", "Пакистан", "", r"карачи|karachi|卡拉奇"),
     ("Чашма", "Пакистан", "", r"чашм\w*|chashma|恰希玛"),
@@ -158,6 +159,7 @@ TOPIC_PATTERNS = {
 }
 TOPIC_PATTERNS = {key: pattern(regex) for key, regex in TOPIC_PATTERNS.items()}
 INDUSTRY = pattern(r"\bаэс\b|\bnpp\b|атомн\w+|ядерн\w+|радиоактив|реактор|\bnuclear\b|\bradiopharm|\buranium\b|核电|核能|核岛|反应堆|核工业")
+OTHER_POWER = pattern(r"tidal flat pv|photovoltaic|solar farm|wind farm|фотоэлектр|ветропарк|光伏|海上风电|抽水蓄能")
 STRONG = tuple(map(pattern, (
     r"бетонир|арматур|опалуб|фундаментн\w+ плит|зали\w+ бетона|concret|浇筑|第一罐混凝土",
     r"монтаж|стыковк|такелаж|отгрузк|поставк\w+ оборуд|установ\w+.{0,35}(?:насос|реактор|парогенератор|кран|купол|модул)|hoist|install|deliver|吊装|安装|交付",
@@ -171,12 +173,12 @@ WEAK = tuple(map(pattern, (r"строительств|стройк|строящ|
 EXCLUSIONS = tuple(map(pattern, (
     r"ваканси|трудоустро|собеседован|набор (?:персонала|сотрудников)|стажировк|\bcareer[s]?\b|\bhiring\b|recruitment|招聘|校园招聘|人才",
     r"студент|школьник|выпускник|профориентац|экскурси|\bstudent\w*|internship|students? visit|校园",
-    r"награжд|получи\w+ наград|юбиле|поздрав|конкурс\w*\s+(?!на |по отбору)|чемпионат|соревнован|\bawards\b|award ceremony|anniversary|congratulat|skills competition|表彰|劳模|先进工作者",
+    r"награжд|получи\w+ наград|юбиле|поздрав|конкурс\w*\s+(?!на |по отбору)|чемпионат|соревнован|\bawards\b|award ceremony|anniversary|congratulat|skills competition|表彰|劳模|先进工作者|榜样|一线风采",
     r"субботник|волонт[её]р|благотвор|спартакиад|ветеран|футбол|зарыблен|мальков|добрые города|вахта памяти|charit|volunteer|poverty alleviation|捐赠|志愿服务",
     r"党委|党建|主题教育|民主生活会|\bparty committee\b|党支部",
 )))
 PROTOCOL = pattern(r"форум|конференци|семинар|рабоч\w+\s+встреч|пров[её]л\w*\s+встреч|договорил\w+ о сотрудничеств|\b(?:forum|roundtable|courtesy visit|met with|study tour)\b|座谈|会见|拜访|调研|签署战略合作协议")
-PROMOTION = pattern(r"подписывайтесь|розыгрыш|оставляйте бусты|#(?:дайджест|видео|цифра|карьера|спорт|hr)\b|работа кипит|выходим на новый уровень|на высоком уровне")
+PROMOTION = pattern(r"подписывайтесь|розыгрыш|оставляйте бусты|#(?:дайджест|видео|цифра|карьера|спорт|hr)\b|работа кипит|выходим на новый уровень|на высоком уровне|核电长征路|砥砺奋进")
 PLANNED = pattern(r"планиру|намечен|ожидает|предстоит|готов\w* к|подготов\w+ к|может состояться|\bwill\b|\bplans? to\b|\bexpect\w*\b|\bscheduled\b|\btarget\w*\b|ready for|prepar\w+ for|paves? the way|预计|计划|拟于")
 
 NUMBER = r"\d+(?:(?:[.,]\d+)|(?:[ \u00a0\u202f]\d{3}))*"
@@ -233,6 +235,8 @@ def normalized_model(model):
 
 def analyze(article, source):
     title = unicodedata.normalize("NFKC", article["title"])
+    if OTHER_POWER.search(title) and not INDUSTRY.search(title):
+        return None
     summary = unicodedata.normalize("NFKC", article.get("summary", ""))
     text = f"{title} {summary}"
     category = article.get("source_category", "")

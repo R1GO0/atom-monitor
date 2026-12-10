@@ -620,6 +620,7 @@ def build_payload(previous, collected, now, prune=True):
         id_ = source["id"]
         items, result = collected.get(id_, ([], {"status": "pending", "error": ""}))
         cached = [article for article in previous_articles if article.get("source_id") == id_]
+        cached_by_url = {canonical_url(article["url"]): article for article in cached if article.get("url")}
         combined: dict[str, dict] = {}
         for article in items + cached:
             url = article.get("url", "")
@@ -631,6 +632,10 @@ def build_payload(previous, collected, now, prune=True):
             if key not in combined:
                 # Re-enrich the cache too, so older JSON uses the same rules as new items.
                 normalized = {**article, "published_at": published, "source": source["name"]}
+                previous_article = cached_by_url.get(key, {})
+                for field in ("summary", "author", "source_category", "publisher_links"):
+                    if not normalized.get(field) and previous_article.get(field):
+                        normalized[field] = previous_article[field]
                 analyzed = analyze(normalized, source)
                 if analyzed:
                     combined[key] = analyzed
