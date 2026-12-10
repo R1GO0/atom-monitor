@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:31:14Z",
+  "generated_at": "2026-12-10T18:48:04Z",
   "topics": {
     "construction": "Строительство",
     "advanced": "ММР и передовые реакторы",
@@ -446,6 +446,9 @@
       "author": "",
       "language": "en",
       "publisher_links": [],
+      "image_urls": [
+        "https://world-nuclear-news.org/images/articles/Mining_Rosatom_730_89458(1)_86493.jpg"
+      ],
       "topic": "fuel",
       "regions": [
         "russia-cis"
@@ -469,7 +472,8 @@
         "by 2050"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/b8afcb47bf5120ef76d1c562.webp"
     },
     {
       "id": "09a21ba49259ade4",
@@ -482,6 +486,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://www.atomic-energy.ru/files/images/2026/12/4_11.jpg"
+      ],
       "publisher_links": [],
       "topic": "safety",
       "regions": [],
@@ -498,7 +505,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/c1b2dc9de9210ba1d626b530.webp"
     },
     {
       "id": "79002c095440b2a1",
@@ -511,6 +519,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://www.atomic-energy.ru/files/images/2026/12/s1sezshqjalpsefx8u3xt3omnhzgm6g1.jpg"
+      ],
       "publisher_links": [],
       "topic": "technology",
       "regions": [],
@@ -527,7 +538,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/c244017dfbe71c5a68c67172.webp"
     },
     {
       "id": "12b7447ce6f44e3a",
@@ -540,6 +552,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://www.atomic-energy.ru/files/images/2026/12/1_1_0.jpg"
+      ],
       "publisher_links": [],
       "topic": "technology",
       "regions": [
@@ -562,7 +577,8 @@
         "декабря 2026"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/2f0b41cbdd29971d3d1b8dc2.webp"
     },
     {
       "id": "3e290f163d089043",
@@ -575,6 +591,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://www.atomic-energy.ru/files/images/2026/12/3_1.jpg"
+      ],
       "publisher_links": [],
       "topic": "reactors",
       "regions": [],
@@ -593,7 +612,8 @@
         "декабря 2026"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/074816fd64e9561d8646569d.webp"
     },
     {
       "id": "931bb7f46ef080ec",
@@ -606,6 +626,9 @@
       "source_category": "",
       "author": "",
       "language": "en",
+      "image_urls": [
+        "http://www.iaea.org/sites/default/files/styles/width_555px_6_units_16_9/public/2026-12/france-flag2.jpg?itok=pevC1ysB"
+      ],
       "topic": "safety",
       "regions": [
         "europe"
@@ -625,7 +648,8 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/c7b64e8322eb692ec742e6f8.webp"
     },
     {
       "id": "bdc92887e01f7500",
@@ -638,6 +662,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://cdn4.telesco.pe/file/i0ynRnJzzbZfgKoPuj9nUsjQfIE7wUBWtb5lBufn_OUxKC7V4SLBmMpPWAlerxOpjfL_ia0Ee6NM75LyBtlKSAloggLEaUaXRJwo4awVXxVTvBA6Z6M98I4fHqaIZQbSXo2-eJeS1MVrYtCKJV73PfkvDpW_o5CdxaL39IjWYKkUQrWMNUej2dKb-vAnTwz3j48eivf9ANx9hxKb__BWmgToQSVaqaHAvjms0tSCtmGplp9a_qFCCKzHa4u1ybJk0OYByQSTU5TOuJIG9OyfPHAezTNqllb1mDKIRdOK7ceN0zGtaa_-7cHto3VwWFhcK3x-kOeF4tB9YrIkKYyfpQ.jpg"
+      ],
       "topic": "technology",
       "regions": [
         "russia-cis"
@@ -657,7 +684,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/386333c70cfa2c1b355d5d6a.webp"
     },
     {
       "id": "513609313c83b6d0",
@@ -670,6 +698,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://www.atomic-energy.ru/files/images/2026/12/2_1_2.jpg"
+      ],
       "publisher_links": [],
       "topic": "technology",
       "regions": [],
@@ -688,7 +719,8 @@
         "декабря 2026"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/dba1c5f0d5a5ae50cd63a3b6.webp"
     },
     {
       "id": "5caa83338fb47263",
@@ -702,6 +734,9 @@
       "author": "",
       "language": "en",
       "publisher_links": [],
+      "image_urls": [
+        "https://world-nuclear-news.org/images/articles/Olkiluoto-3-EPR-2023-(TVO)_71136.jpg"
+      ],
       "topic": "economy",
       "regions": [
         "europe"
@@ -721,7 +756,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/6ada90e620f90abdf672dcb2.webp"
     },
     {
       "id": "bff2f758e18d1e71",
@@ -734,6 +770,9 @@
       "source_category": "Белорусская АЭС",
       "author": "no-spam@mvolna.by (Отдел информации и общественных связей)",
       "language": "ru",
+      "image_urls": [
+        "https://belaes.by/media/k2/items/cache/bd81faa51fcf80e09d819d400132d1f0_S.jpg"
+      ],
       "topic": "safety",
       "regions": [],
       "countries": [],
@@ -749,7 +788,8 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/629986e7c9b27757b0938b04.webp"
     },
     {
       "id": "a06aa01d2dc726b3",
@@ -762,6 +802,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://cdn4.telesco.pe/file/QcZrrzooU-nHVNbPPhuo60wC2l1vFONZhQ1LhbfKYlzdERtSUatQFccXWMU-25HQ5SsR9CwPbWToOPTpcyZjNNHC1qcYhYeyDpoe4vJ_s4GxbnkIoePjJBq5yQ-f-pRfddM3vL42QMcHiqCazSrvpDTsZ45cQ8D5wlQSmw7Cw8Ud86RQhvAe6uLTMhUD6ib889lfIbDdnIhnE9-H9gL8Y83qWhwDUc0fR8lfWH9yFsY6D5EDTUg1PSMOqZ6HzIRfV4GNqyVR6k8I_7lWjHI-6P39JP-3CZrH8uDqPhp_T2a_D0xoWxCVTZHIblETQzQF8t-U9ab3KwLn9TmxS3vAZQ.jpg"
+      ],
       "topic": "technology",
       "regions": [
         "asia"
@@ -784,7 +827,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/c4c123bdd84c3dbde0bceeee.webp"
     },
     {
       "id": "df13d38810da796a",
@@ -830,6 +874,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://cdn4.telesco.pe/file/DQG8gZOxxHeweqQ84PFTZlw_KhA088imQRZEGG52YFs_-r0GbLl6jGD3Y7N4N81zJfa-qje_aOgHti9ygIjZKjuQ3Mp6MBPzXhyLEnzgXax6OzPjkBmvfSnK7SAI7tvgTDffBADgnZ_cNvj7dlDJxppLMI5unzSzn1KXyYBlLMS9JZBA3nR80LEFGLX79wCp0YPPHjh9r6h_3VgZ1BIGwj0MPmHcz2wHcYBlfYNvF3G2sFRNhf4ZiggQvn6IAJSUDozbGHhd4IeEYn0BvsVAnndRGiIzH_LuaZk7vMvjhco_ZzaU_AWp9vV3QGbAq75hFdl8reViCtGFgvM2_kkkqA.jpg"
+      ],
       "topic": "technology",
       "regions": [
         "russia-cis"
@@ -849,7 +896,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/36e63a149820bd9b5a623f41.webp"
     },
     {
       "id": "3893d762821f75fc",
@@ -862,6 +910,9 @@
       "source_category": "Белорусская АЭС",
       "author": "no-spam@mvolna.by (Отдел информации и общественных связей)",
       "language": "ru",
+      "image_urls": [
+        "https://belaes.by/media/k2/items/cache/d6f1cd5d3f43d16980a10d80750c0c34_S.jpg"
+      ],
       "topic": "technology",
       "regions": [
         "russia-cis"
@@ -881,7 +932,8 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/3efec449ab38a17062b1cc4b.webp"
     },
     {
       "id": "0e83238ee6b7f42c",
@@ -894,6 +946,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://www.atomic-energy.ru/files/images/2026/12/b_2_3.jpg"
+      ],
       "publisher_links": [],
       "topic": "technology",
       "regions": [],
@@ -910,7 +965,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/0ffbe38dac1d25cd82b0c31c.webp"
     },
     {
       "id": "e2c1edf5ec806514",
@@ -924,6 +980,9 @@
       "author": "",
       "language": "en",
       "publisher_links": [],
+      "image_urls": [
+        "https://world-nuclear-news.org/images/articles/kazakhPM_RosatomDG_730_17235.jpg"
+      ],
       "topic": "construction",
       "regions": [
         "russia-cis"
@@ -947,7 +1006,8 @@
         "in 2027"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/aeec9e0ec3d23e44e727bb9b.webp"
     },
     {
       "id": "d403577686c50a9c",
@@ -960,6 +1020,9 @@
       "source_category": "Отрасли ТЭК",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://energyland.info/img/news/122026/tn2_685d54fb9c9872971bf008fb43e0bcb6.jpg"
+      ],
       "publisher_links": [],
       "topic": "technology",
       "regions": [
@@ -980,7 +1043,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/2cbdc703a5cddcdbc8f45948.webp"
     },
     {
       "id": "4eb3eb51443ecb0a",
@@ -993,6 +1057,9 @@
       "source_category": "Отрасли ТЭК",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://energyland.info/img/news/122026/tn2_b8db93b16b4cf634dfab8e1296b5e8d6.jpg"
+      ],
       "publisher_links": [],
       "topic": "safety",
       "regions": [
@@ -1016,7 +1083,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/4f715fc28a033512c997e21c.webp"
     },
     {
       "id": "955a81c50155499f",
@@ -1095,6 +1163,9 @@
       "source_category": "Отрасли ТЭК",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://energyland.info/img/news/122026/tn2_55cda5600aabbb4cf209d505b9b40182.JPG"
+      ],
       "publisher_links": [],
       "topic": "technology",
       "regions": [],
@@ -1111,7 +1182,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/530da529fc3e194f7ed63200.webp"
     },
     {
       "id": "3b43fc436a800873",
@@ -1182,6 +1254,9 @@
       "source_category": "Белорусская АЭС",
       "author": "no-spam@mvolna.by (Отдел информации и общественных связей)",
       "language": "ru",
+      "image_urls": [
+        "https://belaes.by/media/k2/items/cache/b921dbb2d1617779408d5dd6f6a9f717_S.jpg"
+      ],
       "topic": "safety",
       "regions": [
         "russia-cis"
@@ -1201,7 +1276,8 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/24fd238250070ef7a29d17b7.webp"
     },
     {
       "id": "f2bc4f7d82c70b02",
@@ -1214,6 +1290,9 @@
       "source_category": "Отрасли ТЭК",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://energyland.info/img/news/122026/tn2_69338363b8b1b1cfc1572e739d52d490.jpeg"
+      ],
       "publisher_links": [],
       "topic": "technology",
       "regions": [],
@@ -1232,7 +1311,8 @@
         "В 2026"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/4e671c83e375a8aff3dfdcc5.webp"
     },
     {
       "id": "777c4dd23d3091bb",
@@ -1337,6 +1417,9 @@
       "author": "",
       "language": "en",
       "publisher_links": [],
+      "image_urls": [
+        "https://world-nuclear-news.org/images/articles/Vogtle4(GeorgiaPower)_62088_93171.jpg"
+      ],
       "topic": "reactors",
       "regions": [],
       "countries": [],
@@ -1352,7 +1435,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/c15f86b60d1ce03a2e05bbe3.webp"
     },
     {
       "id": "ce01a1b722ada1e2",
@@ -1484,6 +1568,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://cdn4.telesco.pe/file/CD1on0XjL65QXOBSOX9b7YEhMNHOLw_wQrBnnciIZAx-hAhPrl07UiKgomQkLEshprhLceeow3xyvo6Z6O5Q9MvH8eowVg-B7Nk8XOQRO1jPXTC-x6veiyHbXV7eggNA1LKn5aT_o5-RhnezoPDlsSp6GLe3Dybueg0mzqI00-PTW6xd03bXLjFWPeKEKw2LwHmlkC05H1tyMELaVpb-13QSYHyQ71H9awAl-C3EPk6cdz6KS2PdlBkeMmKqAtpAYFwQ9lGt0ztVzE9Srklz8wlqKU4QwmDWi2G1VRuOA6DRvvgn4ji5vuZ1e4B61qXYuQ_zkzV52rvl7BKwpDj5xg.jpg"
+      ],
       "topic": "reactors",
       "regions": [
         "russia-cis"
@@ -1503,7 +1590,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/ec8ad43147044d08c94549d5.webp"
     },
     {
       "id": "0b392d8bc8404c64",
@@ -1647,6 +1735,9 @@
       "source_category": "Отрасли ТЭК",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://energyland.info/img/news/122026/tn2_50d8f7d239fa85cf62097c31c7df08a9.jpg"
+      ],
       "publisher_links": [],
       "topic": "technology",
       "regions": [
@@ -1667,7 +1758,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/bc7d3f537f704fcb5848a3fb.webp"
     },
     {
       "id": "bf6b22c8a63743bb",
@@ -1773,6 +1865,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://cdn4.telesco.pe/file/ODt-rtY-gHJH0F0xvvScVV1mapq_0CrhfJXx-xQilGVETnKN6C3a1lFb3Ge8PCaxhvkM-rmgxRzAQ3kddg-sHnN5z_bbUnrenYNHcapFfxqX1cyasD5R54HMo7DaAAoKUISDUfyvspHx8GHJ7PEYeLocGLCspjHkZqSMYikt6-jmAnEMHo9owQzSnFSvQx0I-KKImZcG5opg6YiZ_7NGoT4CStQmQwRAWuwnEfL9cR2vKc0FQJqRsF1oXMATEAxsnWkrKU1Mz5cBxue5JbkNxmErCoIe2zAMN3cd6cuK9dZ5_6WBmftsKZBMrvKxLGi4xL9esmhsaZB8TeZXeDUxGA.jpg"
+      ],
       "topic": "reactors",
       "regions": [
         "russia-cis"
@@ -1792,7 +1887,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/566a750fef45fb7cb26e5d62.webp"
     },
     {
       "id": "ae472e29fd7e0a19",
@@ -1805,6 +1901,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://cdn4.telesco.pe/file/gSiI_hWLYQMg7j0SznfnfzMX_T6ZLaLwVwxQWhqJtxLBmslSAlT9F0-RRQt6IP4fTk3xj7UYUkPoe9zGBnyq37oR8ElZDYc81sAJNhhRYvd9OD2CCwgnj-IeMNDbVFnBJpnkDcrMKQKGTp819l6rXJazHm10AttIB4T-kpddW4Tait7h8UHCAicoootQw4WEOE8dWFhIKUCVGHo4GmEVA8BguBwEPFCJioO7t3fMSDgvfKszeguHE-qtwmKYwzlK7bAVfr6mrtkpXdTNX8f2Mv0SiwI9jVJ_wSOCxv1aY70xz9SKKg3J73EXOMLl5Hb0qJ8URmnecPkMPc8-sDnesg.jpg"
+      ],
       "topic": "technology",
       "regions": [
         "russia-cis"
@@ -1829,7 +1928,8 @@
         "в начале 2027"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/858b74043557ac11284e8745.webp"
     },
     {
       "id": "3a062f1b0598cc1b",
@@ -1972,6 +2072,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://cdn4.telesco.pe/file/cp3OzR9Sy62cQG6jFuUNYlc_cuj0sEfMpprax7w8pw-aRieeGkpwg1nuCSCRgkMPsd6sycxTlkZYEQx6qiuJ6AhCOOHbispkvIzHoYr0H4wHMlKgSitOJzWJL4GSqrrMa6UI7PUJYjMT8tD2MuWEgXn0BxxXDtz59E7WMU3-HwcYy2lpj5YnUF571pQ8xMVdX_gyb_g-NX9PEZLlIEIUeXN-5xWshqG2e5rfyak8v9lgEBjCObGac-h5f-nlH54VPtJtE19OScwChHTOMTdHeW7KLnc_xaRrpJ-h623VFrWYAi8-6h8_W1ok6qtqbioHlmm6VPTe7u4W_E6bz03dnw.jpg"
+      ],
       "topic": "reactors",
       "regions": [],
       "countries": [],
@@ -1987,7 +2090,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/29d87f87c56bc3c54de82e09.webp"
     },
     {
       "id": "9fbd798e1f3915fd",
@@ -2278,6 +2382,10 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://cdn4.telesco.pe/file/k9nU0wKYEv8Qw8EvmzvLXBTW8cu-rjVj00YehPZRZ949ueLdHcZdW66NCDwYF2MPqRkEQbZe-C9UIZh1jxig8MIH370PMhKFkJv4SHAsQA9IKpQY_qt27tvbzMOYbIxetNhbBoSy0Lo7kMnaBMRS-tzKDQpPaMt5VEt4OFy-GSMt2htDDscn5wbe9s2kJJ1ALxb27CAF0dXs1flhg2QUS7xsAS3TXoWGBg3x-WCPM2wHIGJMD7R19Nmm52JtZ6uYBrqxYtdnRJU7CeR7KUr_rMYVOnlcpQmKOwd7Z40j4q-ybyv9M_pLhSxs0H71vGB-NZB9bw40b1kWWy1IdV6JEA.jpg",
+        "https://cdn4.telesco.pe/file/cCl4kyWZb7HbheouAARDV_DWF-z4OkQTT_Q5ozi-BM90HNpdlBV6I5Set4ofLm3CTPEgPvhZIinzFzJhxeKm7MLZiS8_egXnX8W2aVeyao_qQYJ1Pjydn7lnf5DyqPdOvGI-SV9wi8AsNBp6TzfzG4r1rXCFtBWIa9n-Hg04by47AiZHoWE8MjpQiGyEhNO_91z0ick6Lp5fBwT96rPLR-EOk3E-Tq_opolWMG9QZHXB7Uka_gfsm8tMfps_G7XEybQvC8aC82bGBlPB2Rj9TlRiT5bd_qjzMdP_s8Mz3FGZiS04LNWqw3T4BBV2F63ayRaNZEJU_q1F0P2oqno_3g.jpg"
+      ],
       "topic": "reactors",
       "regions": [
         "russia-cis"
@@ -2299,7 +2407,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/a69b3621746dbe912bddc166.webp"
     },
     {
       "id": "365246b8ef26ac10",
@@ -2437,6 +2546,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://cdn4.telesco.pe/file/a2zAomcak_38ydwyey6f0Nzby9sxBavciiktWjna6z_v53phBo1o1OwdYqQ4GvtXLdtX3Zc8Ifz_egoinXzj43f61T1_3yzJj21tXmK6jIeOgiW7mGL7s6v42eHf0fbCMgt15U4GHqcVXzlQ7gNPpEntLiBwMQid7jW6_KjsblYQ0pP9wzRHwvJNzdgYK5ndZ5TIPIvQh2ztxYWZ8timtpQplyHhefn30NuK52NAWn6pJFubOjcx4AMIQ3rmx1IsCjlVka-Ua7aD_4t8GzifdiQ3-QF7eHxqKzmmXViq9pwy-_Kvnir-XWU4EDE-eZjczqhWiik2devzsPOPjGOPqQ.jpg"
+      ],
       "topic": "fuel",
       "regions": [
         "russia-cis"
@@ -2456,7 +2568,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/066df1fb1326358a60c11a95.webp"
     },
     {
       "id": "df8b692087fa4624",
@@ -2617,6 +2730,10 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://cdn4.telesco.pe/file/CDn_b2DwIqe7Ik9wYOXh5vviYZZeGReCt5PTkRb9NjG_qz96EcG-xHnaAqW4l3CzbS7oTIRo7R0KrRg6ki-WxIXXi2tObsqc3d7XhmProtRMo4gTZsWRG0wpeJhA81m-VyrlNcaZVdfXbF5iRrcvETTB6PAun5NnejI5-meugSzgveK40gmfIwmtwdSJq3L3w6w_4j4s6K8lPUctiW2U0yps9q8eGgP63UbwR97RzC1MijsrIeGT6QOIEv20ljWmzhySuq33wNqO1Ha1Q9q9maj5tdQanpxR2R1xbgwxWzm2Btjy38h0W74-fBchhRJVPjJHVlpl1uJfXhxRYFHnQg.jpg",
+        "https://cdn4.telesco.pe/file/mO0dcwlwAx75Sa_KyaG58keCi9uxoaaIMr86o58satwQPsanCmfpXRulV_w42vAMDvNu5x61UPVb0sGVTUAL6bW7JeU_TIa9iz60ac_3v9DEjd_EpC7qScmQz7r9QTCltJtdNoUYBGiT84yu84fAjZ-SLpZKOEYuiQCY5xEJ4LdQbZuKZYJK6ooaTFMifW66R1GJ_OqqDUHepgjeZBT8PKJ85yUytEwAYn9k2GVuRC-BtkvVuf23lJSEBJd6rrV6Eho2OzoK-1vTonZgGBcBXqSE1qAnPkozBgtVBvfJM3TYh5qv6oPbmI27b6Z678g89DY6W7kibkEGe0wgOV48IA.jpg"
+      ],
       "topic": "technology",
       "regions": [
         "russia-cis"
@@ -2636,7 +2753,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/4410d86e72c7288fd64ade40.webp"
     },
     {
       "id": "b4266b2c80df8c7d",
@@ -2649,6 +2767,10 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://cdn4.telesco.pe/file/dilUbcF-IqH5H6q5UlpNzKCFO9zJWwPWxZCd7HYK7wDZyD9msfLmm7PU7-xqNs1SfjxCHthZ45M-MJK8kg3YyjmCFO_IGNC00JY1_kGXgV1BHw_xQjilUxI66pWpxz_pENtAxH_xOZ918zW-idN4YCoIwE6Zt4PYnitQsz6Uag1gKZA1Rl93IA_9rQnfXOrdqQ4KtRM3IlOSB1O_HBeWpZ2gXthkDO24WytWqeKFKNJrg3Fnm3zCNgT7r43sOT82Vze6JJa0MuJG8ZC-OHNvzzBCfIOSPEwrC_NwKkPiahxUtLlrkWaz3yFDz8E6q_qobbYqHtucatrAnFjr7CscXQ.jpg",
+        "https://cdn4.telesco.pe/file/mbv91EcaGqNegPrf8qeKmJr_6-9rGfj2LpDDSK1LI--vH3iYPhYIZ1XNB9DteCQeUgZ6hpEaRPhlaFnqDBoaKRFVSggYSRiNVYNF8YXB90FAkjkXYIRm5xD-dPYYEJh6jQVIUan9EHi_L8fBrsDmqv4UjmosrndQUA6PCn9BGKMmp_1YMLsouik0-OZEQCcEzTdJxw-opX22kTvt-KYZqw-2mrCJmR4SmAMDiSJoKHgg2HiACCKphwP-CevJtlO4lCQpHNtSkH0ys1IBiyVGiRJ81gYc7-wJjw2CW-M0JbhAuL2Lo6kF5W0aqKL2ggSBfbZsRu59iyVi69EOENpQ9w.jpg"
+      ],
       "topic": "fuel",
       "regions": [],
       "countries": [],
@@ -2666,7 +2788,8 @@
         "в 2027"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/ddffaff2d25d2acd9c347f20.webp"
     },
     {
       "id": "8e2df06c34e3ff6d",
@@ -2679,6 +2802,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://cdn4.telesco.pe/file/WEPeD2tn9Hlx5NIr1912KPbVVQuOvyqrJtRA7l4zVZ0G8z0ahUOGXlGzESiKQhrVs8cr6Jo2_9AJUkVIXJeheO5K4FNpyABdXadWE8F0QM1_tNsJAjVVg-O-mIR3rsF5G79gfjiRYNR9b0DIM39nQk1sZd3JaNW8I13O1hzDUmb3skV7Q_Tx01iOAywTL-bK0NnKGBwW__V5cXaZlO8nnZp-9_ZLJB0Al-Oz743RMnfwx7_-MWGFQQyliIz8Y31LC80Ix-eRRUKnDjI-4es68vxdONUTB4hwuRshGqB7_jOD1m6BYb1rq_dwgyAxkY3088Bx3VNZXh3CkKKhljn8Wg.jpg"
+      ],
       "topic": "reactors",
       "regions": [],
       "countries": [],
@@ -2696,7 +2822,8 @@
         "в 2023"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/6745b69459a83537b893cf05.webp"
     },
     {
       "id": "0af3e8880687dfca",
@@ -3528,6 +3655,11 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://cdn4.telesco.pe/file/qfQBr70kNBNlmKhVkQ7BW5ZgVy0RBOIedTEJXsvq7UUcc8d9blxW1Q8WSh0Tint2gTLR4Yvp6Y74MdqnY_X9ZrBS6OiG84zdc8zbpwg31BIjFjeA6Mrse0FEGgTBVhykVsaECOz9KtEnD1eIBzWcVSR6XzTxxObiT49qR6IE2EomOFNNYJ4g4xC4SyxceQhdZcQLALqKaJsbX2M3AFgof0Wfo1_Mq1hz7ahcgYEk1biLPpBxB4KystdftaMUvBS3A63-zjQs7CblJ2tZtko9J7QQvbxxFy6xVF7Y2L0m35LxV92nPrdS1OgHdeZu8VUJuQ3n5F_HcA-wIDFykIiJtw.jpg",
+        "https://cdn4.telesco.pe/file/AzcyQ2r_0VAktc4PgDIHPS3vBtAuVIPEODYY3EZ5dkrZ0dRim0Yx5zwREsn48aDFiBfp6KHEy-MSBYVxsgCEU3a9Ccq92zGVNI2psF7T8PNTeSTFpADec3vWheKhF77C0yzqiLOiwJI2PXZdNgKDSKBGLC2cRNoYevwfCYjZazDpXWaDbjPK8fznphWxwXtqFO2x0uH1TnJY0N2AIt9K3-l5ZaJ5D0GfI9KXdRgQ_Qfj2Kxi6RBqT_DjnzyMPoeIRIbyu0bchK4zvhNm9Yg4D8LH9CUQp_OrD8TGZlO1Ow6lAYVynOew7SR3H1fXOznOVw8ZHTBDnOAk5kCHaD3ljQ.jpg",
+        "https://cdn4.telesco.pe/file/Ijzncpl-6dFM2LV-1JHTfv1Hfclwf3wRW-9-Ow8FbHPqQRtkcuh2ntuJS5O7DNnpjzMC9tLTNxIgJlaGiG6NyvEx3-mPv2rPhmTq7vlSmKCkhY6QjKpDcjSOKzXitS9-EqyuT6zaTYOEgHqgfGhcE3NwGHAxYqovGVUa1Us24gOSbNurop2ecrD6ZcHCyIh7hRyAsb1N7F3gPRW--8EcfqasRKzjKB5RdgtuxPqLm0qwV_Vfrgu5ait8OuZtVhs8CyweEVil67Uoa1vBW12-ysH1g5NnfmDH1bGNqlDkW0fGWOop45Medj1SWJkb1pTPjqls-aziqWCzGhhFyeUfXw.jpg"
+      ],
       "topic": "reactors",
       "regions": [
         "russia-cis"
@@ -3549,7 +3681,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/a4803af0b4aec4f222183ace.webp"
     },
     {
       "id": "fe2c6a5853804392",
@@ -3802,6 +3935,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://www.secnrs.ru/upload/iblock/42e/yyhyrhvd7q2a51meum9gskkzs5yhyfrq/atom-document-1.jpg"
+      ],
       "publisher_links": [],
       "topic": "safety",
       "regions": [],
@@ -3820,7 +3956,8 @@
         "декабря 2015"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/58889b45adadcf0561d20fce.webp"
     },
     {
       "id": "2a5f6ca1225b94aa",
@@ -3833,6 +3970,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://www.secnrs.ru/upload/iblock/714/8rt02f7rsfrgvme6wkyglybhdrg7wh2l/Cov_NP-120-26.jpg"
+      ],
       "publisher_links": [],
       "topic": "safety",
       "regions": [
@@ -3856,7 +3996,8 @@
         "октября 2026"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/a8536bdb3900084a0416eb1d.webp"
     },
     {
       "id": "bdcc11e286433e47",
@@ -4532,6 +4673,9 @@
       "source_category": "",
       "author": "",
       "language": "en",
+      "image_urls": [
+        "http://www.iaea.org/sites/default/files/styles/width_555px_6_units_16_9/public/2026-12/irrs-italy-december-2026.png?itok=dw7_J-yV"
+      ],
       "topic": "safety",
       "regions": [],
       "countries": [],
@@ -4547,7 +4691,8 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/574456054c6ffe8a5197ace4.webp"
     },
     {
       "id": "722ff71dc5a556b1",
@@ -4880,6 +5025,11 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://cdn4.telesco.pe/file/ZcA3x2lODuvtnQzwP9s5SIdu6zEldOxH2MR_jmddjMm5-upfYT7KpF8WaHnsSeZfsCTlC5YdNo6RLa0yq7zancO2a5lUJ6hyTY6_I-BByLu1Ib4oKfF7J-fUBPB8vAqdVjFF0QdAac9VVQSQO1u4xx8jMwZy65qEtwrKylkdPt12rf3U9oCpq_rxMFitGa9qpRWNfKUXcI2AcO9mWrAYqheWQrVCoNIImsUDyrOdK168umCRbJs1kjDBeaMtq4hp4V4hXMBhgcTuO1snc_a4UXqpMWydW3-mlKValT607oOiFgwMc_QzC4aBAGA7F_ov0wSjWXw744WF0DBz7jzihg.jpg",
+        "https://cdn4.telesco.pe/file/iC4bgtjYhKW4rQrtJHaRt78firVOQDoQzUlQlIzT_Ml4PsZhEmRnVLLPIC0W5DiWG5EvOVT0TqZmDaFAyXRthutYHsQuBTXTUsPBbzwc8_-Z4NcYDUikXaVL0etXF7xmNJx-dvsu38U3bHLaryGz98XVaYV9NAu_rVGnNXVbZL8RCqZKwN-TEPUEXqgBJ7G5rWBLNIu9xsoTBlqgjIfc7TMZPXxXFJyTkcdph4s2EmgFVuDnonAYQpfR93JHI_t1sDN-mjaKYrrWHjoSK30Fr7nMrvIe5D7SE8IEC9cPobkA7utIYgYQ1sCl2ZTR1MiSIDfKOEoCHVV73h9VykJADw.jpg",
+        "https://cdn4.telesco.pe/file/aUph2zYweyB2OichioU9j329Uap2b0lxElt4Kr4Ur4D9il_Lz7JHSTKIK9evOVd_0huyqM7_yJZwQqMkSINdxqRCW7vi7mroG40p4aajMDr5988eibfLCwWvxuabKWJ4phC1-NgNw8i78s4T8yg0yrpEmjvEvA7ALuI6VZsrCwekfz2mZiqYv0WyEZXQYXw84X1BnqCr6awJhySW3-WPUbbQ6z_zgnvS9hqVHjc4VdOhtr2r4PL5_opA2IZmMqffkcze5OctnC5_pfJ8EPabFCymyoHv6JD3HVzvIdRPg-a3ovBz_-1ZxW420wzVJKKBo1ItkgCB_1OlGqOUn-9XYw.jpg"
+      ],
       "topic": "technology",
       "regions": [],
       "countries": [],
@@ -4895,7 +5045,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/73e87e934ae916c1f5ce1d69.webp"
     },
     {
       "id": "5e80fbb4ce8d826c",
@@ -5027,6 +5178,9 @@
       "source_category": "",
       "author": "",
       "language": "en",
+      "image_urls": [
+        "http://www.iaea.org/sites/default/files/styles/width_555px_6_units_16_9/public/2026-12/lmp-china-banner.jpeg?itok=PhuXC-4t"
+      ],
       "topic": "technology",
       "regions": [
         "asia"
@@ -5046,7 +5200,8 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/38a1100f0ba86c6a76812ae2.webp"
     },
     {
       "id": "2d0842c7bebaedc0",
@@ -5190,6 +5345,9 @@
       "author": "",
       "language": "en",
       "publisher_links": [],
+      "image_urls": [
+        "https://world-nuclear-news.org/images/articles/cop31_730_11157.jpg"
+      ],
       "topic": "technology",
       "regions": [
         "asia"
@@ -5209,7 +5367,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/1c108a5b9df64dec344816c6.webp"
     },
     {
       "id": "b6b7b0759e0bac50",
@@ -5254,6 +5413,9 @@
       "source_category": "",
       "author": "",
       "language": "en",
+      "image_urls": [
+        "http://www.iaea.org/sites/default/files/styles/width_555px_6_units_16_9/public/2026-11/nepal-sampling-2026.JPG?itok=AO5RKlAp"
+      ],
       "topic": "technology",
       "regions": [],
       "countries": [],
@@ -5503,6 +5665,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://www.secnrs.ru/upload/iblock/0e8/3v4oeaqbfx8o4ixfaqn0pytx1c9u6sto/doc-project.png"
+      ],
       "publisher_links": [],
       "topic": "reactors",
       "regions": [],
@@ -5521,7 +5686,8 @@
         "декабря 2026"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/046d471f09969aaa908a0acc.webp"
     },
     {
       "id": "2e9a929a01a600a4",
@@ -5534,6 +5700,9 @@
       "source_category": "News",
       "author": "Guest Contributor",
       "language": "en",
+      "image_urls": [
+        "https://www.ans.org/file/25980/Morales,+Marla+2026+5x7.jpg"
+      ],
       "publisher_links": [],
       "topic": "fuel",
       "regions": [],
@@ -5550,7 +5719,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/b1b6186b430b6dc0bced0d66.webp"
     },
     {
       "id": "0caa77e20f32ee41",
@@ -5990,6 +6160,9 @@
       "source_category": "Белорусская АЭС",
       "author": "no-spam@mvolna.by (Отдел информации и общественных связей)",
       "language": "ru",
+      "image_urls": [
+        "https://belaes.by/media/k2/items/cache/f759cd5e66fcddccb2d9375512a98977_S.jpg"
+      ],
       "topic": "safety",
       "regions": [
         "russia-cis"
@@ -6081,6 +6254,9 @@
       "source_category": "News",
       "author": "Nuclear News Staff",
       "language": "en",
+      "image_urls": [
+        "https://www.ans.org/file/26300/1130_Peninsula+Lance+CPP.jpg"
+      ],
       "publisher_links": [],
       "topic": "fuel",
       "regions": [],
@@ -6097,7 +6273,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/8f63656704e91c8e4fa451f9.webp"
     },
     {
       "id": "188466ad1ba766fb",
@@ -6110,6 +6287,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://www.secnrs.ru/upload/iblock/015/m2supblvxojrwriotma4om2mmc3gq9oj/atom-news-1.jpg"
+      ],
       "publisher_links": [],
       "topic": "safety",
       "regions": [],
@@ -6126,7 +6306,8 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/79988d47ad3bb41262b486e8.webp"
     },
     {
       "id": "1ceefbaf7c08ecb8",
@@ -6168,6 +6349,9 @@
       "source_category": "",
       "author": "",
       "language": "en",
+      "image_urls": [
+        "http://www.iaea.org/sites/default/files/styles/width_555px_6_units_16_9/public/2026-11/finland-flag-1140x640.jpg?itok=fmkB-r2v"
+      ],
       "topic": "back_end",
       "regions": [
         "europe"
@@ -6187,7 +6371,8 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/26420afa1ad87bb1ae9b4ba0.webp"
     },
     {
       "id": "a26b9517149a722a",
@@ -6623,6 +6808,9 @@
       "source_category": "",
       "author": "",
       "language": "en",
+      "image_urls": [
+        "http://www.iaea.org/sites/default/files/styles/width_555px_6_units_16_9/public/2026-11/r-d-banner-hero.png?itok=b2w-dTmR"
+      ],
       "topic": "technology",
       "regions": [],
       "countries": [],
@@ -6638,7 +6826,8 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/a629034f5ef9de25f3a2a37d.webp"
     },
     {
       "id": "dc0cbd5d0512686d",
@@ -6705,6 +6894,9 @@
       "source_category": "",
       "author": "",
       "language": "en",
+      "image_urls": [
+        "https://subsites.chinadaily.com.cn/cnnc/img/attachement/jpg/site48/20261130/17960212872761.jpg"
+      ],
       "topic": "fuel",
       "regions": [
         "asia"
@@ -6726,7 +6918,8 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/0a7631b8609586d264017808.webp"
     },
     {
       "id": "03f99d29f7d622fd",
@@ -7412,6 +7605,9 @@
       "source_category": "Белорусская АЭС",
       "author": "no-spam@mvolna.by (Отдел информации и общественных связей)",
       "language": "ru",
+      "image_urls": [
+        "https://belaes.by/media/k2/items/cache/905757b834d7fa30607f70a2350c1189_S.jpg"
+      ],
       "topic": "reactors",
       "regions": [
         "russia-cis"
@@ -8065,6 +8261,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://www.secnrs.ru/upload/iblock/85f/bbpxff80ajqa6sn8d6k64fn5ra6izf3r/1_preview.jpg"
+      ],
       "publisher_links": [],
       "topic": "back_end",
       "regions": [
@@ -8087,7 +8286,8 @@
         "ноября 2026"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/ceab1bb274714a06cf1e9dde.webp"
     },
     {
       "id": "aa4527afbae6f43b",
@@ -8366,6 +8566,9 @@
       "source_category": "Белорусская АЭС",
       "author": "no-spam@mvolna.by (Отдел информации и общественных связей)",
       "language": "ru",
+      "image_urls": [
+        "https://belaes.by/media/k2/items/cache/b0d3580104358a2f934442fc56e74a61_S.jpg"
+      ],
       "topic": "safety",
       "regions": [
         "russia-cis"
@@ -8398,6 +8601,9 @@
       "source_category": "Белорусская АЭС",
       "author": "no-spam@mvolna.by (Отдел информации и общественных связей)",
       "language": "ru",
+      "image_urls": [
+        "https://belaes.by/media/k2/items/cache/0b8af734c0a047336a1769996c53422b_S.jpg"
+      ],
       "topic": "technology",
       "regions": [
         "russia-cis"
@@ -8419,7 +8625,8 @@
         "ноября 2026"
       ],
       "primary": true,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/6d49bde3dcb46924071b40ca.webp"
     },
     {
       "id": "07d91ea232ac27ac",
@@ -9299,6 +9506,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://www.secnrs.ru/upload/iblock/f8a/orp43m00mfy835xbf9jdv0du8yecc4nz/НП_Страница_019.jpg"
+      ],
       "publisher_links": [],
       "topic": "back_end",
       "regions": [],
@@ -9811,6 +10021,9 @@
       "source_category": "Белорусская АЭС",
       "author": "no-spam@mvolna.by (Отдел информации и общественных связей)",
       "language": "ru",
+      "image_urls": [
+        "https://belaes.by/media/k2/items/cache/c98754ca7f3cd3c3104714240b42f656_S.jpg"
+      ],
       "topic": "safety",
       "regions": [
         "russia-cis"
@@ -9843,6 +10056,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://www.secnrs.ru/upload/iblock/281/pn4n74dyjwmh3mi406y0urns23gobc59/foto_preview.jpg"
+      ],
       "publisher_links": [],
       "topic": "safety",
       "regions": [],
@@ -9861,7 +10077,8 @@
         "ноября 2026"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/420b88d5cc7996a3569042dd.webp"
     },
     {
       "id": "d8066dd27915f69a",
@@ -10165,6 +10382,9 @@
       "source_category": "Белорусская АЭС",
       "author": "no-spam@mvolna.by (Отдел информации и общественных связей)",
       "language": "ru",
+      "image_urls": [
+        "https://belaes.by/media/k2/items/cache/58c3b9713c1ab09b3877602ba209a61f_S.jpg"
+      ],
       "topic": "technology",
       "regions": [
         "russia-cis"
@@ -10184,7 +10404,8 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/ee7d020cdc58031dc563bf03.webp"
     },
     {
       "id": "d44922539e57cdc8",
@@ -10719,6 +10940,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://www.secnrs.ru/upload/iblock/d49/2d5jei1y33yyqhtt8jvqx43c2bdbe7o8/Kartinka.jpg"
+      ],
       "publisher_links": [],
       "topic": "safety",
       "regions": [
@@ -10741,7 +10965,8 @@
         "ноября 2026"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/ab55cd88794ef6c31cce821d.webp"
     },
     {
       "id": "64a1ef4481188a96",
@@ -10947,6 +11172,9 @@
       "source_category": "",
       "author": "",
       "language": "en",
+      "image_urls": [
+        "https://subsites.chinadaily.com.cn/cnnc/img/attachement/jpg/site48/20261116/17948224332991.jpg"
+      ],
       "topic": "fuel",
       "regions": [
         "asia"
@@ -10968,7 +11196,8 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/b192ca0bf778e789109fb87a.webp"
     },
     {
       "id": "dbc71d9fa06e0638",
@@ -11521,6 +11750,9 @@
       "source_category": "",
       "author": "",
       "language": "ru",
+      "image_urls": [
+        "https://www.secnrs.ru/upload/iblock/54b/2ngtfr1w37c7pf79ybauj9n4aexioqty/doc-project.png"
+      ],
       "publisher_links": [],
       "topic": "safety",
       "regions": [],
@@ -11539,7 +11771,8 @@
         "ноября 2026"
       ],
       "primary": false,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/046d471f09969aaa908a0acc.webp"
     },
     {
       "id": "d1da2b10da6cd8d4",
@@ -11932,6 +12165,9 @@
       "source_category": "",
       "author": "",
       "language": "en",
+      "image_urls": [
+        "https://subsites.chinadaily.com.cn/cnnc/img/attachement/jpg/site48/20261109/17942147184721.jpg"
+      ],
       "topic": "technology",
       "regions": [],
       "countries": [],
@@ -11949,7 +12185,8 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/78279084e69ae59c2d2f6437.webp"
     },
     {
       "id": "7dde8abf0ebb3ad5",
@@ -13354,6 +13591,9 @@
       "source_category": "",
       "author": "",
       "language": "en",
+      "image_urls": [
+        "https://subsites.chinadaily.com.cn/cnnc/img/attachement/jpg/site48/20261030/17933509152431.jpg"
+      ],
       "topic": "construction",
       "regions": [
         "asia"
@@ -13375,7 +13615,8 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/7971a02fe12dec4a66318463.webp"
     },
     {
       "id": "6cc7f6e35aca13cb",
@@ -13388,6 +13629,9 @@
       "source_category": "",
       "author": "",
       "language": "en",
+      "image_urls": [
+        "https://subsites.chinadaily.com.cn/cnnc/img/attachement/jpg/site48/20261026/17930045825561.jpg"
+      ],
       "topic": "reactors",
       "regions": [
         "asia"
@@ -13409,7 +13653,8 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false
+      "cites_publisher": false,
+      "image_path": "data/images/83607b6038d26b0e65ba8e94.webp"
     },
     {
       "id": "de71ff57763fe4c2",
