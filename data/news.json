@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:18:33Z",
+  "generated_at": "2026-12-10T02:59:27Z",
   "sources": [
     {
       "status": "updated",
@@ -31,7 +31,7 @@
       "id": "rosenergoatom",
       "name": "Росэнергоатом",
       "site": "https://rosenergoatom.ru",
-      "article_count": 48
+      "article_count": 49
     },
     {
       "status": "updated",
@@ -55,10 +55,219 @@
       "id": "nucnet",
       "name": "NucNet",
       "site": "https://www.nucnet.org",
-      "article_count": 47
+      "article_count": 48
     }
   ],
   "articles": [
+    {
+      "id": "4bd02c4a368238f4",
+      "title": "Westinghouse ready to make reactor offer to Saudi Arabia",
+      "summary": "Westinghouse's board of directors has approved the submission of a proposal to deploy two AP1000 reactors for the Duwaiheen Nuclear Energy Company in Saudi Arabia.",
+      "url": "https://www.world-nuclear-news.org/articles/westinghouse-ready-to-make-reactor-offer-to-saudi-arabia",
+      "published_at": "2026-12-09T15:39:22Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "topic": "reactors",
+      "language": "en"
+    },
+    {
+      "id": "ce01a1b722ada1e2",
+      "title": "НПП «Доза» установит систему радиационного контроля «Феникс» на атомном ледоколе «Ленинград»",
+      "summary": "5 декабря 2026 года в Санкт-Петербурге на Балтийском заводе состоялась торжественная церемония спуска на воду универсального атомного ледокола «Ленинград». Для нового судна НПП «Доза» разработало и…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/09/170616",
+      "published_at": "2026-12-09T15:29:13Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "59ab571c8e3d9c66",
+      "title": "Курская АЭС выработала 18,750 млрд кВт*ч электроэнергии, достигнув амбициозного уровня Концерна «Росэнергоатом»",
+      "summary": "Курская АЭС выполнила еще одну ответственную производственную задачу, доведя выработку электроэнергии до 18,750 млрд кВт*ч. Тем самым 5 декабря 2026 года был достигнут так называемый амбициозный…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/09/170607",
+      "published_at": "2026-12-09T15:04:08Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "633acebef5e4efe5",
+      "title": "Международные эксперты ВАО АЭС подтвердили высокий уровень безопасности Ростовской атомной станции",
+      "summary": "На Ростовской атомной станции прошла партнерская проверка Московского центра Всемирной ассоциации организаций, эксплуатирующих атомные электростанции. В состав команды экспертов вошли 15…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/09/170604",
+      "published_at": "2026-12-09T14:43:05Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "safety",
+      "language": "ru"
+    },
+    {
+      "id": "5b08b73a9b51584d",
+      "title": "Canada's next-gen Candu reactor gets regulator's encouragement",
+      "summary": "The Canadian Nuclear Safety Commission says its preliminary regulatory design assessment has concluded that the Candu Monark-D reactor design \"has a credible path toward meeting Canadian regulatory requirements\".",
+      "url": "https://www.world-nuclear-news.org/articles/canadas-next-gen-candu-reactor-gets-regulators-encouragement",
+      "published_at": "2026-12-09T14:41:24Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "topic": "reactors",
+      "language": "en"
+    },
+    {
+      "id": "12803ed308497d17",
+      "title": "⚡️ Курская АЭС выполнила амбициозный план по выработке электроэнергии",
+      "summary": "5 декабря станция достигла отметки в 18,750 млрд кВт·ч — наивысшего производственного ориентира, установленного концерном Росэнергоатом на 2026 год. За этим результатом — слаженная работа коллектива, эффективная эксплуатация энергоблоков и вклад нового энергоблока ВВЭР-ТОИ. «Мы уже сейчас превосходим самые оптимистические ожидания по главному производственному показателю. Еще приятнее осознавать это в год 50-летия со дня пуска первого энергоблока нашей атомной станции», — отметил и. о. директора Курской АЭС Андрей Ошарин. Поздравляем команду! 😃",
+      "url": "https://t.me/rosenergoatom/3949",
+      "published_at": "2026-12-09T14:40:47Z",
+      "source_id": "rosenergoatom",
+      "source": "Росэнергоатом",
+      "topic": "reactors",
+      "language": "ru"
+    },
+    {
+      "id": "b4204e549d5f32f5",
+      "title": "Физики России впервые в мире продемонстрировали эффект преломления низкоэнергетичных электронов при выходе из кристалла в вакуум",
+      "summary": "Сибирские физики создали мультищелочной полупроводниковый фотокатод, способный испускать хорошо сфокусированные пучки спин-поляризованных электронов. Это достигается благодаря эффекту преломления…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/09/170615",
+      "published_at": "2026-12-09T14:08:19Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "2da305755a77b0e4",
+      "title": "Site Preparation Begins For First Large-Scale Nuclear Station In Russia’s Far East",
+      "summary": "Site preparation has begun for the construction of the Primorskaya nuclear power station – the first large-scale nuclear facility in the country’s Far East, state nuclear corporation Rosatom said. Rosatom said all the necessary permits have been issued to carry out work. Specialists have begun clearing the area, removing trees, building access for vehicles and installing power pylons for the site. Rosatom said the “active phase” of preparatory work is scheduled for 2027.",
+      "url": "https://www.nucnet.org/news/site-preparation-begins-for-first-large-scale-nuclear-station-in-russia-s-far-east-12-3-2026",
+      "published_at": "2026-12-09T14:06:14Z",
+      "source_id": "nucnet",
+      "source": "NucNet",
+      "topic": "construction",
+      "language": "en"
+    },
+    {
+      "id": "7df80e5923fd4b16",
+      "title": "«Инкатех» запустил в Самарской области серийное производство высокотемпературного нефтепогружного кабеля",
+      "summary": "Компания «Инновационные кабельные технологии» («Инкатех»), входящая в «Акрон Холдинг», освоила в Тольятти Самарской области серийный выпуск высокотемпературного нефтепогружного кабеля с рабочим…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/09/170613",
+      "published_at": "2026-12-09T14:03:10Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "0171dd6326ae0a5b",
+      "title": "Профорганизация Уральского электромеханического завода провела ежегодный молодежный форум",
+      "summary": "Ежегодный молодежный форум «Лаборатория лидерства» прошел на УЭМЗ 3 декабря. Его организатором выступила заводская профсоюзная первичка. В форуме приняли участие более 50 сотрудников из разных…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/09/170614",
+      "published_at": "2026-12-09T14:01:11Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "0b392d8bc8404c64",
+      "title": "Thorizon enlists Optimex to develop pump for demo MSR",
+      "summary": "Optimex, the French manufacturer of seal-less canned motor pumps, has agreed to work with Dutch-French molten salt reactor developer Thorizon on the primary pump for Pioneer, Thorizon's nuclear demonstrator.",
+      "url": "https://www.world-nuclear-news.org/articles/thorizon-enlists-optimex-to-develop-pump-for-demo-msr",
+      "published_at": "2026-12-09T12:55:18Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "topic": "reactors",
+      "language": "en"
+    },
+    {
+      "id": "7da090f61346f1da",
+      "title": "Росатом изготовил активную зону для второй реакторной установки атомного ледокола Россия",
+      "summary": "На Машиностроительном заводе в Электростали (АО «МСЗ», предприятие Топливного дивизиона «Росатома») изготовлена и прошла приёмку активная зона для второй реакторной установки головного атомного ледокола «Россия».",
+      "url": "http://atominfo.ru/newsz10/a0264.htm",
+      "published_at": "2026-12-09T12:51:53Z",
+      "source_id": "atominfo",
+      "source": "AtomInfo.Ru",
+      "topic": "reactors",
+      "language": "ru"
+    },
+    {
+      "id": "7d32353b265e0c01",
+      "title": "Romania set to restart technology search for SMR project",
+      "summary": "Nuclearelectrica says that it will continue with Romania's small modular reactor project and plans to select another US partner after saying it had ended its partnership with NuScale.",
+      "url": "https://www.world-nuclear-news.org/articles/romania-set-to-restart-technology-search-for-smr-project",
+      "published_at": "2026-12-09T12:48:55Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "topic": "reactors",
+      "language": "en"
+    },
+    {
+      "id": "79364972a6901d7a",
+      "title": "Китайская конференция по развитию атомной энергетики и Шэньчжэньская международная выставка инноваций в атомной энергетике проходят в Шэньчжене 8-10 декабря 2026 года",
+      "summary": "Китайская конференция по развитию атомной энергетики и Шэньчжэньская международная выставка инноваций в атомной энергетике проходят в Шэньчжене 8-10 декабря 2026 года.",
+      "url": "http://atominfo.ru/newsz10/a0263.htm",
+      "published_at": "2026-12-09T12:40:04Z",
+      "source_id": "atominfo",
+      "source": "AtomInfo.Ru",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "bf397d794dd3e04a",
+      "title": "«Росатом» получил три награды на Всероссийском конкурсе профессионального мастерства «Лучший по профессии»",
+      "summary": "Специалисты госкорпорации «Росатом» получили две серебряные и одну бронзовую награду на Всероссийском конкурсе профессионального мастерства «Лучший по профессии». Церемония награждения победителей…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/09/170609",
+      "published_at": "2026-12-09T12:10:50Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "9bd804b71bd663d3",
+      "title": "«ТВЭЛ» и «Индастри софт солюшнс» представили обновленную платформу «АтомМайнд 2.0» для управления промышленными ИИ-решениями",
+      "summary": "Управляющая компания Топливного дивизиона «Росатома» АО «ТВЭЛ» представила новую версию платформы промышленного искусственного интеллекта «АтомМайнд 2.0». Презентация продукта состоялась в рамках…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/09/170610",
+      "published_at": "2026-12-09T12:08:23Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "fuel",
+      "language": "ru"
+    },
+    {
+      "id": "64a63facbe9ab105",
+      "title": "В Лаборатории информационных технологий ОИЯИ прошло рабочее совещание молодых ученых и специалистов DMS CMS",
+      "summary": "19-20 ноября 2026 года в Лаборатории информационных технологий имени М. Г. Мещерякова Объединенного института ядерных исследований прошло Рабочее совещание молодых ученых и специалистов организаций…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/09/170608",
+      "published_at": "2026-12-09T11:57:59Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "373a74f829b59e9d",
+      "title": "Группа китайских университетов разработала цинковый аккумулятор на солёной озёрной воде для работы в условиях сильного холода",
+      "summary": "Китайские исследователи разработали перезаряжаемый цинковый аккумулятор, способный работать при температуре −50 °C. Вместо традиционно используемой очищенной воды основу его электролита составила…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/09/170605",
+      "published_at": "2026-12-09T11:54:34Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "topic": "international",
+      "language": "ru"
+    },
+    {
+      "id": "0f98e6f49f1abef3",
+      "title": "Construction firms team up for nuclear projects",
+      "summary": "South Korea's Hyundai E&C, Germany's Hochtief and the USA's Turner Construction Company have signed a non-exclusive memorandum of understanding to establish a framework for strategic collaboration on nuclear energy opportunities in North America and Europe.",
+      "url": "https://www.world-nuclear-news.org/articles/construction-firms-team-up-for-nuclear-projects",
+      "published_at": "2026-12-09T11:41:56Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "topic": "construction",
+      "language": "en"
+    },
     {
       "id": "455fce93de294727",
       "title": "СФУ определил технические ограничения низкотемпературного электролиза для снижения энергозатрат в производстве алюминия",
@@ -2293,61 +2502,6 @@
       "language": "ru"
     },
     {
-      "id": "845435e0b546588e",
-      "title": "В НИЯУ МИФИ открыли памятную доску легенде университета Юрию Быковскому",
-      "summary": "В НИЯУ МИФИ, в холле на втором этаже между корпусами Б и Э, открыли памятную доску Юрию Алексеевичу Быковскому – первому заведующему кафедрой № 25, бессменному декану Специального факультета физики,…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/30/170336",
-      "published_at": "2026-11-30T13:25:21Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "2d9f1de1923ffdce",
-      "title": "«Росатом» и Ассоциация МАКО презентовали в Москве совместную образовательную программу «Антикризисные коммуникации»",
-      "summary": "На площадке Технической академии Росатома в Москве прошла презентация совместной образовательной программы Госкорпорации «Росатом» и Ассоциации МАКО «Антикризисные коммуникации». Программа задумана…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/30/170335",
-      "published_at": "2026-11-30T13:08:47Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "construction",
-      "language": "ru"
-    },
-    {
-      "id": "19fbd7fe89c810ed",
-      "title": "Профорганизация комбината «Электрохимприбор» провела мастер‑класс по изготовлению елочек для сотрудников и их детей",
-      "summary": "Мастер‑класс по изготовлению елочек из синельной проволоки провела профсоюзная активистка Юлия Антипина. Его участниками стали члены профсоюза — сотрудники одного из цехов комбината вместе со своими…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/30/170334",
-      "published_at": "2026-11-30T12:56:12Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "e09a9513e406f31f",
-      "title": "«Росатом» провёл для нововоронежского «ИнтерПоляриса» «Фабрику процессов» по оптимизации производственной системы",
-      "summary": "Работники «ИнтерПоляриса» продолжают…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/30/170333",
-      "published_at": "2026-11-30T12:54:38Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "59b22d3eda16228b",
-      "title": "Резидент ТОР «Железногорск» компания «Лидер» представил вагон-дом на форуме «ПРОМДИЗ»",
-      "summary": "Компания «Лидер», резидент ТОР «Железногорск», приняла участие в международном форуме «ПРОМДИЗ». Мероприятие объединило промышленные предприятия, инженеров, дизайнеров, представителей власти и…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/30/170331",
-      "published_at": "2026-11-30T12:52:09Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
       "id": "a5e5fb485c9d2a27",
       "title": "Iter Completes Most Challenging Lift Yet With 1,400-Tonne Tokamak Module",
       "summary": "The seventh of nine tokamak modules has been installed at the €22bn ($23.9bn) International Thermonuclear Experimental Reactor (Iter) nuclear fusion project in France, leaving only two of the segments of the machine’s torus-shaped core still to be installed. In a first for Iter, assembly teams manoeuvred a five-storey-tall module into position between two previously installed modules. The operation involved a suspended load of nearly 1,400 tonnes, including the lifting rig, with clearances of approximately 5cms on either side.",
@@ -2524,39 +2678,6 @@
       "language": "ru"
     },
     {
-      "id": "4132e0a8b55fef60",
-      "title": "«Росатом» наградил победителей Международной премии «Социальные лидеры БРИКС+»",
-      "summary": "В Москве, в Национальном центре «Россия» в рамках Международного муниципального форума состоялась церемония награждения победителей международной премии «Социальные лидеры БРИКС+», организованной…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/27/170287",
-      "published_at": "2026-11-27T14:43:49Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "8751ee96eacd3064",
-      "title": "Инновационный комплекс переработки ЖРО Кольской АЭС за 20 лет произвёл 5 000 тонн безопасного солевого плава",
-      "summary": "На комплексе переработки жидких радиоактивных отходов (КП ЖРО) Кольской АЭС (филиал Концерна «Росэнергоатом», Электроэнергетический дивизион госкорпорации «Росатом») достигнут знаковый…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/27/170286",
-      "published_at": "2026-11-27T14:26:20Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
-      "id": "e8bbb10cd05e8a41",
-      "title": "Во ВНИИАЭС прошёл VIII Молодёжный слёт Электроэнергетического дивизиона «Росатома»",
-      "summary": "24 и 25 ноября 2026 года во Всероссийском научно-исследовательском институте по эксплуатации атомных электростанций (ВНИИАЭС) прошел VIII Молодёжный слёт Электроэнергетического дивизиона…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/27/170285",
-      "published_at": "2026-11-27T14:17:38Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
       "id": "dc031308b568629c",
       "title": "Decommissioning projects in Germany and Switzerland near completion",
       "summary": "The dismantling of the steel sphere of the containment vessel has begun at the decommissioned Stade nuclear power plant in Germany. Meanwhile, the demolition of the remaining concrete structure of Switzerland's Saphir research reactor is set to start.",
@@ -2568,17 +2689,6 @@
       "language": "en"
     },
     {
-      "id": "b8bb8d3b01687bd2",
-      "title": "«Росатом» представил государствам СНГ технологии роботизации для атомной энергетики нового поколения",
-      "summary": "25 ноября 2026 года Департамент научно‑технических программ и проектов госкорпорации «Росатом» провёл ознакомительный семинар «Новая технологическая платформа атомной энергетики: роботизация…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/27/170284",
-      "published_at": "2026-11-27T14:09:10Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
-    },
-    {
       "id": "9979391e51b5d535",
       "title": "Nucleoeléctrica Argentina Signs ‘Landmark’ Agreement With Canada’s Candu Energy",
       "summary": "Nucleoeléctrica Argentina has signed what it called a landmark agreement with Candu Energy to deliver specialised engineering services and technical assistance to the Canadian company on life-extension projects, scheduled outages and the construction of new nuclear facilities, both in Canada and around the world. Nucleoeléctrica, Argentina’s state nuclear company, said the agreement opens up new business opportunities in the global nuclear services market.",
@@ -2588,17 +2698,6 @@
       "source": "NucNet",
       "topic": "construction",
       "language": "en"
-    },
-    {
-      "id": "0410d3e553da19c6",
-      "title": "В Самаре состоялась XXIV Всероссийская молодёжная конкурс-конференция по оптике, лазерной физике и физике плазмы",
-      "summary": "XXIV Всероссийская молодёжная Самарская конкурс-конференция по оптике, лазерной физике и физике плазмы прошла в Самарском филиале ФИАН и Самарском университете. В мероприятии приняли участие молодые…",
-      "url": "https://www.atomic-energy.ru/news/2026/11/27/170283",
-      "published_at": "2026-11-27T12:59:46Z",
-      "source_id": "atomic-energy",
-      "source": "Атомная энергия 2.0",
-      "topic": "international",
-      "language": "ru"
     },
     {
       "id": "7be34ce36ffcfd2e",
@@ -3943,17 +4042,6 @@
       "language": "ru"
     },
     {
-      "id": "36b88b686ee23d8e",
-      "title": "Nuclear M&A deals total USD10.3 billion in first nine months of 2026",
-      "summary": "Deals totalling USD10.3 billion were completed in the first nine months of 2026, with global nuclear mergers and acquisitions well placed to beat 2025's full year USD11.2 billion, research by law firm White & Case LLP suggests.",
-      "url": "https://www.world-nuclear-news.org/articles/nuclear-manda-deals-total-10.3-billion-in-first-nine-months-of-2026",
-      "published_at": "2026-11-18T08:53:02Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "international",
-      "language": "en"
-    },
-    {
       "id": "179eca3e1315d7ac",
       "title": "IAEA Mission to United Republic of Tanzania Finds Commitment to Strengthening Nuclear Security",
       "summary": "",
@@ -3974,17 +4062,6 @@
       "source": "AtomInfo.Ru",
       "topic": "safety",
       "language": "ru"
-    },
-    {
-      "id": "7af4a1ffbd9fdca5",
-      "title": "Russian regulator considers licence for Zaporizhzhia unit 3",
-      "summary": "A Rostekhnadzor commission has begun work at the Zaporizhzhia Nuclear Power Plant to review material submitted in support of an operating licence application for unit 3.",
-      "url": "https://www.world-nuclear-news.org/articles/russian-regulator-considers-licence-for-zaporizhzhia-unit-3",
-      "published_at": "2026-11-18T04:39:36Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
     },
     {
       "id": "c9388649fac57706",
@@ -4018,39 +4095,6 @@
       "source": "Росэнергоатом",
       "topic": "international",
       "language": "ru"
-    },
-    {
-      "id": "789aa73f26d71c3f",
-      "title": "Bangladesh's Rooppur 1 supplies country's first nuclear energy",
-      "summary": "Rooppur 1, Bangladesh's first nuclear power plant unit, has been connected to the country's grid and supplied its first electricity.",
-      "url": "https://www.world-nuclear-news.org/articles/bangladeshs-rooppur-1-nuclear-supplies-countrys-first-nuclear-energy",
-      "published_at": "2026-11-17T12:38:17Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "international",
-      "language": "en"
-    },
-    {
-      "id": "0febc287eaee4fa0",
-      "title": "Urenco, Blykalla sign HALEU deal",
-      "summary": "An agreement between Swedish advanced reactor developer Blykalla and uranium enrichment company Urenco to provide enrichment for the fuel for Blykalla's first US unit is the world's first HALEU enrichment contract for a commercial lead-cooled reactor.",
-      "url": "https://www.world-nuclear-news.org/articles/urenco-blykalla-sign-haleu-deal",
-      "published_at": "2026-11-17T12:28:53Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
-    },
-    {
-      "id": "82600a581cf85811",
-      "title": "IAEA sees commitment to safety at Kansai's Mihama unit 3",
-      "summary": "An International Atomic Energy Agency team of experts has completed a review of long-term operational safety of unit 3 of Kansai Electric Power Company's Mihama nuclear power plant in Japan, which reviewed the plant's response to recommendations and suggestions made during a mission in 2024.",
-      "url": "https://www.world-nuclear-news.org/articles/iaea-sees-commitment-to-safety-at-kansais-mihama-unit-3",
-      "published_at": "2026-11-17T11:59:34Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en"
     },
     {
       "id": "5ad3d3e8781399e0",
@@ -4204,28 +4248,6 @@
       "source_id": "atominfo",
       "source": "AtomInfo.Ru",
       "topic": "construction",
-      "language": "ru"
-    },
-    {
-      "id": "689a287fab3d02e5",
-      "title": "ASNR ввела в эксплуатацию исследовательские установки для изучения пассивных систем охлаждения на площадке Кадараш",
-      "summary": "Регулятор Франции в области ядерной безопасности и радиационной защиты (ASNR) ввёл в эксплуатацию новые исследовательские объекты на площадке Cadarache (Кадараш) в рамках проекта PASTIS (Passive Systems Thermalhydraulic Investigations for Safety) .",
-      "url": "http://atominfo.ru/newsz10/a0169.htm",
-      "published_at": "2026-11-13T18:08:37Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "construction",
-      "language": "ru"
-    },
-    {
-      "id": "abeefba07959250c",
-      "title": "Южная Корея и Турция - о сотрудничестве",
-      "summary": "Предлагаем вниманию читателей краткий перевод статьи, опубликованной в издании Korea Times.",
-      "url": "http://atominfo.ru/newsz10/a0168.htm",
-      "published_at": "2026-11-13T17:36:07Z",
-      "source_id": "atominfo",
-      "source": "AtomInfo.Ru",
-      "topic": "international",
       "language": "ru"
     },
     {
