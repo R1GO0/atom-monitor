@@ -10,6 +10,7 @@ on:
     branches: [main]
 
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -25,6 +26,8 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    env:
+      PAGES_ARTIFACT: github-pages-${{ github.run_attempt }}
     steps:
       - name: Получить сайт
         uses: actions/checkout@v4
@@ -33,7 +36,21 @@ jobs:
       - name: Подготовить файлы сайта
         uses: actions/upload-pages-artifact@v3
         with:
+          name: ${{ env.PAGES_ARTIFACT }}
           path: .
+      - name: Дождаться доступности пакета публикации
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for delay in 1 2 4 8 15; do
+            if [ "$(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" -f name="$PAGES_ARTIFACT" --jq '.total_count')" = 1 ]; then
+              exit 0
+            fi
+            sleep "$delay"
+          done
+          gh api -X GET "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" -f name="$PAGES_ARTIFACT" --jq '.total_count' | grep -qx 1
       - name: Опубликовать сайт
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT }}
