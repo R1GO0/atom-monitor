@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:04:31Z",
+  "generated_at": "2026-12-12T09:33:27Z",
   "topics": {
     "construction": "Строительство",
     "advanced": "ММР и передовые реакторы",
@@ -170,7 +170,7 @@
       "article_count": 0
     },
     {
-      "status": "empty",
+      "status": "unavailable",
       "error": "",
       "id": "ceec",
       "name": "Energy China",
@@ -212,7 +212,7 @@
       "name": "IAEA",
       "site": "https://www.iaea.org",
       "group": "regulators",
-      "article_count": 32
+      "article_count": 33
     },
     {
       "status": "unavailable",
@@ -233,8 +233,8 @@
       "article_count": 9
     },
     {
-      "status": "updated",
-      "error": "",
+      "status": "cached",
+      "error": "Remote end closed connection without response",
       "id": "atomic-energy",
       "name": "Атомная энергия 2.0",
       "site": "https://www.atomic-energy.ru",
@@ -242,13 +242,13 @@
       "article_count": 49
     },
     {
-      "status": "cached",
-      "error": "<urlopen error timed out>",
+      "status": "updated",
+      "error": "",
       "id": "atominfo",
       "name": "AtomInfo.Ru",
       "site": "http://atominfo.ru",
       "group": "industry",
-      "article_count": 73
+      "article_count": 74
     },
     {
       "status": "updated",
@@ -260,13 +260,13 @@
       "article_count": 2
     },
     {
-      "status": "cached",
+      "status": "updated",
       "error": "",
       "id": "energyland",
       "name": "Energyland.info",
       "site": "https://energyland.info",
       "group": "industry",
-      "article_count": 7
+      "article_count": 10
     },
     {
       "status": "unavailable",
@@ -302,7 +302,7 @@
       "name": "NucNet",
       "site": "https://www.nucnet.org",
       "group": "industry",
-      "article_count": 47
+      "article_count": 46
     },
     {
       "status": "unavailable",
@@ -320,7 +320,7 @@
       "name": "Nuclear News Network",
       "site": "https://www.nuclearnewsnetwork.com",
       "group": "industry",
-      "article_count": 29
+      "article_count": 30
     },
     {
       "status": "empty",
@@ -356,7 +356,7 @@
       "name": "ANS Nuclear Newswire",
       "site": "https://www.ans.org",
       "group": "science",
-      "article_count": 40
+      "article_count": 44
     },
     {
       "status": "updated",
@@ -406,6 +406,226 @@
   ],
   "articles": [
     {
+      "id": "f6da037128fcf030",
+      "title": "Kozloduy partners extend design work for two AP1000s",
+      "summary": "Kozloduy NPP-New Build, Westinghouse and Hyundai extended engineering work for two planned AP1000 units, adding site-specific design and turbine-island studies.",
+      "url": "https://www.nuclearnewsnetwork.com/news/kozloduy-ap1000-site-specific-design-contract",
+      "published_at": "2026-12-12T09:20:00Z",
+      "source_id": "nnn",
+      "source": "Nuclear News Network",
+      "source_category": "",
+      "author": "",
+      "language": "en",
+      "topic": "technology",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "AP1000",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
+    },
+    {
+      "id": "bb11647e2b0ea776",
+      "title": "What the mines left behind: Understanding the past to protect the future",
+      "summary": "You’re standing in the desert somewhere in southwest Colorado. All around you are canyons of red rock, dotted with silver-green sagebrush. The sky is unfathomably blue. The distinct quavering caw of a pinyon jay echoes in the background. Ahead of you is an old uranium mine, abandoned decades ago, and you’re there to conduct a verification and validation (V&V) process as part of the Department of Energy Office of Legacy Management’s Defense-Related Uranium Mines (DRUM) program.",
+      "url": "https://www.ans.org/news/2026-12-11/article-8605/what-the-mines-left-behind-understanding-the-past-to-protect-the-future/",
+      "published_at": "2026-12-11T22:54:13Z",
+      "source_id": "ans",
+      "source": "ANS Nuclear Newswire",
+      "source_category": "News",
+      "author": "Guest Contributor",
+      "language": "en",
+      "publisher_links": [],
+      "topic": "fuel",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
+    },
+    {
+      "id": "2cd320e8e2eb026b",
+      "title": "Ukraine signs MOU with German mining company Hades",
+      "summary": "Ukraine’s state-owned Eastern Mining and Processing Plant (SkhidGZK) has entered into a memorandum of understanding with Hades Resources to develop and extract uranium from Ukraine’s reserves. Although Hades has been developing proprietary laser drilling technology—called ISL Cerberus—for extracting critical minerals, the company intends to use in situ recovery (ISR) initially to mine uranium from sandstone deposits in Ukraine and then to implement the Cerberus drilling technology at Ukrainian sites at a later date.",
+      "url": "https://www.ans.org/news/2026-12-11/article-8659/ukraine-signs-mou-with-german-mining-company-hades/",
+      "published_at": "2026-12-11T20:52:11Z",
+      "source_id": "ans",
+      "source": "ANS Nuclear Newswire",
+      "source_category": "News",
+      "author": "Nuclear News Staff",
+      "language": "en",
+      "publisher_links": [],
+      "topic": "fuel",
+      "regions": [
+        "europe"
+      ],
+      "countries": [
+        "Украина",
+        "Германия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
+    },
+    {
+      "id": "5ad4f259cdd96917",
+      "title": "Nuclearelectrica cuts ties with NuScale for Romanian reactor project",
+      "summary": "Romanian nuclear plant operator SN Nuclearelectrica S.A. (SNN) said its small modular reactor project at the site of a former coal-fired plant in Doicești will continue with American technology and American partners. However, it won’t proceed with original partner NuScale after the state-owned utility said NuScale failed to meet “essential conditions agreed upon for the project’s implementation.” The planned construction of a VOYGR-6 power plant at Doicești comprising six 77-MWe NuScale Power Modules (NPMs) generating a total of 462 MWe received…",
+      "url": "https://www.ans.org/news/2026-12-11/article-8658/nuclearelectrica-cuts-ties-with-nuscale-for-romanian-reactor-project/",
+      "published_at": "2026-12-11T20:03:45Z",
+      "source_id": "ans",
+      "source": "ANS Nuclear Newswire",
+      "source_category": "News",
+      "author": "Nuclear News Staff",
+      "language": "en",
+      "publisher_links": [],
+      "topic": "reactors",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 4,
+      "priority": "normal",
+      "technical": [
+        "462 MWe"
+      ],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
+    },
+    {
+      "id": "5c79c6ad9bef78eb",
+      "title": "Supplier Showcase: BCP talks human factors engineering",
+      "summary": "The American Nuclear Society recently hosted a Supplier Showcase webinar, “Beyond Compliance: Applying Human Factors Engineering to Modernization, Licensing, and New Nuclear Projects,” in collaboration with BCP Engineers and Consultants.",
+      "url": "https://www.ans.org/news/2026-12-11/article-8657/supplier-showcase-bcp-talks-human-factors-engineering/",
+      "published_at": "2026-12-11T17:53:23Z",
+      "source_id": "ans",
+      "source": "ANS Nuclear Newswire",
+      "source_category": "News",
+      "author": "ANS News Staff",
+      "language": "en",
+      "publisher_links": [],
+      "topic": "safety",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 1,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
+    },
+    {
+      "id": "770271169c8c9225",
+      "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
+      "summary": "",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
+      "published_at": "2026-12-11T16:30:00Z",
+      "source_id": "iaea",
+      "source": "IAEA",
+      "source_category": "",
+      "author": "",
+      "language": "en",
+      "image_urls": [
+        "http://www.iaea.org/sites/default/files/styles/width_555px_6_units_16_9/public/2026-12/russianflag1140x640a.jpg?itok=6iQJAhIE"
+      ],
+      "topic": "safety",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": true,
+      "cites_publisher": false,
+      "image_path": "data/images/1919c084eee7134d0d1a35b9.webp"
+    },
+    {
+      "id": "0c77d8b360d46618",
+      "title": "Preferred location for new Dutch nuclear power plants named",
+      "summary": "The Dutch cabinet has informed parliament that the seaport town of Terneuzen in the province of Zeeland is the preferred location for the potential construction of two new nuclear power plants in the Netherlands.",
+      "url": "https://www.world-nuclear-news.org/articles/preferred-location-for-new-dutch-nuclear-power-plants-named",
+      "published_at": "2026-12-11T16:27:31Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "source_category": "",
+      "author": "",
+      "language": "en",
+      "publisher_links": [],
+      "image_urls": [
+        "https://world-nuclear-news.org/images/articles/Terneuzen_95965.jpg"
+      ],
+      "topic": "technology",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 1,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false,
+      "image_path": "data/images/269b8647b3e978776fe3eb05.webp"
+    },
+    {
       "id": "f020f08f1327bded",
       "title": "✅ В «Росатоме» изготовили топливо для атомного ледокола следующего поколения «Россия»",
       "summary": "✅ «Росатом» приступил к подготовке площадки строительства Приморской АЭС ✅ На стройке третьего блока Ленинградской АЭС-2 установили третий ярус внутренней защитной оболочки здания реактора ✅ Глава «Росатома» Алексей Лихачёв обсудил с премьер-министром Казахстана Олжасом Бектеновым сооружение АЭС «Балхаш» ✅ Президент России Владимир Путин в ходе прямой линии рассказал о проекте АЭС «Аккую» 👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #дайджест #АтомнаяНеделя",
@@ -438,6 +658,45 @@
       "cites_publisher": false
     },
     {
+      "id": "f02cbd8b6c8e0562",
+      "title": "Dukovany project remains on schedule, say ministers",
+      "summary": "The South Korean and Czech ministers of trade have insisted that the new nuclear project at Dukovany remains on schedule, despite the need to select a new construction contractor.",
+      "url": "https://www.world-nuclear-news.org/articles/dukovany-project-remains-on-schedule-say-ministers",
+      "published_at": "2026-12-11T13:48:20Z",
+      "source_id": "world-nuclear-news",
+      "source": "World Nuclear News",
+      "source_category": "",
+      "author": "",
+      "language": "en",
+      "publisher_links": [],
+      "image_urls": [
+        "https://world-nuclear-news.org/images/articles/czech_skorea_730_92188.jpg"
+      ],
+      "topic": "economy",
+      "regions": [
+        "asia",
+        "europe"
+      ],
+      "countries": [
+        "Южная Корея",
+        "Чехия"
+      ],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false,
+      "image_path": "data/images/679b3df4bdcd111a9dfd9b0e.webp"
+    },
+    {
       "id": "3523c98a794dc43c",
       "title": "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
       "summary": "",
@@ -451,6 +710,7 @@
       "image_urls": [
         "http://www.iaea.org/sites/default/files/styles/width_555px_6_units_16_9/public/2026-12/img_20261204_093640_1.jpg?itok=ONGbjSIa"
       ],
+      "image_path": "data/images/c898af185ceb3239de4d1651.webp",
       "topic": "technology",
       "regions": [
         "asia"
@@ -470,8 +730,7 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false,
-      "image_path": "data/images/c898af185ceb3239de4d1651.webp"
+      "cites_publisher": false
     },
     {
       "id": "604ade7d53ddf846",
@@ -554,6 +813,7 @@
       "image_urls": [
         "https://world-nuclear-news.org/images/articles/Lufeng5hottests(CGN)_51942.jpg"
       ],
+      "image_path": "data/images/173350f569d27123906b16ec.webp",
       "topic": "construction",
       "regions": [
         "asia"
@@ -575,8 +835,7 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false,
-      "image_path": "data/images/173350f569d27123906b16ec.webp"
+      "cites_publisher": false
     },
     {
       "id": "cc2e007c7f8e3d95",
@@ -610,6 +869,41 @@
       "primary": false,
       "cites_publisher": false,
       "image_path": "data/images/651185df7fd7df3b91283372.webp"
+    },
+    {
+      "id": "2acfeacd88b72291",
+      "title": "Из порта Певек по Севморпути ушел последний в 2026 году караван на запад",
+      "summary": "Универсальный атомный ледокол «Сибирь» ФГУП «Атомфлот» (предприятие госкорпорации «Росатом») начал проводку двух судов из порта Певек в западном направлении. Атомоход следует в Восточно-Сибирское море, где в районе безопасного дрейфа его ожидают еще четыре судна.",
+      "url": "https://energyland.info/analitic-show-290292",
+      "published_at": "2026-12-11T11:25:58Z",
+      "source_id": "energyland",
+      "source": "Energyland.info",
+      "source_category": "Отрасли ТЭК",
+      "author": "",
+      "language": "ru",
+      "image_urls": [
+        "https://energyland.info/img/news/122026/tn2_ccda17cdc287048afcae789e500dc404.JPG"
+      ],
+      "publisher_links": [],
+      "topic": "technology",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [
+        "в 2026"
+      ],
+      "primary": false,
+      "cites_publisher": false,
+      "image_path": "data/images/91976e166c7460f85e091003.webp"
     },
     {
       "id": "8c7611e1a60a2fd8",
@@ -678,51 +972,54 @@
       "cites_publisher": false
     },
     {
-      "id": "04e0ce789581a4f7",
-      "title": "«Росатом» поставил на строящуюся АЭС первую партию интеллектуальных низковольтных комплектных устройств",
-      "summary": "",
-      "url": "https://atommedia.online/press-releases/rosatom-postavil-na-stroyashchuyusya-aes-pervuyu-partiyu-intellektualnykh-nizkovoltnykh-komplektnykh/",
-      "published_at": "2026-12-11T00:00:00Z",
-      "source_id": "atom-media",
-      "source": "Атом Медиа",
-      "source_category": "",
+      "id": "a18d4901f3859e75",
+      "title": "Сотрудник Кольской АЭС признан лучшим наставником России",
+      "summary": "Начальник смены службы технологического управления Кольской АЭС Дмитрий Телелеков одержал победу в номинации «Лучший наставник» II Национальной премии «Человек труда». Торжественная церемония награждения состоялась в Москве.",
+      "url": "https://energyland.info/analitic-show-290288",
+      "published_at": "2026-12-11T08:20:16Z",
+      "source_id": "energyland",
+      "source": "Energyland.info",
+      "source_category": "Отрасли ТЭК",
       "author": "",
       "language": "ru",
       "image_urls": [
-        "https://atommedia.online/upload/iblock/c1f/i80z3gd9608bwf479xsuu1n49afkey4o/NKU-orisovka-v-vektore_01.jpg"
+        "https://energyland.info/img/news/122026/tn2_e5df11b07f412febb7d4af111fcba307.JPG"
       ],
+      "publisher_links": [],
       "topic": "technology",
-      "regions": [],
-      "countries": [],
-      "project": "",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "project": "Кольская АЭС",
       "unit": "",
       "reactor": "",
       "stage": "",
       "tracker_stage": "",
       "companies": [],
-      "score": 1,
+      "score": 2,
       "priority": "normal",
       "technical": [],
       "costs": [],
       "deadlines": [],
       "primary": false,
       "cites_publisher": false,
-      "image_path": "data/images/29238bbdd005ee365f304e08.webp"
+      "image_path": "data/images/f1ab2f8601afc4a87b763bc4.webp"
     },
     {
-      "id": "196126382f93eff6",
-      "title": "В МГУ прошел «День новой атомной энергетики»",
-      "summary": "",
-      "url": "https://atommedia.online/press-releases/v-mgu-proshel-den-novoy-atomnoy-energetiki/",
-      "published_at": "2026-12-11T00:00:00Z",
-      "source_id": "atom-media",
-      "source": "Атом Медиа",
+      "id": "4ce27773db1deef0",
+      "title": "Росатом приступил к подготовке строительной базы будущей Приморской АЭС",
+      "summary": "Росатом приступил к подготовке строительной базы будущей Приморской АЭС, сообщил телеграм-канал \"Росэнергоатома\".",
+      "url": "http://atominfo.ru/newsz10/a0266.htm",
+      "published_at": "2026-12-11T05:09:43Z",
+      "source_id": "atominfo",
+      "source": "AtomInfo.Ru",
       "source_category": "",
       "author": "",
       "language": "ru",
-      "image_urls": [
-        "https://atommedia.online/upload/iblock/e16/cfo1t1jovi9gx5zelxgdh212pnm7t4t9/photo_2026_12_10_19_44_48.jpg"
-      ],
+      "publisher_links": [],
       "topic": "technology",
       "regions": [],
       "countries": [],
@@ -738,8 +1035,108 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
+      "cites_publisher": false
+    },
+    {
+      "id": "0b882298efeaee36",
+      "title": "Кольская АЭС выработала 500-миллиардный киловатт-час",
+      "summary": "Директор заполярной атомной электростанции Василий Омельчук подвёл итоги 2026 года и рассказал о перспективах Кольской АЭС-2, водородном комплексе и загрузке мощностей.",
+      "url": "https://energyland.info/analitic-show-290267",
+      "published_at": "2026-12-11T03:39:20Z",
+      "source_id": "energyland",
+      "source": "Energyland.info",
+      "source_category": "Отрасли ТЭК",
+      "author": "",
+      "language": "ru",
+      "image_urls": [
+        "https://energyland.info/img/news/122026/tn2_da28791dcd88ca232d2c5ff82c431577.jpg"
+      ],
+      "publisher_links": [],
+      "topic": "technology",
+      "regions": [
+        "russia-cis"
+      ],
+      "countries": [
+        "Россия"
+      ],
+      "project": "Кольская АЭС",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
       "cites_publisher": false,
-      "image_path": "data/images/a3468a0243ffe4aec6951911.webp"
+      "image_path": "data/images/4b3846b6089f8ac3d481cc98.webp"
+    },
+    {
+      "id": "04e0ce789581a4f7",
+      "title": "«Росатом» поставил на строящуюся АЭС первую партию интеллектуальных низковольтных комплектных устройств",
+      "summary": "",
+      "url": "https://atommedia.online/press-releases/rosatom-postavil-na-stroyashchuyusya-aes-pervuyu-partiyu-intellektualnykh-nizkovoltnykh-komplektnykh/",
+      "published_at": "2026-12-11T00:00:00Z",
+      "source_id": "atom-media",
+      "source": "Атом Медиа",
+      "source_category": "",
+      "author": "",
+      "language": "ru",
+      "image_urls": [
+        "https://atommedia.online/upload/iblock/c1f/i80z3gd9608bwf479xsuu1n49afkey4o/NKU-orisovka-v-vektore_01.jpg"
+      ],
+      "image_path": "data/images/29238bbdd005ee365f304e08.webp",
+      "topic": "technology",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 1,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
+    },
+    {
+      "id": "196126382f93eff6",
+      "title": "В МГУ прошел «День новой атомной энергетики»",
+      "summary": "",
+      "url": "https://atommedia.online/press-releases/v-mgu-proshel-den-novoy-atomnoy-energetiki/",
+      "published_at": "2026-12-11T00:00:00Z",
+      "source_id": "atom-media",
+      "source": "Атом Медиа",
+      "source_category": "",
+      "author": "",
+      "language": "ru",
+      "image_urls": [
+        "https://atommedia.online/upload/iblock/e16/cfo1t1jovi9gx5zelxgdh212pnm7t4t9/photo_2026_12_10_19_44_48.jpg"
+      ],
+      "image_path": "data/images/a3468a0243ffe4aec6951911.webp",
+      "topic": "technology",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
     },
     {
       "id": "bdbc982033f41b64",
@@ -756,6 +1153,7 @@
         "https://www.secnrs.ru/upload/iblock/c2c/w2bbt3c9n50u94fkhdk57t5jakzb4cjh/Cov_RB-026-26.jpg"
       ],
       "publisher_links": [],
+      "image_path": "data/images/ed0bef6696cc9f5a7177cfac.webp",
       "topic": "back_end",
       "regions": [],
       "countries": [],
@@ -773,8 +1171,7 @@
         "декабря 2026"
       ],
       "primary": false,
-      "cites_publisher": false,
-      "image_path": "data/images/ed0bef6696cc9f5a7177cfac.webp"
+      "cites_publisher": false
     },
     {
       "id": "99942efd645edeab",
@@ -1105,10 +1502,10 @@
       "author": "",
       "language": "en",
       "publisher_links": [],
+      "image_path": "data/images/6ada90e620f90abdf672dcb2.webp",
       "image_urls": [
         "https://world-nuclear-news.org/images/articles/Olkiluoto-3-EPR-2023-(TVO)_71136.jpg"
       ],
-      "image_path": "data/images/6ada90e620f90abdf672dcb2.webp",
       "topic": "economy",
       "regions": [
         "europe"
@@ -1351,10 +1748,10 @@
       "author": "",
       "language": "en",
       "publisher_links": [],
+      "image_path": "data/images/aeec9e0ec3d23e44e727bb9b.webp",
       "image_urls": [
         "https://world-nuclear-news.org/images/articles/kazakhPM_RosatomDG_730_17235.jpg"
       ],
-      "image_path": "data/images/aeec9e0ec3d23e44e727bb9b.webp",
       "topic": "construction",
       "regions": [
         "russia-cis"
@@ -2237,7 +2634,7 @@
       "author": "",
       "language": "ru",
       "image_urls": [
-        "https://cdn4.telesco.pe/file/NCX5IxDm_7JdcvDQLW4XVa_Jev4fO-jQ5SV6TARIXwoX0fyGGldEMcEKknl9wkcdDbx_Z0AdYhoneYngmULOCvLmltWRhQ3788KpEVelqfz0yN4YLazoAbUhmW9_oZut8_sQS1_dRWb4DRyhXg8Pg3d15bXBr_RJqredYfnDd7gM-C50ngF6Y9zhnWaDvp-MduAXeSqEyJc1dIz6wgEnF-Lg-vxrQG44WCsDqUGXLgp_qtpmF4Y65BlN-VBxlk9ZFzD6R5qRtiVdRhdTGOlBPK068eZ4Wbm6MXTp7JSLqvw4DEIVaQH3Nxf2Aw2tdsAHqBEtf6BtUiU3m2JP_5wp8g.jpg"
+        "https://cdn4.telesco.pe/file/M72-rUIZm48CLbo7XudnkpIx4QPiNj-VzwF-UbjCv6OQ7B8tIjTMn0qXuOFZVoL6NoUSRzWiXQc4tt0Xnq9KuscNWxMKICGY3onYzX2Eafin2_ym05CjE2C1hUbU3EZK19NMB08yXWDAUQoUTZra9HnlIzbF6NlCWtA1vSyhUJ2IToy7edBkdx5vGSt9PfVEux6AKgPsCfTq1CUXRlUStW4On9fCWmItscn_tlxqNLBKGO33d6BPN26dhskrs1ZzNuG-90fZOndi5cL1FK3XSDf0fF5CJ1t3e9bgJJss-ND1c-afuV6HeanVwm-A7bWGfb7can82zEyWH9oxhmgNeQ.jpg"
       ],
       "image_path": "data/images/566a750fef45fb7cb26e5d62.webp",
       "topic": "reactors",
@@ -14502,68 +14899,6 @@
       "cites_publisher": false
     },
     {
-      "id": "f365a8bb0dbd1567",
-      "title": "Rosatom eyes 2027 for Uzbek large reactor construction",
-      "summary": "Rosatom plans to launch construction of the large-scale nuclear units at the planned power plant in Uzbekistan in 2027, CEO Alexey Likhachev has said during a visit to the construction site.",
-      "url": "https://www.world-nuclear-news.org/articles/rosatom-eyes-2027-for-uzbek-reactor-construction",
-      "published_at": "2026-10-23T11:59:44Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "reactors",
-      "language": "en",
-      "regions": [
-        "russia-cis"
-      ],
-      "countries": [
-        "Узбекистан"
-      ],
-      "project": "",
-      "unit": "",
-      "reactor": "",
-      "stage": "",
-      "tracker_stage": "",
-      "companies": [],
-      "score": 3,
-      "priority": "normal",
-      "technical": [],
-      "costs": [],
-      "deadlines": [
-        "in 2027"
-      ],
-      "primary": false,
-      "cites_publisher": false
-    },
-    {
-      "id": "37285b48386510d1",
-      "title": "Slovenia's deep borehole disposal options studied",
-      "summary": "The US firm Deep Isolation has conducted a cost assessment for Slovenia's radioactive waste agency which has concluded it would be more economic for used fuel from the TRIGA II research reactor and from the Krško Nuclear Power Plant to be placed in the same disposal facility deep underground.",
-      "url": "https://www.world-nuclear-news.org/articles/slovenias-deep-borehole-disposal-options-studied",
-      "published_at": "2026-10-23T11:06:07Z",
-      "source_id": "world-nuclear-news",
-      "source": "World Nuclear News",
-      "topic": "back_end",
-      "language": "en",
-      "regions": [
-        "americas"
-      ],
-      "countries": [
-        "США"
-      ],
-      "project": "",
-      "unit": "",
-      "reactor": "",
-      "stage": "",
-      "tracker_stage": "",
-      "companies": [],
-      "score": 0,
-      "priority": "normal",
-      "technical": [],
-      "costs": [],
-      "deadlines": [],
-      "primary": false,
-      "cites_publisher": false
-    },
-    {
       "id": "648726f508bedc08",
       "title": "На российских АЭС тестируют отечественную систему предиктивной аналитики",
       "summary": "На Нововоронежской АЭС-2, Ленинградской АЭС-2 и Белоярской АЭС началась опытная эксплуатация новой системы прогнозирования состояния оборудования. Решение реализовано на базе отечественной цифровой платформы «АтомМайнд», разработанной Топливным дивизионом «Росатома». Система в режиме реального времени анализирует технологические параметры оборудования, обнаруживает и фиксирует любые изменения в них, определяет причину этих изменений, прогнозирует развитие ситуации и отправляет соответствующее уведомление специалисту.",
@@ -15455,38 +15790,6 @@
         "October 2023"
       ],
       "primary": true,
-      "cites_publisher": false
-    },
-    {
-      "id": "be2306590c5775e8",
-      "title": "Bangladesh’s Rooppur-1 Nuclear Plant Achieves First Criticality",
-      "summary": "Unit 1 at the Rooppur nuclear power station being built by Russia in Bangladesh has achieved criticality with grid connection expected by the end of November. The 1,080-MW VVER V-523 pressurised water reactor unit, construction of which began in 2017, achieved first criticality at 15:34 on 11 October. First criticality is the milestone moment when a nuclear reactor achieves a self-sustaining, controlled chain reaction for the very first time. Rooppur, Bangladesh’s most expensive infrastructure facility, has considerable backing from Russia.",
-      "url": "https://www.nucnet.org/news/bangladesh-s-rooppur-1-nuclear-plant-achieves-first-criticality-10-1-2026",
-      "published_at": "2026-10-13T07:32:21Z",
-      "source_id": "nucnet",
-      "source": "NucNet",
-      "topic": "construction",
-      "language": "en",
-      "regions": [
-        "asia"
-      ],
-      "countries": [
-        "Бангладеш"
-      ],
-      "project": "Руппур",
-      "unit": "1",
-      "reactor": "ВВЭР-1200",
-      "stage": "criticality",
-      "tracker_stage": "criticality",
-      "companies": [],
-      "score": 5,
-      "priority": "normal",
-      "technical": [],
-      "costs": [],
-      "deadlines": [
-        "in 2017"
-      ],
-      "primary": false,
       "cites_publisher": false
     }
   ],
