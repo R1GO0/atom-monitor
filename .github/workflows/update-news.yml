@@ -1,17 +1,6 @@
 name: Обновить новостную ленту
 
 on:
-  schedule:
-    - cron: "17 */6 * * *"
-  push:
-    branches: [main]
-    paths:
-      - .github/workflows/update-news.yml
-      - collector.py
-      - news_analysis.py
-      - news_images.py
-      - requirements.txt
-      - sources.py
   workflow_dispatch:
 
 permissions:
