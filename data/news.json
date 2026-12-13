@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:33:27Z",
+  "generated_at": "2026-12-13T04:24:48Z",
   "topics": {
     "construction": "Строительство",
     "advanced": "ММР и передовые реакторы",
@@ -197,8 +197,8 @@
       "article_count": 1
     },
     {
-      "status": "updated",
-      "error": "",
+      "status": "cached",
+      "error": "HTTP Error 403: Forbidden",
       "id": "nrc",
       "name": "NRC",
       "site": "https://www.nrc.gov",
@@ -212,7 +212,7 @@
       "name": "IAEA",
       "site": "https://www.iaea.org",
       "group": "regulators",
-      "article_count": 33
+      "article_count": 32
     },
     {
       "status": "unavailable",
@@ -233,13 +233,13 @@
       "article_count": 9
     },
     {
-      "status": "cached",
-      "error": "Remote end closed connection without response",
+      "status": "updated",
+      "error": "",
       "id": "atomic-energy",
       "name": "Атомная энергия 2.0",
       "site": "https://www.atomic-energy.ru",
       "group": "industry",
-      "article_count": 49
+      "article_count": 53
     },
     {
       "status": "updated",
@@ -320,7 +320,7 @@
       "name": "Nuclear News Network",
       "site": "https://www.nuclearnewsnetwork.com",
       "group": "industry",
-      "article_count": 30
+      "article_count": 31
     },
     {
       "status": "empty",
@@ -383,7 +383,7 @@
       "name": "Росатом",
       "site": "https://rosatom.ru",
       "group": "companies",
-      "article_count": 67
+      "article_count": 68
     },
     {
       "status": "updated",
@@ -405,6 +405,72 @@
     }
   ],
   "articles": [
+    {
+      "id": "0be99d9d620a6198",
+      "title": "The 8 nuclear stories that mattered this week",
+      "summary": "From Bulgaria’s AP1000 engineering advance to a Duane Arnold restart review and Zaporizhzhia’s grid return, these eight NNN reports shaped the nuclear week.",
+      "url": "https://www.nuclearnewsnetwork.com/news/weekly-roundup-2026-50",
+      "published_at": "2026-12-12T12:00:00Z",
+      "source_id": "nnn",
+      "source": "Nuclear News Network",
+      "source_category": "",
+      "author": "",
+      "language": "en",
+      "topic": "technology",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "AP1000",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 2,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
+    },
+    {
+      "id": "045e75cda29c3538",
+      "title": "Работы по устройству фундамента турбоагрегата на четвёртом энергоблоке АЭС «Аккую». Эта массивная железобетонная конструкция принимает на себя вес турбины и генератора.",
+      "summary": "👌 Подписывайтесь на «Росатом» | Оставляйте «бусты» #фото #АЭСАккую",
+      "url": "https://t.me/rosatomru/7652",
+      "published_at": "2026-12-12T11:09:40Z",
+      "source_id": "rosatom",
+      "source": "Росатом",
+      "source_category": "",
+      "author": "",
+      "language": "ru",
+      "image_urls": [
+        "https://cdn4.telesco.pe/file/kpn78U2rysTSLAVJOB59ZsiMWVeryj7aIm9cEjeCeeumGhrtm5HRSfrWVkbfxHfGAM8srHxn51xLUOwdjZ_N0iN5FeicRIk-CiY_KDOE2vLowfHeOI9JoqwLIzvTUkVwenGRMf7TbdpVIB70DJ9FYdeQOFrWOWfC0Jl2V2cywoT_JJR54GfUOcqe--7mrXGFHTy1bE9ASXlvQl5Y_PbpZz53cllkRCrZCRWT8yKSNE_g6zVMCrcTEoeI8kq_WO0ja0PxCPG-XTSdXfGJLd7nkax0szBqrjGUfE3pp9SrEl1F23IeXeZtUM3myDbqNyiPzRQw-TiMn9YtqtunQHKOrA.jpg",
+        "https://cdn4.telesco.pe/file/bpeD1Hl8k4A3iK65nGkVhvoXE6Qg3eNa_BShj7Xfo3ZAsEBVq8qD-Zr86PwJ0PXIqpOVoP6aap6rUmy8bCbBd-tAf5qGR2ag2HraaGN62-_w5UMHB0ZDjKc4gbhp2ZXsLYrVRpA_1m0qfw37GxfSskxUd6uw_rN_1-YEJhy0EMJPq66BkfZT3qIdpjIfW1pgaL10Z9klSM39n5K1juG5YLGLWQRzQRllYxlVTUvaMlF55bSS4tZLrRFfZzltBFFw7z_tD_FxNrBap373Pni0YBFFaOIMJF750JwTo2vRIcCAVX_Zg1kVZM0UCMW9RZhhHgbms9QpbS7ZyU0u2WzS3g.jpg",
+        "https://cdn4.telesco.pe/file/QEMuSnlRkr8LA4YwHbacSORZX3c8l3ckpMRZ9H1LVivI29lCn5HmyKIRsHYcoV7faZt3SP7cw1_CHzzThGowFLtF-pGd68mDTLDUlFiAWD2_-WUY0UuUmk4Q9NQq9Tp9omAbPRAjwiqd_IAHQNPvYUEqWjzT5zJ4QrN3Pu7t_sPDo9xYk_OJsbKVA3IX7dLMvDYNp2tm1z5jqyJFo0BtVSLclD_jYbgCCNZNM0ZXjRHYWf9EgIIs-rHv3nH2iRWz7Hp0qkdUD1eyW_QKj42LiTWlHJFjqpQr359EWZA-MsMWGhfFU3E4JeU4FJv5ZpnPtbIVdvvcPFv0V42jHeZBvw.jpg"
+      ],
+      "topic": "reactors",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Турция"
+      ],
+      "project": "Аккую",
+      "unit": "4",
+      "reactor": "ВВЭР-1200",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 3,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false,
+      "image_path": "data/images/42c2c9fb61e5a57d67d04ebe.webp"
+    },
     {
       "id": "f6da037128fcf030",
       "title": "Kozloduy partners extend design work for two AP1000s",
@@ -528,6 +594,43 @@
       "cites_publisher": false
     },
     {
+      "id": "2eefcab608018173",
+      "title": "«Росатом» в декабре начнёт пусковые операции на первом энергоблоке ВВЭР-1200 АЭС «Аккую»",
+      "summary": "Генеральный директор «Росатома» Алексей Лихачев рассказал «СР» о подготовке к пусковым операциям на первом энергоблоке АЭС «Аккую» в Турции. Так он прокомментировал слова президента России Владимира…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/11/170706",
+      "published_at": "2026-12-11T17:59:45Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "source_category": "",
+      "author": "",
+      "language": "ru",
+      "image_urls": [
+        "https://www.atomic-energy.ru/files/images/2026/12/010.jpg"
+      ],
+      "publisher_links": [],
+      "topic": "reactors",
+      "regions": [
+        "asia"
+      ],
+      "countries": [
+        "Турция"
+      ],
+      "project": "Аккую",
+      "unit": "1",
+      "reactor": "ВВЭР-1200",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 3,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false,
+      "image_path": "data/images/b2df944191cbbde70d7ab123.webp"
+    },
+    {
       "id": "5c79c6ad9bef78eb",
       "title": "Supplier Showcase: BCP talks human factors engineering",
       "summary": "The American Nuclear Society recently hosted a Supplier Showcase webinar, “Beyond Compliance: Applying Human Factors Engineering to Modernization, Licensing, and New Nuclear Projects,” in collaboration with BCP Engineers and Consultants.",
@@ -570,6 +673,7 @@
       "image_urls": [
         "http://www.iaea.org/sites/default/files/styles/width_555px_6_units_16_9/public/2026-12/russianflag1140x640a.jpg?itok=6iQJAhIE"
       ],
+      "image_path": "data/images/1919c084eee7134d0d1a35b9.webp",
       "topic": "safety",
       "regions": [
         "russia-cis"
@@ -589,8 +693,7 @@
       "costs": [],
       "deadlines": [],
       "primary": true,
-      "cites_publisher": false,
-      "image_path": "data/images/1919c084eee7134d0d1a35b9.webp"
+      "cites_publisher": false
     },
     {
       "id": "0c77d8b360d46618",
@@ -607,6 +710,72 @@
       "image_urls": [
         "https://world-nuclear-news.org/images/articles/Terneuzen_95965.jpg"
       ],
+      "image_path": "data/images/269b8647b3e978776fe3eb05.webp",
+      "topic": "technology",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 1,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false
+    },
+    {
+      "id": "52acbb5d8580eec0",
+      "title": "Второй энергоблок ВВЭР-1000 Калининской АЭС за 40 лет выработал почти 288 млрд кВт·ч электроэнергии",
+      "summary": "11 декабря 1986 года энергоблок №2 Калининской АЭС (филиал АО «Концерн Росэнергоатом», входит в электроэнергетический дивизион госкорпорации «Росатом») с водо-водяным энергетическим реактором ВВЭР…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/11/170700",
+      "published_at": "2026-12-11T15:45:14Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "source_category": "",
+      "author": "",
+      "language": "ru",
+      "image_urls": [
+        "https://www.atomic-energy.ru/files/images/2026/12/foto_1-1.jpg"
+      ],
+      "publisher_links": [],
+      "topic": "reactors",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "2",
+      "reactor": "ВВЭР-1000",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 3,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false,
+      "image_path": "data/images/1db712da6fdca0d036577f1c.webp"
+    },
+    {
+      "id": "f4280b6979d9a346",
+      "title": "«РАСУ» Росатома поставило на строящуюся АЭС первую партию интеллектуальных низковольтных комплектных устройств",
+      "summary": "АО «Росатом Автоматизированные системы управления» (АО «РАСУ», дивизион «Автоматизированные системы управления и электротехника» госкорпорации «Росатом») создало низковольтные комплектные устройства…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/11/170698",
+      "published_at": "2026-12-11T15:34:31Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "source_category": "",
+      "author": "",
+      "language": "ru",
+      "image_urls": [
+        "https://www.atomic-energy.ru/files/images/2026/12/nku-orisovka-v-vektore-01.jpg"
+      ],
+      "publisher_links": [],
       "topic": "technology",
       "regions": [],
       "countries": [],
@@ -623,7 +792,40 @@
       "deadlines": [],
       "primary": false,
       "cites_publisher": false,
-      "image_path": "data/images/269b8647b3e978776fe3eb05.webp"
+      "image_path": "data/images/a06fa11b1cd6f90dafce6027.webp"
+    },
+    {
+      "id": "4482856b1b0e7bca",
+      "title": "«ИнтерПолярис» изготовил головной образец механического фильтра для судовых реакторов атомных ледоколов",
+      "summary": "«ИнтерПолярис» изготовил головной образец механического односекционного фильтра, предназначенного для эксплуатации в системах ядерной энергетической установки атомного ледокола. Фильтр относится к…",
+      "url": "https://www.atomic-energy.ru/news/2026/12/11/170695",
+      "published_at": "2026-12-11T15:03:51Z",
+      "source_id": "atomic-energy",
+      "source": "Атомная энергия 2.0",
+      "source_category": "",
+      "author": "",
+      "language": "ru",
+      "image_urls": [
+        "https://www.atomic-energy.ru/files/images/2026/12/mednyy-promyshlennyy-sosud-v-masterskoy.jpg"
+      ],
+      "publisher_links": [],
+      "topic": "reactors",
+      "regions": [],
+      "countries": [],
+      "project": "",
+      "unit": "",
+      "reactor": "",
+      "stage": "",
+      "tracker_stage": "",
+      "companies": [],
+      "score": 0,
+      "priority": "normal",
+      "technical": [],
+      "costs": [],
+      "deadlines": [],
+      "primary": false,
+      "cites_publisher": false,
+      "image_path": "data/images/f581b5ca31f08e5d4f95c55e.webp"
     },
     {
       "id": "f020f08f1327bded",
@@ -672,6 +874,7 @@
       "image_urls": [
         "https://world-nuclear-news.org/images/articles/czech_skorea_730_92188.jpg"
       ],
+      "image_path": "data/images/679b3df4bdcd111a9dfd9b0e.webp",
       "topic": "economy",
       "regions": [
         "asia",
@@ -693,8 +896,7 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false,
-      "image_path": "data/images/679b3df4bdcd111a9dfd9b0e.webp"
+      "cites_publisher": false
     },
     {
       "id": "3523c98a794dc43c",
@@ -885,6 +1087,7 @@
         "https://energyland.info/img/news/122026/tn2_ccda17cdc287048afcae789e500dc404.JPG"
       ],
       "publisher_links": [],
+      "image_path": "data/images/91976e166c7460f85e091003.webp",
       "topic": "technology",
       "regions": [],
       "countries": [],
@@ -902,8 +1105,7 @@
         "в 2026"
       ],
       "primary": false,
-      "cites_publisher": false,
-      "image_path": "data/images/91976e166c7460f85e091003.webp"
+      "cites_publisher": false
     },
     {
       "id": "8c7611e1a60a2fd8",
@@ -986,6 +1188,7 @@
         "https://energyland.info/img/news/122026/tn2_e5df11b07f412febb7d4af111fcba307.JPG"
       ],
       "publisher_links": [],
+      "image_path": "data/images/f1ab2f8601afc4a87b763bc4.webp",
       "topic": "technology",
       "regions": [
         "russia-cis"
@@ -1005,8 +1208,7 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false,
-      "image_path": "data/images/f1ab2f8601afc4a87b763bc4.webp"
+      "cites_publisher": false
     },
     {
       "id": "4ce27773db1deef0",
@@ -1052,6 +1254,7 @@
         "https://energyland.info/img/news/122026/tn2_da28791dcd88ca232d2c5ff82c431577.jpg"
       ],
       "publisher_links": [],
+      "image_path": "data/images/4b3846b6089f8ac3d481cc98.webp",
       "topic": "technology",
       "regions": [
         "russia-cis"
@@ -1071,8 +1274,7 @@
       "costs": [],
       "deadlines": [],
       "primary": false,
-      "cites_publisher": false,
-      "image_path": "data/images/4b3846b6089f8ac3d481cc98.webp"
+      "cites_publisher": false
     },
     {
       "id": "04e0ce789581a4f7",
@@ -1431,7 +1633,7 @@
       "author": "",
       "language": "ru",
       "image_urls": [
-        "https://cdn4.telesco.pe/file/Bh6Gbj89I8AebGsBs0CTDDA_gDwIykqUg-Z_mLTL2yZ0OkYirY0iIh3q6GO3HqTa9K851HZAFSVd_QzfaK7-8fLc7StSbl8reIBcPlGBL17zjG8BxdJus4Ad5E0FALGoNaeOaq_s4WN4RPttZAFDb9wXXAqzzBzMSCkN9K8GPByJdmcw7GFunlbzScrWdi-_5lQ-uZr-rNs7Mn3bb8xHkP8AyZJQHkDXh1f2gUMb542k6S2H7FwvPeE09xjUtpR6yFeNvauDuHahV7nyWWt1Yshq3KXaDtjaa6rF28sCj3zxblrZ9SJUm-V4Ojy4MxecBDvYZULdicDjCKs-NglDyA.jpg"
+        "https://cdn4.telesco.pe/file/HsdFO7q0b3zz2j08oBofZjoK3uD2zKra4Ozywf9NOQ4vhVcaotJdke9aHHrIhrqLMWEo4bjS7fxkSQM8uXnKQViDiJsuj8XuGJph4Ha-72hPMJcUFLp4Os0Fsuy-3WeAQPyjrx-P5jXd21VMYUARVUMyThSF8JA1NNpe_AfMbcwJpA-QviQglgANdcIE3RHoFEjsbN7LkhbQR6_2yv2uy43oOKmSRq3qlVYa3YMcKZDYAST8Dl0nqmMKazJ6oE4PHLBUWqaIiC61tSu4PfSHU85oLfkFZnRUnVYYzvOQoanJRqxEODVnXOQScCNYiTQ3OXddvOD0A6WeQ-0oPS86vg.jpg"
       ],
       "image_path": "data/images/386333c70cfa2c1b355d5d6a.webp",
       "topic": "technology",
@@ -1571,7 +1773,7 @@
       "author": "",
       "language": "ru",
       "image_urls": [
-        "https://cdn4.telesco.pe/file/BayEFHA3XRyMSgT9G-SZHC5ICtacRXSAHFJJff47HY_encKjjBXGF76_Abj7SWgCf0NcccNeHJhguRH9rlW92aCld3ZFqH8hDZ1xfRwWYiMv98dwxCk_8dsrRBH0IiYF1lj3jD_j6cQFuQHVSl6kKWOrTWQ7bW9M2gK2KIOLzYGX7F5o8HTMZk1TJtKPsrmZF3jfj9b9Mdt-GXtARGAh6qxHYPaeiGxyrEpiP5KZA2aoAE6nVzguvqZ2JJYOnWQMieXgWdVgSFl6ITCd-cUXiWPEvOzx9kHY5Ez992DaNeR0l9ruSENRPEUT6tNw3CTFUGFgJGuTKAqhYfouwpm3Qg.jpg"
+        "https://cdn4.telesco.pe/file/ikMQeIAljGujILxNQnC9HQN32WkXY0KTlx6OCI6ffYuvAe-mjO_pQQFVJLXBrykgwbXQpOBA0tQfhaf7McvN8DDJpNKag5bMqPAwNCTP-7YVbwQ3Yk6JxsiypPBw1J7G6eqTrkbVqZwQjaeBNGtfKquvvmgbuhwI5vhjhTNkljmQyQQ4_geay1B4PZR4r3_Lo4AEJBY71GbPV2jbJgd_Ecb7uFmiX-YVl_wsiDhmXw7TrsDf_d7k8pdBLXqXlRPNfDivmgtQCnEDv0WNss6PJBDC56nFqxE--QcVWcI-2qfBNbQ1NUjap4_CvGdE4eDaC-PS5msvp4taQEWwu0x_3Q.jpg"
       ],
       "image_path": "data/images/c4c123bdd84c3dbde0bceeee.webp",
       "topic": "technology",
@@ -1643,7 +1845,7 @@
       "author": "",
       "language": "ru",
       "image_urls": [
-        "https://cdn4.telesco.pe/file/eGCE2OlTC92qKw9Kg1b8VJ2cEaxhPFScRo7o2hoSlIQpvOpJHWE3K6jxcZrLLkOmy7bIHNRP6sjov_h6ejZnjBC2jqLVJSNkIAFeZmIxRf7GymfI11Brbmt2N1_w_oXVxfNuKfumypcvtARjj2REksO4vr5GpmXBKPkZfl_VVwaLdkyG77Nv4BOs_HCUYFL5ltN-5SXjMk6rszawj8Inu3NXcI3yZZchLndQnl03EYSBF39Y3Uov1LRT9gED75doO5Nh7KzIiPKbZFHPe_Tj_yo2-M_rRUByQj8STWylZ0CeBxatvPZUCm-Gw3M5SWeRhnX1q5gD8wHJ4vuWthnLww.jpg"
+        "https://cdn4.telesco.pe/file/HCKkKMGF6XM4CaETSdbmRpvVqwFFNKVcGowGd9-QWUv0XzwLs8W7wsDL6gggorJMDlAhgi4pz9XaGUT9CE75L8NLnyThZULvD3cVSfbvQJK0MJealm-7RyZyaRG1qjfgSdoBAd_NXbsBrnimSzfs6LBzVN7xyPWO7xXsOZiZh67Vk37aQT75ezqfpE6bIR_by2Mp_mcpqqtrp1WvGa7Vb5qammECCVW14ITPHoEZFsBrZUqKNj7NB4W39VSGEYhZQytKOFaKxGQX0T2hyo3zO00QTrTnCgHcRCJQGMABQEEKzE_ApA8Wtc6l5BM5B8SodD-ramINbYdpQZMoypMu-w.jpg"
       ],
       "image_path": "data/images/36e63a149820bd9b5a623f41.webp",
       "topic": "technology",
@@ -2337,7 +2539,7 @@
       "author": "",
       "language": "ru",
       "image_urls": [
-        "https://cdn4.telesco.pe/file/iZBoqTKL7ja581_fwyCmPnMA7SnYyh44c5PYawz8GRmfAwzU2dOmmtF4S-nfx9NENM11Knt83qd9y-vs0Z38Bnupklh2LsxxKMP1eT-aJJKCdbm82YARH4Az8zsF0G3VCFCl_8B1BU2WXoKIylcCuFtvgiEXIRwH5uxuzjE40_Kjotch0oLRTWbQj6-jJpEatYe-u0mJk6O-FReHSeOYiSdcNQ6TtplldFFl4w7e8oDg_67faykau9lW1kyOa4VB9-9fwijf3ZwpL1IAB8ipCC5ir0ekdPKxqXVOha3BFfFm_IrUPZiWFCK1us_xcQxeRa1ZUnwitGh1R9xz0tPzvA.jpg"
+        "https://cdn4.telesco.pe/file/os6hiweZG2hWUkW9y2PCIj-XxROXgo_H6anevdQjY71q13_yq3ditRDe33TySdS6LlaVEvMmtd2MQTp__ayQ9EDD2cFaPkllPgiRKTG1SpwioAXVAmfHADNCqfxRD0Q58xSF_6d-zHpQ46SBJgU-GhWXqg03w273WQgXFqVs-sXRqo0Fgq2L12IfEkV75bnDGY7ymMM2TOVtpZJCUGnYgs4OYgSsQgfBC_QXhaEXT4QCSu3CO_y1UA0f6EKaSnNcKcUSdU9kXWb22xqmN9hiW1y9z2GDri2Erua1Yggn8uCnM7rHmSYrlmY7Hj4Jk4RCEkMfugzSrUl1nVVL6xAMCQ.jpg"
       ],
       "image_path": "data/images/ec8ad43147044d08c94549d5.webp",
       "topic": "reactors",
@@ -2670,7 +2872,7 @@
       "author": "",
       "language": "ru",
       "image_urls": [
-        "https://cdn4.telesco.pe/file/UQDgUWTDyUwLbHD2UNurTUqaRpmneZ9A04OpPfAFs0dIEZMOVmTZF3Fx3JQL73T1sedR3CR7L-_1iOp_rXv6lqNaEhdpnQdYVWY5I0uiYTnsrVNk2z09mJfM5vuuqwA3wDrnc2PJ05KpuKALPcQzMqDMk9d3dLw99_4w-5GVEGfoQLOZDA00ABR1c9j9ZSF6oiX0W5StOI6641AbRR2Xr3ilrQKuq7hhnTqorsbaQpZszvK3N4Yp5LIP9qNBuLMY9R_ow4kw6VkxUZyfFQPxBpe7mUckwaccEocnGVBbcQ8RkxKvygAJgKSBN7K9F9-RN2q-ECobSSPdqs3DPC1f6w.jpg"
+        "https://cdn4.telesco.pe/file/b5CQcS6Q43o69X7S1YEl7Njv_l_QmvXC6tX6rkVzdjpCUQD3bmcQcAEbxfk_WnOp4rlOJzN9_TWMKHIBwdQ68HiDUbKFNx995mVGeiTwC7Xq3KnLOaAdIJTIe1yMprx84f5UfjJ1LqD723bCUKiR21kaYHn0DTWtqyxRcYFb6YsFChUI42SaXqq9Op7Ph0xsrfyVOSqHCZq7vSqAvr0Bc8Td33bkMuyD_d--vWb-0X5WCpwwlPQjfduArLNApPbL2OhMkmO1zeaV_lTa-iqf0xqb73Jzy4x-oKHJx7NFjvlbSJ8NcUmUCGvkTsivS6-IiLNAVA7efmjRbJzeYNj1iw.jpg"
       ],
       "image_path": "data/images/858b74043557ac11284e8745.webp",
       "topic": "technology",
@@ -2841,7 +3043,7 @@
       "author": "",
       "language": "ru",
       "image_urls": [
-        "https://cdn4.telesco.pe/file/ATQm4YgzQ6UuEQkJHeyENfxHV_YhJGaLyD8eEF8-rZBXkMcpQNmxiZtGMZbM6Lv6L1zWSmAFGyeVR7n6mFvxZ_zAyn2HC2z5acbyNgtvrwL1FjnhfwTFJpnz3Eq6uKNTsPG1ngtyxfeBpo1LORbynABkGL40YQDI_tbk5aNfZDckpxX4tf_ORFLah5x0Lpxgqj9vYXhWBJ1F-wKpWymzNeru3wG7fYscSgF83wYjr6Kakxcr7o08REHvlEm3MBZe1gLt32v4szCWSGhQSUn_mJI-OA8jndFGZWehrs6XLQq_PMT90yONpzvBHEamvcclyLt9JPp4DjkjYy98aTuu3w.jpg"
+        "https://cdn4.telesco.pe/file/elgjT0Ghq2IAcIgJ0qrzMcjXEW3bmmNuQK01xIn026vywsN8TPGIRFgX8329Yryv7pMhZU4zjjHXEUs2hRdEGqwMKrGM7gGMuqe4iRAwuPamlndHftI-LK2RoqyKbbXsHaKce-i8Ejg1QXaXa-nGy7JLt-lbXnAWjQ8O6HWvvMGmj8cdD8_AIjSRPIGKaYHjFpkkame3WyqLQiXix70Xd2JZOILUJE63Mj8NaTUzu1spOvPKnGLIaROLjZtGs7-DRtmMES42oULIXlRuMS3kt1g3T6c9qA3ZleQ4MzITwrBIgWhlWItvHb15whMPOJBC2GqC1-TL_HAMLd5KwcmEtA.jpg"
       ],
       "image_path": "data/images/29d87f87c56bc3c54de82e09.webp",
       "topic": "reactors",
@@ -3151,8 +3353,8 @@
       "author": "",
       "language": "ru",
       "image_urls": [
-        "https://cdn4.telesco.pe/file/H3HAahIrf-0JYpGKgu8oXrxy1AEcktzhz496CfuxP--ANW2OO2O6H7X1yhSdEwvyQ_YyZZk4JJEzXKjbX39x5wEsCUz28VDukp6imO3hjdCdFIy0m-2WBYuZKkzTQhbb6iL3eLLT3d7-EoXCCZXdJGt95lQhqt9Xian7SDUhRKlLjuESc5LrgD3lD7yCenYT43GXXNqhGTsv-_xuikPF13zLPjIRIkZO0ig18JLVP_NFRt49ukzw8QWGTCfK5WkGWn8Mj89zVgTNHpHPbtTOFW1qbpk_63HUkn3gOGxYJCBfmmIUFujfAY3lb3KU2IJ33Ohj6UpOXYvJhfC06TgSYA.jpg",
-        "https://cdn4.telesco.pe/file/BHuojM4R8SyRHE1EkPs0KBggEoa8lBL-Kued1wRyZ_eCQUojSaRCBVBZ0n3FoiwtmXPY1z-6S9_rfPsz7zEExXXGSflJhAgGXhNxnIc8e3Q2PHBU_6bJSzKUlZHt3DxMD_gMWruF85p_hXstiQBy83LeMCTlT6ImEa4OLo753t03PKerZuIl06UZ8lWxFcnQ9Z8MQomp3XXYgNN4mYZjc-Q8bs91MM0Ck8Ihg1QgihrRossrhMsqpMFvrLZY9ha4w4xUlKkCoVMvbY362N_TWRJfuxJYow4oIgVTeqUAU4S1V_4kiXRhJxplIQegvL5LORPc6j2Cf9IIADAsNAyFhg.jpg"
+        "https://cdn4.telesco.pe/file/g-qRxO_X3ehQjgg26rEx_8NzZEBL5lKi_jyBdrdJZyrYaNV1cKdBSz5aKxquFW2B3erB8rQqEIj5uNAVO4phH9nV3IHwd48Nuap09PdCRVhg3LKu3maEp0Uy04VT_T3jb2v_6L7YWkQKAcm_MGN29Z3c7HiJ3pDzWLnI4Riq-Bf0ylAj37O-ckYcAAJwEdMAILWuMY3ayjVy73y8cWYLoLGSl2QldhgjZ_QHqhV_y-8y_bKOpv3aJjrh_iRAVc3WcIHQ2FbOHZwJGxIrVuM2J_T5qG4fzdb9iS4Nay2GYR5UiWeFNiC440lRKXrHrQrILhXSF3O3vi8nRdaXMZz0Hw.jpg",
+        "https://cdn4.telesco.pe/file/jQJ0bm-TAbFhVdPzy1CmTE-lvxsRSF-kIH5Wj8qFHQlcsYf3VcaFINXOKBCp6cOE5jIR-zfXYsYUlSpmBEXe3IfQMDsLgUo62yyFGTeRSISJM_MwvWpEUL-vWydtkUn-Hpv0VpyxpWXUqRjMS4isRgPKzJzSPbkOvpVvGZP_yEY2S2bHI1bV9xQHukB0O2J7j5CASM83yZ9hc5CwkN33PP5dOCxKWC6wH0fTV2-oukNEWIN3VQCcaOxYO4k3tQaMsZdVd1O2qj_JNzRyxhu3UIlwhLSU68zeKBrm9kZfV88bGDOcExeo9HC8MmBclxyIVSiH912Pqfw8GUZV_g9asw.jpg"
       ],
       "image_path": "data/images/a69b3621746dbe912bddc166.webp",
       "topic": "reactors",
@@ -3535,7 +3737,7 @@
       "author": "",
       "language": "ru",
       "image_urls": [
-        "https://cdn4.telesco.pe/file/Qlp3KcBd6CKY-OMRwqgDSnlxTIRb_c46JNoM-FBfYdIJ2PmtMfeETiV5C97qEB0T1qI9jJj5p6NMGhROkph7N817dLI0OoxyaM2yJOBBE7FkdECamoJz98e-zsW4w4wh8x7w-Yle-_FsMA9hIFWD1NEQePDHQmuNj-iejKelGJN-cRZSb7zyxM4tQr58oyL7ujyWg44IUsTsBE08Yh3J7LssKJI_QLpQRvcTbI1rRjElREKcc6zhn0XCLiJPEF3oCTFDZvGgI4WI4OLYqkA8LaFA0ttMZmi0EQfNiF2LAwlwW7vO8v9XkmIDbBDW-yW8BOEl1hpJg-IZhWNj4Pe16g.jpg"
+        "https://cdn4.telesco.pe/file/lgSwkOgsebqPkE_I2im4LibqknspgyvLcbruFuatAaRAXNLlnJg3Vb7CIZBkwmNMIbn56CqwZyFiKRyojZ_okB3V3DlftkN9JjVvEQeEBAT3JfCV-YFc0cD8R9Mfyiq6tV32YS3EXOmy-7vHU35T6jWfIRWz94Fck4UCbFeEvMaq6uhNK7kMwMeMDoaqoK4QdVw-fU4ZEqMxfgZgHoB5IW2PNGJ-BvlevHGO3VXOXPJzVI9YE77swxffD1-j7-twHIOlBHhcDUY14FDkX921rs3-ZZ5WP-6SRZ7hYhCoXQ_zIrzfBgVGXBVZnt2W8WnKZGwNKYUVYQ9Sqm1EXBIRmA.jpg"
       ],
       "image_path": "data/images/6745b69459a83537b893cf05.webp",
       "topic": "reactors",
@@ -4388,9 +4590,9 @@
       "author": "",
       "language": "ru",
       "image_urls": [
-        "https://cdn4.telesco.pe/file/qytKbblHxRPeXxjdY0vtgj5s-RrxdUYGcCV0yHMnDHurt-BjbiPMoe4_iegBhEOcmt3XTdk1Fcx3hfSe8csZTcFYn5lHRwG91YhQ6xo8WnfTwU8Q4s9uwswv-5zXgOk4BQVMPpyEXV3psYiWw7EbwWj7dAbeZKwmwgHeV1elPUtbIyYxym-voTT70lg8G8KzYMJY8Bi3TOX4ejYbLvzvR9zlCa-NNrj1mCmX46126K7piuQAQRkcze3dFwqbef7PUSLYzyGIEsYt0hxsp9u8OdRf7nC_08BcRZCi3G0OwHbq8jMgI7q8-v_CWKspsL4PnK0Ur7_UbndDsic595RSng.jpg",
-        "https://cdn4.telesco.pe/file/K_RiBy8_S5afFQrlMq6BORPGHd-2WaZD3JZHYSqXhnrW7Eg_AnXAURXoL9HlL7BRlKplTwboYKr-GwsuoI0tSE-CY3l6Us4zGzADc0niQNYInInH-EBCysgHLRTDvnJyXtnClVx40H6oeUuMN01orj3V2OnZP_f-csHueHbcpqBnld1_OesFIWq4BE9QRLI4rG-S97sIPnnTcOnBcU1fdpCBav9lLpaJ2qciUGtz7aiIVFogb3T0rv6SnVT-vBMu6L_3fErblR5fCaSnn4vX15EP8PhMg1oQQ8JMR9vbN97eAXCJqBX8G4JG29MUdvlrueVO3wgUfZXls7BEW9Veug.jpg",
-        "https://cdn4.telesco.pe/file/MU6ku6ID_pgrKAz_BDC5pctMDoI8yNlCf3lQb9un-5uqzGzIg5WDaV-sFMvAiJJmvfOW8BQzwVK9YRlfdyvLEFG7E7N2bHdwbQ9GvKYrqgopqTxcVmY3nd42ZON9TAXrT4VDCtprOwgSSx5oEo2oOuiwQqmfGqfHfv7MWyBuM8NEkWj-D931ktIvoETwfscS0aNrYYv-65RIB0L7_AEaUgBOSfsAKVM4lau4d3KzxPzrcrS_EVijN4w7ndlgpiRjkHTl3DzYwgf9468KtzYWq2tm3PEtxyyW6tnP1c0FJfL9CGyBjzHUXzbv8AHP6ZKsIE5CILusd43YVrERMTvZMg.jpg"
+        "https://cdn4.telesco.pe/file/nwzANlLCVwB_wb-Stx-Y1L0lIBMUPQyqGQOHURPcDA3dU4sdR0T06xepDzOFpmsSp5zZwR3wuIG-UHaUYQNZ0A7W1wdGJPRgqXJiQXQpX_63AJLUPwHLXWWZC9a-77OEVc4K6VnpqKYRPbbkd6GJ-j7KJZCBso8DlIDf5M6Jt2UQk0G6q4BjkAScxMOQQTxUOtkzm2n1LppiWlnNV8-rQsSiTht2m1_esqBY5stOHIwIMtE_dEjYLzicUZx-rGhdzam3QKy2B2yItJjJYUnxp1nUs-UAO-Tfu9rNIFA2u7TAtMSOKG6zCDdpf2bXGoa-lREct7r2dO9IklwbZ5wKsg.jpg",
+        "https://cdn4.telesco.pe/file/XBtBxI3X_rBsjALtoQQTsNB79SgEj-GhXufyYvpwec-orzM1SiKyverHthViO91ldhM5xZt7UsB8blPVXp7fJOR0_81GVqCb2j64IUuQRJS8xbVjoNG0vssRIuU0pBFWlUqYyTTb7Rfayi8F46KsTMsnVS96CrTZdrxAVrH43YA0bSoIRbVgnolqLdKdSPMeoQH7GpWskc4wYIpRdotd78PCSFAKjkSW2dn4oUFo7qLyVM4_ZJ5DY5fUUTD6asuWwgrVE9W_8UbzjT5xEO7GzEFDhHDmW7p1Yee2r3EW6csIeWXI5sDu0HQWdYP3d6doN2VF6SHm6j1SKSvqOwBdeA.jpg",
+        "https://cdn4.telesco.pe/file/b7uwFMd466eqJNJtBO6FVR_gRJhV7iVaBSu1anwLCxSkLoCaR_CqyZfQRlgcmWJveV1gsNDXPnfRjrzxoy2aUVApk8EjzrghgtBkM6YTCQqx6wNkDrZYQtd3oC6RaXRXS0sSsyiNvY7mD8aCXfRbpc5qOdCgg7j39WffA4T8eP_ljSj1RwWlvT8sLvb260g6Wrmo9qnKsy3dL8dEPLmjjN63w6KlZo5CtLDA4TsKR08alXcgXUJ6Jl5VEPnuHKq4a6N3BylrAcEnwbRxfQbd7Llx5Grm3abyM3uZPbPKht9oyzIasxmWFjik6tYvAOshkVTyvy5eLqLSeAFOwu3ECQ.jpg"
       ],
       "image_path": "data/images/a4803af0b4aec4f222183ace.webp",
       "topic": "reactors",
@@ -5758,9 +5960,9 @@
       "author": "",
       "language": "ru",
       "image_urls": [
-        "https://cdn4.telesco.pe/file/Q4-GDlXfFlF2mLMo_-ko8x2B99ja-RoWLRNjaNq6sQH1RMb_FR_HPw50VRjvZpujRCfUYlbO0236KvnWxIKtUkSJ9pX1nIUkiXTME_zhBPSHtq5scmNVaUB1roiWo6dzEi13Dn3ibr6rHWvMFHY4lgzodFIC7F_JhTnrGrL79164yx_2CzYD3ucnVLGu6AoxDFmHpXQNS9A-wukzLb3NM6ZYFkoOPt7L5Qcw8y6BADF2Bno6d6hgJFF97gwpSl6mJqu9I6SIF49bpNLS4IC2eg1c5UrHgsgFRBxhe9rHYatdAVSfA5HkiXMZ9F1a3e3S1CBpzbGNAw9NOEL4X4UYKg.jpg",
-        "https://cdn4.telesco.pe/file/uY-kyCEE_Dt9dtr2f4JEwFZ74CRbx-__8XpN0AJO3VycVO6zu0VAB8SrDIONppdmxy6-tjbVpd9qojWONCA-lZvcwAbrTqv9MFNKbaBe-f0NEdKjGbhnyzYOZkLDhP8cAh6I_pMdAiJbbbkWrhS7ykXD0cQehh9FKsUrzguHRtoSBzmijUk0KXoHsjhEDQ3suSOzTgBzcHhqG_3q7W517_gT6SD2R59c4hzkMIajpjssxtx3OJSPZOZqSrmD9Z9QEJBVk0h8SwcIl9iHQTovvwF0xWhkh1NBwIRzml-LAHYQIG5FfxW6v83p6AsLVQaIqDjYY77Pu2a2m3ltP9a2tw.jpg",
-        "https://cdn4.telesco.pe/file/dxOmo0bcS3Q-r5VEkrWP3okWY2eejmCqqIHF8m9xpfqWZqopVsASu8Dk-xplXQWUn21pj7GW2-ieZ3rCXZ5RDHdbWNCO1zMdk8Ylgjx6euHPhXX-nUHnLDJWTyF-kYuSJF9bEXtpr4JO6ktT6NxP_1uerVU6L622SVBYkPtYwHkqRK9hhA3_AG2iNUdga4ZNfrvj0VIUJ11a_YILMOCV05yjzk5bhFlI41xQbGE_qE84D9qM-aGPGTSCOnK6OQ9gOPTfxTymGlhD6kD06xAacvGbvmoMchzhJyj5jQvrSqiMIU5ouhZ6apR436T8MPGl44FgvXSCJV5q3EjWDj7_6A.jpg"
+        "https://cdn4.telesco.pe/file/GtZVSp2BtHCmGCD2U5ChX960cBY81VbD_7AT1upFBXU3nf7nHnb1cjbm6cEdtL3tjvdv3jvpMIuJcyw8q0R2LoYyiNG-7ZJnbh_eVduxOc4Zu35cdFSnmTjL5zaFpYVroOm3OZ6TFssRjXPaY9OsAAhM6Ybdbj98K_NIOZ7oedijFVpqxHu1f90TtLKRnFbMPi9o9bWmWloUS9M0oVa6-amjwlClqyLytRCVLXH3NQg3n0tuv9L367s6-YBSxspHadkP3eUjh3qoE7WaIExtgmscz3d7g1dgtMfNORmqZUONgRmUJHaU0qtceU5wX2-U5lfMFTufMsFLsNkAH2NGRg.jpg",
+        "https://cdn4.telesco.pe/file/cbagCpRCBMG8pWvQnxzI7tlW1hw7nwAib9IsxD76g7PQnwWd8wbbDYprTim4PbrTGiip8wQF9smVcAMo3B8h6rD4gAj5Bagi8apqzcypolSvhTVOKTe8jTGckHc45UBuPL8dSmjY747Co_nr_QiJXrXWYYSsQq2vh3R3gCF8odRoHon8_WlT1Ymy6FcTVSrX3FIc6kGLzx68oTbqstZBFSp7EF8qZFZFf7xuJEzw0zqa2xZurZJTWiZvwZ3f5BHrHf2J9l5YmynByZohjllZYu2mweabJWiTMlKbS36ozlPBPCahO_0DUJWQ_0JJkQklw30hFo7nVfoxi8Ppf96KEA.jpg",
+        "https://cdn4.telesco.pe/file/nE3m_NFGKd5-d8LZAJ8doMzhMgC9T64X63qel6z_EXvM1NJERfgWXakBNKpttesmzF-a1zuCSUxZUchvl6Xob3yhdd5gDXIomquNRIWQd-rCgeas0ZJ7_JqovDHZYcrQKlom1O0PmLoyiaGpw-_fPgTKs5OWCfJw5LfKTdogMph_AD6oMJOhmPjOpAtkjWZiKiLEfbRyN1E0zL7-LWER6tl0y7LjDCpFRDPgjkOL_bS_MK5vO4O-AYD0BHY9EIr_SPqyHAz0TNuQR-ebqxWJ7MeATg5eyW4g0IzKzUldcUd5x8hqGpTcEwVg2wh5wWSQkZyVUti-1mBJbqsZV2Riww.jpg"
       ],
       "image_path": "data/images/73e87e934ae916c1f5ce1d69.webp",
       "topic": "technology",
@@ -15761,34 +15963,6 @@
       "technical": [],
       "costs": [],
       "deadlines": [],
-      "primary": true,
-      "cites_publisher": false
-    },
-    {
-      "id": "4251557f89fe59dd",
-      "title": "IAEA Training Centre Builds Practical Skills for Nuclear Security",
-      "summary": "The IAEA’s Nuclear Security Training and Demonstration Centre, the world’s first international training centre dedicated to enhancing nuclear security, opened its doors in Seibersdorf, Austria, in October 2023.",
-      "url": "http://www.iaea.org/news/photoessay/iaea-training-centre-builds-practical-skills-for-nuclear-security",
-      "published_at": "2026-10-13T23:00:00Z",
-      "source_id": "iaea",
-      "source": "IAEA",
-      "topic": "technology",
-      "language": "en",
-      "regions": [],
-      "countries": [],
-      "project": "",
-      "unit": "",
-      "reactor": "",
-      "stage": "",
-      "tracker_stage": "",
-      "companies": [],
-      "score": 2,
-      "priority": "normal",
-      "technical": [],
-      "costs": [],
-      "deadlines": [
-        "October 2023"
-      ],
       "primary": true,
       "cites_publisher": false
     }
